@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000046033556</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/46/03/35/KALIARTI000046033556.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1er</NUM>
+<TITRE>Modification de l'article 1er de l'accord du 14 décembre 2017 relatif à la CPPNI</TITRE>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2022-04-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000046033552" date_publi="2022-07-11" date_signature="2022-03-31" nature="Avenant" nor="ASET2250548M" num="1" num_parution_jo="">
+<TITRE_TXT c_titre_court="CPPNI" debut="2022-04-01" fin="2999-01-01" id_txt="KALITEXT000046033552">Avenant n° 1 du 31 mars 2022 à l'accord de branche du 14 décembre 2017 relatif à la commission paritaire permanente de négociation et d'interprétation (CPPNI)</TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635173" date_publi="2023-05-01" etat="VIGUEUR_ETEN" nature="IDCC" num="1486" titre="Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 16 juillet 2021 (Avenant n° 46 du 16 juillet 2021)" url="conteneur/KALI/CONT/00/00/05/63/51/KALICONT000005635173.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2022-04-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000046033556" num="1er" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">À la fin du 2/ de l'article 1er de l'accord de branche du 14 décembre 2017 relatif à la CPPNI, intitulé « Composition de la CPPNI », sont ajoutés les paragraphes suivants :</p>
+<p align="left">« Chaque organisation syndicale de salariés représentative au niveau de la branche dispose de la faculté d'inviter une personne supplémentaire au sein de sa délégation.</p>
+<p align="left">Le collège patronal a la possibilité d'inviter autant de personnes supplémentaires que d'organisation syndicale représentative. Les organisations professionnelles d'employeurs composant le collège employeurs s'accordent sur la répartition du nombre de personnes supplémentaires pouvant être invitées au sein de chaque délégation employeurs.</p>
+<p align="left">Les organisations représentées au sein de la CPPNI indiquent au secrétariat de cette instance le nom de la personne ou des personnes invitées au sein de leur délégation. Le secrétariat informe ensuite l'ensemble des organisations représentées au sein de la CPPNI de la présence de ces invités aux réunions de la CPPNI.</p>
+<p align="left">Les personnes invitées à participer aux réunions de la CPPNI ne sont pas habilitées à prendre position politiquement durant les réunions de la CPPNI, mais elles peuvent prendre la parole sur demande des représentants mandatés de leur délégation :<br/>
+– pour informer les membres de la CPPNI sur les travaux techniques des groupes de travail instaurés par la CPPNI ou par d'autres instances de branche ;<br/>
+– afin d'apporter un éclairage technique aux discussions.</p>
+<p align="left">Lorsqu'elles sont salariées, les personnes invitées bénéficient, pour participer aux réunions de la CPPNI, d'autorisations d'absence dans les mêmes conditions que les autres membres de la CPPNI ayant la qualité de salarié. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000036835606" datesignatexte="2017-12-14" id="KALIARTI000046052535" naturetexte="Accord" nortexte="ASET1850149M" num="1er" numtexte="" sens="source" typelien="MODIFIE">Commission paritaire permanente de négociation ... - art. 1er (VNE)</LIEN>
+
+</LIENS>
+
+
+
+</ARTICLE>

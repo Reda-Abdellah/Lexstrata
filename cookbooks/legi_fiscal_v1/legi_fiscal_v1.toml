@@ -1,0 +1,87 @@
+# Déclaration des codes fiscaux tirés de LEGI : ce que `juris.py build --fond
+# legi` exécute pour eux, et les seuils qu'il rapporte.
+#
+# Lue par juris/cookbook/declaration.py (tomllib, décision 0003). Schéma fermé :
+# une clé que le code ne lit pas est refusée, un paramètre que l'appel
+# n'accepte pas aussi. Le descriptif de la source est dans README.md.
+#
+# Déclaration **sœur** de `legi_social_v1` (DATA-15, décision 0024, à valider
+# par Reda) : même fonds, même parseur, périmètre disjoint. `build --fond
+# legi` rejoue les deux ensemble, en une passe par archive ; chacune mesure
+# ses seuils sur son périmètre.
+
+[cookbook]
+name = "legi_fiscal_v1"
+version = "1.0.0"   # 1.0.0 : CGI et annexes I à IV, LPF, CIBS, code des douanes (DATA-15)
+fond = "legi"
+
+[[stages]]
+id = 1
+name = "parsing"
+llm = false
+kind = "parser"
+call = "juris.cookbook.stages.stage1_legi:LegiParser"
+# Le périmètre : l'assemblage « fiscal » du §1.6 de docs/07, décision 0022.
+# Identifiants relevés sur les XML de l'instantané du 8 novembre 2026
+# (`texte/version`, `META_COMMUN/ID`, `TITRE`, `ANCIEN_ID`) ; tous `CODE`,
+# `VIGUEUR`, rangés sous `code_en_vigueur` :
+#   LEGITEXT000006069577  Code général des impôts, CGI. (CGIMPO00), depuis 1952-02-14
+#   LEGITEXT000006069568  Code général des impôts annexe I, CGIANI. (CGIMPO10)
+#   LEGITEXT000006069569  Code général des impôts, annexe II, CGIANII. (CGIMPO20)
+#   LEGITEXT000006069574  Code général des impôts, annexe III, CGIANIII. (CGIMPO30)
+#   LEGITEXT000006069576  Code général des impôts, annexe IV, CGIANIV. (CGIMPO40)
+#   LEGITEXT000006069583  Livre des procédures fiscales (CGLIVPFL)
+#   LEGITEXT000044595989  Code des impositions sur les biens et services, depuis 2022-01-01
+#   LEGITEXT000006071570  Code des douanes (CDYANES0)
+# Hors périmètre : le Code des douanes de Mayotte (LEGITEXT000006071645,
+# abrogé le 1er mai 2026), le BOFiP (hors LEGI, décision 0022).
+# Aucun texte ici ne doit figurer dans une déclaration sœur : `build` le refuse.
+params = { textes = [
+  "LEGITEXT000006069577", "LEGITEXT000006069568", "LEGITEXT000006069569",
+  "LEGITEXT000006069574", "LEGITEXT000006069576", "LEGITEXT000006069583",
+  "LEGITEXT000044595989", "LEGITEXT000006071570",
+] }
+
+# Pas d'étage 2 : la datation de l'opposabilité par arrêté d'extension est
+# propre aux conventions collectives (KALI). Le fait générateur, que le NOTA
+# du CGI porte, se lit à la demande (DATA-16), pas dans un étage.
+
+[[stages]]
+id = 3
+name = "chroniques"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage3_chronicle:build_chronicles"
+# Le même étage que KALI et que `legi_social_v1`, sans modification ; déclaré
+# à l'identique dans les deux sœurs, il s'applique une fois par build.
+
+[[stages]]
+id = 4
+name = "resolution_renvois"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage4_renvois:resoudre_renvois"
+# Renvois KALI → codes en base : un lien d'une convention vers le CGI se
+# résout dès que le CGI est en base. Déclaré ici pour qu'un delta d'un code
+# fiscal rejoué seul (`--cookbook`) mette les renvois à jour.
+
+# ── Seuils ────────────────────────────────────────────────────────────────
+# Mesurés sur le périmètre de cette déclaration (`nodes.code`), pas sur LEGI
+# entier. Les mêmes que `legi_social_v1`, fixés avant la première mesure ;
+# rapportés, pas appliqués (décision 0003).
+
+[[quality_gates]]
+metric = "chroniques_avec_chevauchement"
+op = "=="
+value = 0
+
+[[quality_gates]]
+metric = "chevauchements_consignes_pct"
+op = ">="
+value = 100.0
+
+[[quality_gates]]
+# Rédactions d'articles des codes fiscaux dont le NOTA est lu (vide compris).
+metric = "nota_lu_pct"
+op = ">="
+value = 100.0

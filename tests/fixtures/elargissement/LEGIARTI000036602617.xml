@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000036602617</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/36/60/26/LEGIARTI000036602617.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L763-10-1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2018-02-16</DATE_DEBUT>
+<DATE_FIN>2022-02-26</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2022-02-26" id="LEGISCTA000006124131">Livre VII : Régime de l'outre-mer</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-07" fin="2022-02-26" id="LEGISCTA000006140208">Titre VI : Dispositions applicables dans les îles Wallis-et-Futuna</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-07" fin="2022-02-26" id="LEGISCTA000006154826">Chapitre III : Les services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-05-07" fin="2010-07-08" id="LEGISCTA000006170908">Section 4 : Démarchage</TITRE_TM>
+<TITRE_TM debut="2010-07-08" fin="2022-02-26" id="LEGISCTA000021695640">Section 6 : Démarchage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2018-02-16" fin="2022-02-26" id="LEGISCTA000036602522">Sous-section 1 bis  Démarchage sur les matières précieuses et les billets de banque</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2018-02-16" etat="ABROGE" fin="2022-02-26" id="LEGIARTI000036602617" num="L763-10-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-Sont applicables dans les îles Wallis et Futuna, sous réserve de l'adaptation prévue au II, les dispositions des articles mentionnés dans la colonne de gauche du tableau ci-après, dans leur rédaction indiquée dans la colonne de droite du même tableau : <br/>
+</p>
+
+<table border="1">
+<tbody>
+<tr>
+<th>
+<br/>ARTICLES APPLICABLES </th>
+<th>
+<br/>DANS LEUR RÉDACTION </th>
+</tr>
+<tr>
+<td align="justify">
+<br/>
+L. 342-1 à L. 342-3 </td>
+<td align="justify">
+<br/>Résultant de la loi n° 2003-706 du 1er août 2003 
+</td>
+</tr>
+<tr>
+<td align="justify">
+<br/>L. 353-6 </td>
+<td align="justify">
+<br/>Résultant de la loi n° 2003-706 du 1er août 2003 </td>
+</tr>
+</tbody>
+</table>
+
+<p>II.-Pour l'application de l'article L. 353-6, les mots : “ 9 000 euros ” sont remplacés par les mots : “ 1 074 000 francs CFP ”.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000428977" datesignatexte="2003-08-01" id="JORFTEXT000000428977" naturetexte="LOI" nortexte="ECOX0200186L" num="" numtexte="2003-706" sens="source" typelien="CITATION">Loi n° 2003-706 du 1 août 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000036600385" datesignatexte="2018-02-14" id="LEGIARTI000036601053" naturetexte="ORDONNANCE" nortexte="ECOT1711432R" num="6" numtexte="2018-95" sens="cible" typelien="CREE">Ordonnance n°2018-95 du 14 février 2018 - art. 6</LIEN>
+<LIEN cidtexte="JORFTEXT000044060532" datesignatexte="2021-09-15" id="LEGIARTI000044064816" naturetexte="ORDONNANCE" nortexte="ECOT2121961R" num="8" numtexte="2021-1200" sens="cible" typelien="ABROGE">Ordonnance n°2021-1200 du 15 septembre 2021 - art. 8</LIEN>
+<LIEN cidtexte="JORFTEXT000045222090" datesignatexte="2022-02-24" id="LEGIARTI000045226051" naturetexte="DECRET" nortexte="ECOT2203800D" num="1" numtexte="2022-231" sens="source" typelien="ABROGATION">Décret n°2022-231 du 24 février 2022 - art. 1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006652230" naturetexte="CODE" nortexte="" num="L342-1" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L342-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006652317" naturetexte="CODE" nortexte="" num="L353-6" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L353-6</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006797129</ID>
+<ANCIEN_ID>SXAXXXXXXXX1X245L12AXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/79/71/LEGIARTI000006797129.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L245-12</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2005-02-12</DATE_DEBUT>
+<DATE_FIN>2015-12-30</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074069" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'action sociale et des familles" debut="2000-12-23" fin="2999-01-01" id_txt="LEGITEXT000006074069">Code de l'action sociale et des familles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006107980">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006128458">Livre II : Différentes formes d'aide et d'action sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006142839">Titre IV : Personnes handicapées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2005-02-12" fin="2999-01-01" id="LEGISCTA000006157603">Chapitre V : Prestation de compensation.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-02-12" etat="MODIFIE" fin="2015-12-30" id="LEGIARTI000006797129" num="L245-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-12-30" etat="MODIFIE" fin="2018-09-01" id="LEGIARTI000031727880" num="L245-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-09-01" etat="MODIFIE" fin="2019-12-28" id="LEGIARTI000037075101" num="L245-12" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2019-12-28" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000041394848" num="L245-12" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'élément mentionné au 1° de l'article L. 245-3 peut être employé, selon le choix de la personne handicapée, à rémunérer directement un ou plusieurs salariés, notamment un membre de la famille dans les conditions prévues au deuxième alinéa du présent article, ou à rémunérer un service prestataire d'aide à domicile agréé dans les conditions prévues à l'article L. 129-1 du code du travail, ainsi qu'à dédommager un aidant familial qui n'a pas de lien de subordination avec la personne handicapée au sens du chapitre Ier du titre II du livre Ier du code du travail.<br/>
+<br/>   La personne handicapée remplissant des conditions fixées par décret peut employer un ou plusieurs membres de sa famille, y compris son conjoint, son concubin ou la personne avec qui elle a conclu un pacte civil de solidarité dans des conditions fixées par décret.<br/>
+<br/>   Lorsqu'elle choisit de rémunérer directement un ou plusieurs salariés, la personne handicapée peut désigner un organisme mandataire agréé dans les conditions prévues à l'article L. 129-1 du code du travail ou un centre communal d'action sociale comme mandataire de l'élément mentionné au 1° de l'article L. 245-3 du présent code. L'organisme agréé assure, pour le compte du bénéficiaire, l'accomplissement des formalités administratives et des déclarations sociales liées à l'emploi de ses aides à domicile. La personne handicapée reste l'employeur légal.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000402347" datesignatexte="2999-01-01" id="JORFTEXT000000402347" naturetexte="RAPPORT" nortexte="MESX0000083P" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance 2000-1249 2000-12-21</LIEN>
+<LIEN cidtexte="JORFTEXT000000215460" datesignatexte="2002-01-02" id="JORFTEXT000000215460" naturetexte="LOI" nortexte="MESX0000158L" num="" numtexte="2002-2" sens="source" typelien="CODIFICATION">Loi 2002-2 2002-01-02 art. 87 JORF 3 janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000000809647" datesignatexte="2005-02-11" id="LEGIARTI000006682236" naturetexte="LOI" nortexte="SANX0300217L" num="12" numtexte="2005-102" sens="source" typelien="CREATION">Loi n°2005-102 du 11 février 2005 - art. 12 () JORF 12 février 2005</LIEN>
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646341" naturetexte="CODE" nortexte="" num="L129-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L129-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000018782317" naturetexte="CODE" nortexte="" num="D245-8" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. D245-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006797105" naturetexte="CODE" nortexte="" num="L245-3" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L245-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000035257113" naturetexte="CODE" nortexte="" num="L542-4" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. L542-4 (MMN)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000028251866" naturetexte="CODE" nortexte="" num="R245-61" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. R245-61 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000018782122" naturetexte="CODE" nortexte="" num="R245-7" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. R245-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000036390283" naturetexte="CODE" nortexte="" num="L136-2" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L136-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000038886184" naturetexte="CODE" nortexte="" num="L136-5" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L136-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000053279148" naturetexte="CODE" nortexte="" num="L168-10" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L168-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051289852" naturetexte="CODE" nortexte="" num="L351-8" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L351-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000024111740" naturetexte="CODE" nortexte="" num="R351-24-2" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R351-24-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000046784043" naturetexte="CODE" nortexte="" num="R821-4" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R821-4 (MMN)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070302" datesignatexte="2999-01-01" id="LEGIARTI000024111781" naturetexte="CODE" nortexte="" num="R26 ter" numtexte="" sens="cible" typelien="CITATION">Code des pensions civiles et militaires de retr... - art. R26 ter (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647461" naturetexte="CODE" nortexte="" num="L225-23" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L225-23 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000033022067" naturetexte="CODE" nortexte="" num="L3142-18" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3142-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018765742" naturetexte="CODE" nortexte="" num="L3142-26" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3142-26 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000038686636" naturetexte="CODE" nortexte="" num="1600-00 C" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 1600-00 C (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000055032575" naturetexte="CODE" nortexte="" num="81" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 81 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

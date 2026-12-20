@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031423947</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/42/39/LEGIARTI000031423947.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R2123-11-4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2016-01-01</DATE_DEBUT>
+<DATE_FIN>2026-05-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070633" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des collectivités territoriales" debut="1996-02-24" fin="2999-01-01" id_txt="LEGITEXT000006070633">Code général des collectivités territoriales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006088021">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006116647">DEUXIEME PARTIE : LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006135531">LIVRE Ier : ORGANISATION DE LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006149386">TITRE II : ORGANES DE LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006164951">CHAPITRE III : Conditions d'exercice des mandats municipaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006181417">Section 1 : Garanties accordées aux titulaires de mandats municipaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-10-04" fin="2999-01-01" id="LEGISCTA000006192652">Sous-section 3 : Garanties accordées à l'issue du mandat</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-10-04" etat="MODIFIE" fin="2016-01-01" id="LEGIARTI000006395771" num="R2123-11-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-01-01" etat="MODIFIE" fin="2026-05-20" id="LEGIARTI000031423947" num="R2123-11-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-05-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054112191" num="R2123-11-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pendant les six premiers mois de son versement son montant est égal à 80 % de la différence entre le montant de l'indemnité brute mensuelle, avant retenue à la source de l'imposition, que l'intéressé percevait pour l'exercice de ses fonctions électives, et l'ensemble des ressources perçues au titre des revenus du travail, des revenus de substitution ou des indemnités liées à d'autres mandats électifs. A compter du septième mois suivant le début de versement de l'allocation, son montant est porté à 40 %. </p>
+<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000399814" datesignatexte="2000-04-07" id="JORFTEXT000000399814" naturetexte="DECRET" nortexte="INTX0004021D" num="" numtexte="2000-318" sens="source" typelien="CODIFICATION">Décret n° 2000-318 du 7 avril 2000</LIEN>
+<LIEN cidtexte="JORFTEXT000031421481" datesignatexte="2015-11-03" id="LEGIARTI000031421867" naturetexte="DECRET" nortexte="INTB1512441D" num="1" numtexte="2015-1400" sens="cible" typelien="MODIFIE">DÉCRET n°2015-1400 du 3 novembre 2015 - art. 1</LIEN>
+</LIENS>
+</ARTICLE>

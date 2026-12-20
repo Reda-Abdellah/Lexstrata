@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006648647</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X323L03AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/64/86/LEGIARTI000006648647.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L323-3</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1988-01-01</DATE_DEBUT>
+<DATE_FIN>1992-01-03</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-21" fin="2999-01-01" id="LEGISCTA000006123879">Livre III : Placement et emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006139810">Titre II : Emploi</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2999-01-01" id="LEGISCTA000006154112">Chapitre III : Dispositions régissant l'emploi de certaines catégories de travailleurs</TITRE_TM>
+<TM>
+<TITRE_TM debut="1988-01-01" fin="2999-01-01" id="LEGISCTA000006170119">Section 1 : Obligation d'emploi des travailleurs handicapés, des mutilés de guerre et assimilés.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1988-01-01" id="LEGIARTI000006648646" num="L323-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-01-01" etat="MODIFIE" fin="1992-01-03" id="LEGIARTI000006648647" num="L323-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-01-03" etat="MODIFIE" fin="2006-01-01" id="LEGIARTI000006648648" num="L323-3" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2006-01-01" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006648649" num="L323-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>    Bénéficient de l'obligation d'emploi instituée par l'article L. 323-1 :<br/>
+<br/>    1° Les travailleurs reconnus handicapés par la commission technique d'orientation et de reclassement professionnel mentionnée à l'article L. 323-11 ;<br/>
+<br/>    2° Les victimes d'accidents du travail ou de maladies professionnelles ayant entraîné une incapacité permanente au moins égale à 10 p. 100 et titulaires d'une rente attribuée au titre du régime général de sécurité sociale ou de tout autre régime de protection sociale obligatoire ;<br/>
+<br/>    3° Les titulaires d'une pension d'invalidité attribuée au titre du régime général de sécurité sociale, de tout autre régime de protection sociale obligatoire ou au titre des dispositions régissant les agents publics à condition que l'invalidité des intéressés réduise au moins des deux tiers leur capacité de travail ou de gain ;<br/>
+<br/>    4° Les anciens militaires et assimilés, titulaires d'une pension militaire d'invalidité au titre du code des pensions militaires d'invalidité et des victimes de la guerre ;<br/>
+<br/>    5° Les veuves de guerre non remariées titulaires d'une pension au titre du même code, dont le conjoint militaire ou assimilé est décédé des suites d'une blessure ou d'une maladie imputable à un service de guerre ou alors qu'il était en possession d'un droit à pension militaire d'invalidité d'un taux au moins égal à 85 p. 100 ;<br/>
+<br/>    6° Les orphelins de guerre âgés de moins de vingt et un ans et les mères veuves non remariées ou les mères célibataires, dont respectivement le père ou l'enfant, militaire ou assimilé, est décédé des suites d'une blessure ou d'une maladie imputable à un service de guerre ou alors qu'il était en possession d'un droit à pension d'invalidité d'un taux au moins égal à 85 p. 100 ;<br/>
+<br/>    7° Les veuves de guerre remariées ayant au moins un enfant à charge issu du mariage avec le militaire ou assimilé décédé, lorsque ces veuves ont obtenu ou auraient été en droit d'obtenir, avant leur remariage, une pension dans les conditions prévues au 5° ci-dessus ;<br/>
+<br/>    8° Les femmes d'invalides internés pour aliénation mentale imputable à un service de guerre, si elles bénéficient de l'article L. 124 du code des pensions militaires d'invalidité et des victimes de la guerre.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000504704" datesignatexte="1983-07-13" id="LEGIARTI000006366489" naturetexte="LOI" nortexte="" num="6 sexies" numtexte="83-634" sens="cible" typelien="CITATION">Loi n°83-634 du 13 juillet 1983 - art. 6 sexies (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000038923682" naturetexte="LOI" nortexte="" num="62" numtexte="84-16" sens="cible" typelien="CITATION">Loi n° 84-16 du 11 janvier 1984 - art. 62 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000022450786" naturetexte="LOI" nortexte="" num="37 bis" numtexte="84-16" sens="cible" typelien="CITATION">Loi n°84-16 du 11 janvier 1984 - art. 37 bis (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000006450601" naturetexte="LOI" nortexte="" num="40 ter" numtexte="84-16" sens="cible" typelien="CITATION">Loi n°84-16 du 11 janvier 1984 - art. 40 ter (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000501099" datesignatexte="1984-01-11" id="LEGIARTI000030428508" naturetexte="LOI" nortexte="" num="60" numtexte="84-16" sens="cible" typelien="CITATION">Loi n°84-16 du 11 janvier 1984 - art. 60 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366729" naturetexte="LOI" nortexte="" num="35" numtexte="84-53" sens="cible" typelien="CITATION">Loi n°84-53 du 26 janvier 1984 - art. 35 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366746" naturetexte="LOI" nortexte="" num="38" numtexte="84-53" sens="cible" typelien="CITATION">Loi n°84-53 du 26 janvier 1984 - art. 38 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000020958487" naturetexte="LOI" nortexte="" num="54" numtexte="84-53" sens="cible" typelien="CITATION">Loi n°84-53 du 26 janvier 1984 - art. 54 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000022450781" naturetexte="LOI" nortexte="" num="60 bis" numtexte="84-53" sens="cible" typelien="CITATION">Loi n°84-53 du 26 janvier 1984 - art. 60 bis (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000320434" datesignatexte="1984-01-26" id="LEGIARTI000006366852" naturetexte="LOI" nortexte="" num="60 quinquies" numtexte="84-53" sens="cible" typelien="CITATION">Loi n°84-53 du 26 janvier 1984 - art. 60 quinquiès (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000006695838" naturetexte="LOI" nortexte="" num="27" numtexte="86-33" sens="cible" typelien="CITATION">Loi n°86-33 du 9 janvier 1986 - art. 27 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000020958495" naturetexte="LOI" nortexte="" num="38" numtexte="86-33" sens="cible" typelien="CITATION">Loi n°86-33 du 9 janvier 1986 - art. 38 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000022450791" naturetexte="LOI" nortexte="" num="46-1" numtexte="86-33" sens="cible" typelien="CITATION">Loi n°86-33 du 9 janvier 1986 - art. 46-1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000512459" datesignatexte="1986-01-09" id="LEGIARTI000006695918" naturetexte="LOI" nortexte="" num="47-2" numtexte="86-33" sens="cible" typelien="CITATION">Loi n°86-33 du 9 janvier 1986 - art. 47-2 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000699956" datesignatexte="1986-01-17" id="LEGIARTI000018401454" naturetexte="DECRET" nortexte="" num="34 bis" numtexte="86-83" sens="cible" typelien="CITATION">Décret n°86-83 du 17 janvier 1986 - art. 34 bis (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000699956" datesignatexte="1986-01-17" id="LEGIARTI000006486610" naturetexte="DECRET" nortexte="" num="42-4" numtexte="86-83" sens="cible" typelien="CITATION">Décret n°86-83 du 17 janvier 1986 - art. 42-4 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000699956" datesignatexte="1986-01-17" id="LEGIARTI000018401462" naturetexte="DECRET" nortexte="" num="56-1" numtexte="86-83" sens="cible" typelien="CITATION">Décret n°86-83 du 17 janvier 1986 - art. 56-1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000512481" datesignatexte="1987-07-10" id="LEGIARTI000006275301" naturetexte="LOI" nortexte="ASEX8700081L" num="1" numtexte="87-517" sens="source" typelien="MODIFICATION">Loi n°87-517 du 10 juillet 1987 - art. 1 () JORF 12 juillet 1987 en vigueur le 1er janvier 1988</LIEN>
+<LIEN cidtexte="JORFTEXT000000871608" datesignatexte="1988-02-15" id="LEGIARTI000017839065" naturetexte="DECRET" nortexte="INTB8800027D" num="32-4" numtexte="88-145" sens="cible" typelien="CITATION">Décret n°88-145 du 15 février 1988 - art. 32-4 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000871608" datesignatexte="1988-02-15" id="LEGIARTI000017839103" naturetexte="DECRET" nortexte="INTB8800027D" num="49-1" numtexte="88-145" sens="cible" typelien="CITATION">Décret n°88-145 du 15 février 1988 - art. 49-1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000885437" datesignatexte="1989-06-20" id="LEGIARTI000018653016" naturetexte="DECRET" nortexte="AGRE8900827D" num="30-3" numtexte="89-406" sens="cible" typelien="CITATION">Décret n°89-406 du 20 juin 1989 - art. 30-3 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000343794" datesignatexte="1991-02-06" id="LEGIARTI000031460145" naturetexte="DECRET" nortexte="SANH9002461D" num="32-1" numtexte="91-155" sens="cible" typelien="CITATION">Décret n°91-155 du 6 février 1991 - art. 32-1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000343794" datesignatexte="1991-02-06" id="LEGIARTI000006710159" naturetexte="DECRET" nortexte="SANH9002461D" num="38-3" numtexte="91-155" sens="cible" typelien="CITATION">Décret n°91-155 du 6 février 1991 - art. 38-3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000734275" datesignatexte="1995-02-20" id="LEGIARTI000006377410" naturetexte="DECRET" nortexte="FPPA9500025D" num="2" numtexte="95-179" sens="cible" typelien="CITATION">Décret n°95-179 du 20 février 1995 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000552351" datesignatexte="1995-03-06" id="LEGIARTI000006699495" naturetexte="DECRET" nortexte="SPSH9500248D" num="2" numtexte="95-252" sens="cible" typelien="CITATION">Décret n°95-252 du 6 mars 1995 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000169733" datesignatexte="1995-04-24" id="LEGIARTI000006377459" naturetexte="DECRET" nortexte="INTB9500097D" num="2" numtexte="95-473" sens="cible" typelien="CITATION">Décret n°95-473 du 24 avril 1995 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000169030" datesignatexte="1995-06-14" id="LEGIARTI000006442562" naturetexte="DECRET" nortexte="MENX9500043D" num="3" numtexte="95-787" sens="cible" typelien="CITATION">Décret n°95-787 du 14 juin 1995 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000189567" datesignatexte="1995-08-19" id="LEGIARTI000006667211" naturetexte="DECRET" nortexte="TEFE9500831D" num="5" numtexte="95-925" sens="cible" typelien="CITATION">Décret n°95-925 du 19 août 1995 - art. 5 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000189567" datesignatexte="1995-08-19" id="LEGIARTI000006667219" naturetexte="DECRET" nortexte="TEFE9500831D" num="9" numtexte="95-925" sens="cible" typelien="CITATION">Décret n°95-925 du 19 août 1995 - art. 9 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000189231" datesignatexte="1995-08-17" id="LEGIARTI000006479882" naturetexte="DECRET" nortexte="ECOB9560037D" num="1" numtexte="95-933" sens="cible" typelien="CITATION">Décret n°95-933 du 17 août 1995 - art. 1 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000749843" datesignatexte="1997-05-16" id="LEGIARTI000006484694" naturetexte="DECRET" nortexte="FPPA9700046D" num="1" numtexte="97-498" sens="cible" typelien="CITATION">Décret n°97-498 du 16 mai 1997 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000383821" datesignatexte="1997-07-10" id="LEGIARTI000006485473" naturetexte="DECRET" nortexte="MENX9700065D" num="2-1" numtexte="97-758" sens="cible" typelien="CITATION">Décret n°97-758 du 10 juillet 1997 - art. 2-1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000575862" datesignatexte="1998-12-29" id="LEGIARTI000006671016" naturetexte="ARRETE" nortexte="MESF9811339A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 29 décembre 1998 - art. 1 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000403368" datesignatexte="2002-03-25" id="LEGIARTI000006209519" naturetexte="DECRET" nortexte="MESF0210302D" num="2" numtexte="2002-400" sens="cible" typelien="CITATION">Décret n°2002-400 du 25 mars 2002 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000771868" datesignatexte="2002-04-16" id="LEGIARTI000006210245" naturetexte="DECRET" nortexte="MESF0210404D" num="2" numtexte="2002-518" sens="cible" typelien="CITATION">Décret n°2002-518 du 16 avril 2002 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000597616" datesignatexte="2003-08-01" id="LEGIARTI000006221902" naturetexte="DECRET" nortexte="BUDB0360019D" num="1" numtexte="2003-724" sens="cible" typelien="CITATION">Décret n°2003-724 du 1 août 2003 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000603025" datesignatexte="2004-06-03" id="LEGIARTI000006231145" naturetexte="DECRET" nortexte="DEFP0400497D" num="1" numtexte="2004-485" sens="cible" typelien="CITATION">Décret n°2004-485 du 3 juin 2004 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000235453" datesignatexte="2004-07-29" id="LEGIARTI000031840348" naturetexte="DECRET" nortexte="FPPA0410010D" num="13" numtexte="2004-777" sens="cible" typelien="CITATION">Décret n°2004-777 du 29 juillet 2004 - art. 13 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000814863" datesignatexte="2006-05-03" id="LEGIARTI000038695622" naturetexte="DECRET" nortexte="FPPA0600034D" num="2" numtexte="2006-501" sens="cible" typelien="CITATION">Décret n°2006-501 du 3 mai 2006 - art. 2 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000469540" datesignatexte="2007-10-15" id="LEGIARTI000006417121" naturetexte="DECRET" nortexte="BCFF0758784D" num="16" numtexte="2007-1470" sens="cible" typelien="CITATION">Décret n°2007-1470 du 15 octobre 2007 - art. 16 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000017755137" datesignatexte="2007-12-24" id="LEGIARTI000017785279" naturetexte="DECRET" nortexte="IOCB0761137D" num="25" numtexte="2007-1829" sens="cible" typelien="CITATION">Décret n°2007-1829
+ du 24 décembre 2007 - art. 25</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="JORFTEXT000021637465" datesignatexte="2010-01-06" id="LEGIARTI000021689719" naturetexte="DECRET" nortexte="SJSH0818851D" num="19" numtexte="2010-19" sens="cible" typelien="CITATION">Décret n°2010-19 du 6 janvier 2010 - art. 19</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="JORFTEXT000030337354" datesignatexte="2015-02-13" id="LEGIARTI000038936364" naturetexte="ARRETE" nortexte="MENH1503250A" num="6" numtexte="" sens="cible" typelien="CITATION">ARRÊTÉ du 13 février 2015 - art. 6 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000030337305" datesignatexte="2015-02-13" id="LEGIARTI000033057076" naturetexte="ARRETE" nortexte="MENH1503252A" num="6" numtexte="" sens="cible" typelien="CITATION">ARRÊTÉ du 13 février 2015 - art. 6 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000030337354" datesignatexte="2015-02-13" id="LEGIARTI000038936381" naturetexte="ARRETE" nortexte="MENH1503250A" num="8" numtexte="" sens="cible" typelien="CITATION">ARRÊTÉ du 13 février 2015 - art. 8 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000030337305" datesignatexte="2015-02-13" id="LEGIARTI000030338332" naturetexte="ARRETE" nortexte="MENH1503252A" num="8" numtexte="" sens="cible" typelien="CITATION">ARRÊTÉ du 13 février 2015 - art. 8 (M)</LIEN>
+
+
+
+
+
+<LIEN cidtexte="JORFTEXT000033011475" datesignatexte="2016-07-12" id="LEGIARTI000033043061" naturetexte="ARRETE" nortexte="MENH1615906A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 juillet 2016 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000033011475" datesignatexte="2016-07-12" id="LEGIARTI000033043063" naturetexte="ARRETE" nortexte="MENH1615906A" num="4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 juillet 2016 - art. 4</LIEN>
+
+
+
+<LIEN cidtexte="JORFTEXT000038918987" datesignatexte="2019-07-23" id="LEGIARTI000038919534" naturetexte="ARRETE" nortexte="ESRH1922314A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 juillet 2019 - art. 3</LIEN>
+<LIEN cidtexte="JORFTEXT000038918987" datesignatexte="2019-07-23" id="LEGIARTI000038919536" naturetexte="ARRETE" nortexte="ESRH1922314A" num="4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 juillet 2019 - art. 4</LIEN>
+<LIEN cidtexte="JORFTEXT000047183295" datesignatexte="2023-02-06" id="LEGIARTI000047184436" naturetexte="ARRETE" nortexte="ESRH2302388A" num="17" numtexte="" sens="cible" typelien="CITATION">Arrêté du 6 février 2023 - art. 17 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000047183295" datesignatexte="2023-02-06" id="LEGIARTI000047184408" naturetexte="ARRETE" nortexte="ESRH2302388A" num="5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 6 février 2023 - art. 5 (V)</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018517469" naturetexte="CODE" nortexte="" num="D323-10-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D323-10-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018517564" naturetexte="CODE" nortexte="" num="D323-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D323-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018517559" naturetexte="CODE" nortexte="" num="D323-2-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D323-2-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018517554" naturetexte="CODE" nortexte="" num="D323-2-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D323-2-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018517543" naturetexte="CODE" nortexte="" num="D323-2-4" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D323-2-4 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647248" naturetexte="CODE" nortexte="" num="L212-4-1-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L212-4-1-1 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647275" naturetexte="CODE" nortexte="" num="L212-4-12" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L212-4-12 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648640" naturetexte="CODE" nortexte="" num="L323-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L323-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648760" naturetexte="CODE" nortexte="" num="L323-11" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L323-11 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000021808809" naturetexte="CODE" nortexte="" num="L323-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L323-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648290" naturetexte="CODE" nortexte="" num="L323-4-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L323-4-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006649722" naturetexte="CODE" nortexte="" num="L432-3" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L432-3 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018882112" naturetexte="CODE" nortexte="" num="L5212-13" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L5212-13 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006903694" naturetexte="CODE" nortexte="" num="L5212-13" numtexte="" sens="cible" typelien="CONCORDANCE">Code du travail - art. L5212-13 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651781" naturetexte="CODE" nortexte="" num="L900-5-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L900-5-1 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651697" naturetexte="CODE" nortexte="" num="L982-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L982-1 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018515340" naturetexte="CODE" nortexte="" num="R322-7-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R322-7-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809541" naturetexte="CODE" nortexte="" num="R323-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514883" naturetexte="CODE" nortexte="" num="R323-120" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-120 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514877" naturetexte="CODE" nortexte="" num="R323-121" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-121 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018514872" naturetexte="CODE" nortexte="" num="R323-122" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-122 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018515118" naturetexte="CODE" nortexte="" num="R323-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018515109" naturetexte="CODE" nortexte="" num="R323-3-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-3-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809198" naturetexte="CODE" nortexte="" num="R323-9" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-9 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018515067" naturetexte="CODE" nortexte="" num="R323-9-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R323-9-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018509338" naturetexte="CODE" nortexte="" num="R831-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R831-1 (VT)</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1924-04-26 ART. 3 (PARTIE)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1924-04-26 art. 3</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006074068" datesignatexte="2999-01-01" id="LEGIARTI000006794365" naturetexte="CODE" nortexte="" num="L124" numtexte="" sens="source" typelien="CITATION">Code des pensions militaires d'invalidité et des v - art. L124 (M)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006652318</ID>
+<ANCIEN_ID>AELXXXXXXXX353L006AXXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/23/LEGIARTI000006652318.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L353-6</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2003-08-02</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072026" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code monétaire et financier" debut="2001-01-01" fin="2999-01-01" id_txt="LEGITEXT000006072026">Code monétaire et financier</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006101336">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006123907">Livre III : Les services</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006139979">Titre V : Dispositions pénales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2001-01-01" fin="2999-01-01" id="LEGISCTA000006154467">Chapitre III : Infractions relatives au démarchage</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-08-02" fin="2999-01-01" id="LEGISCTA000006170851">Section 2 : Opérations sur matières précieuses et billets de banque étrangers</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-01-01" etat="MODIFIE" fin="2003-08-02" id="LEGIARTI000006652317" num="L353-6" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2003-08-02" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000006652318" num="L353-6" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Est puni d'un emprisonnement de six mois et d'une amende de 9 000 euros, le fait, pour toute personne, de méconnaître les obligations prescrites au titre des opérations sur matières précieuses et des billets de banque, par les articles L. 342-1 à L. 342-3. <br/>
+<br/>La saisie et la confiscation des matières mentionnées aux articles L. 342-1 à L. 342-3 sont obligatoires.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000691946" datesignatexte="1885-03-28" id="LEGIARTI000006777226" naturetexte="LOI" nortexte="" num="16" numtexte="" sens="cible" typelien="CONCORDE">Loi n°1885-03-28 du 28 mars 1885 - art. 16 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000574489" datesignatexte="2000-12-14" id="LEGITEXT000005630278" naturetexte="ORDONNANCE" nortexte="ECOX0000098R" num="" numtexte="2000-1223" sens="source" typelien="CODIFICATION">Ordonnance n° 2000-1223 du 14 décembre 2000 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000428977" datesignatexte="2003-08-01" id="LEGIARTI000006713450" naturetexte="LOI" nortexte="ECOX0200186L" num="50" numtexte="2003-706" sens="source" typelien="MODIFICATION">Loi n°2003-706 du 1 août 2003 - art. 50 (V) JORF 2 août 2003</LIEN>
+<LIEN cidtexte="JORFTEXT000000428977" datesignatexte="2003-08-01" id="LEGIARTI000006713473" naturetexte="LOI" nortexte="ECOX0200186L" num="53" numtexte="2003-706" sens="source" typelien="MODIFICATION">Loi n°2003-706 du 1 août 2003 - art. 53 () JORF 2 août 2003</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006652230" naturetexte="CODE" nortexte="" num="L342-1" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L342-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006652319" naturetexte="CODE" nortexte="" num="L353-7" numtexte="" sens="source" typelien="CONCORDANCE">Code monétaire et financier - art. L353-7 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006663015" naturetexte="CODE" nortexte="" num="L733-11" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L733-11 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000036601793" naturetexte="CODE" nortexte="" num="L743-10-1" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L743-10-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006664303" naturetexte="CODE" nortexte="" num="L743-11" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L743-11 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000050379015" naturetexte="CODE" nortexte="" num="L752-21" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L752-21 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000036602053" naturetexte="CODE" nortexte="" num="L753-10-1" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L753-10-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006665756" naturetexte="CODE" nortexte="" num="L753-11" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L753-11 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000050379102" naturetexte="CODE" nortexte="" num="L753-21" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L753-21 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000050379154" naturetexte="CODE" nortexte="" num="L754-20" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L754-20 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000036602617" naturetexte="CODE" nortexte="" num="L763-10-1" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L763-10-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000006667023" naturetexte="CODE" nortexte="" num="L763-11" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L763-11 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Loi 1885-03-28 art. 16</LIEN>
+</LIENS>
+</ARTICLE>

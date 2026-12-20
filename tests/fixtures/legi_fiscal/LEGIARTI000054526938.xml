@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054526938</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/52/69/LEGIARTI000054526938.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L211-1</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2027-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000044595989" date_publi="2021-12-30" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des impositions sur les biens et services" debut="2022-01-01" fin="2999-01-01" id_txt="LEGITEXT000044595989">Code des impositions sur les biens et services</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000044604259">PARTIE LÉGISLATIVE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2027-01-01" fin="2999-01-01" id="LEGISCTA000054526946">Livre II : TAXE SUR LA VALEUR AJOUTÉE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2027-01-01" fin="2999-01-01" id="LEGISCTA000054526942">Titre Ier : RÉGIME GÉNÉRAL DE LA TAXE DUE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2027-01-01" fin="2999-01-01" id="LEGISCTA000054526940">Chapitre Ier : CHAMP D'APPLICATION</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2027-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000054526938" num="L211-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 19 de l'ordonnance n° 2026-671 du 27 juillet 2026, ces dispositions, dans leur rédaction issue de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2027.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les règles relatives au champ d'application du régime général de la taxe sur la valeur ajoutée sont déterminées par les dispositions du titre I<sup>er</sup> du livre Ier et par celles du présent chapitre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGISCTA000054513675" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des impositions sur les biens et services -  Chapitre Ier : CHAMP D'APPLICATION (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000044595989" datesignatexte="2999-01-01" id="LEGISCTA000044597969" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code des impositions sur les biens et services -  Titre Ier : ÉLÉMENTS TAXABLES ET TERRITOIRES (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000054497160" datesignatexte="2026-07-27" id="LEGIARTI000054506554" naturetexte="ORDONNANCE" nortexte="ECOE2610185R" num="" numtexte="2026-671" sens="cible" typelien="CREE">Ordonnance n°2026-671 du 27 juillet 2026 - art.</LIEN>
+</LIENS>
+</ARTICLE>

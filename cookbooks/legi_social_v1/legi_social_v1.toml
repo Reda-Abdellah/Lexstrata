@@ -1,0 +1,89 @@
+# Déclaration des codes sociaux tirés de LEGI : ce que
+# `juris.py build --fond legi` exécute, et les seuils qu'il rapporte.
+#
+# Lue par juris/cookbook/declaration.py (tomllib, décision 0003). Schéma fermé :
+# une clé que le code ne lit pas est refusée, un paramètre que l'appel
+# n'accepte pas aussi. Le descriptif de la source est dans README.md.
+#
+# Anciennement `legi_code_travail_v1` (1.0.0 : Code du travail, DATA-08 ;
+# 1.1.0 : étage 4, DATA-03). Renommé par DATA-14 quand le périmètre est
+# devenu la pyramide sociale (décision 0016, à valider par Reda).
+
+[cookbook]
+name = "legi_social_v1"
+version = "1.3.0"   # 1.3.0 : NOTA lu par l'étage 1 (DATA-13) ; 1.2.0 : sécurité sociale et
+                    # action sociale, étage 4 sur tout code en base (DATA-14)
+fond = "legi"
+
+# L'acquisition (`juris.py sync --fond legi --include-global --apply`) précède
+# `build` et n'est pas un étage de cette déclaration.
+
+[[stages]]
+id = 1
+name = "parsing"
+llm = false
+kind = "parser"
+call = "juris.cookbook.stages.stage1_legi:LegiParser"
+# Le périmètre : les textes LEGI ingérés, lus sur le chemin de chaque fichier
+# de l'archive. Identifiants relevés sur les XML (`texte/version`, `ID` et
+# `TITREFULL`) :
+#   LEGITEXT000006072050  Code du travail (ANCIEN_ID CTRAVAIL), ancien code
+#                         d'avant le 1er mai 2008 compris : la source le
+#                         publie dans le même texte, sous trois subdivisions
+#                         « … ancienne » (DATA-08) ;
+#   LEGITEXT000006073189  Code de la sécurité sociale (DATA-14) ;
+#   LEGITEXT000006074069  Code de l'action sociale et des familles (DATA-14).
+# Ajouter un texte ici relit, à `build` sans `--force`, chaque archive déjà
+# rejouée pour ce seul texte (idempotence par archive et par périmètre,
+# DATA-14) ; le rejeu suivant ne fait rien.
+# Depuis 1.3.0, l'étage garde aussi le NOTA de chaque rédaction (`nodes.nota`,
+# DATA-13). Une base rejouée avant ne l'a pas : `build --fond legi --force`
+# (le seuil `nota_lu_pct` le rapporte).
+params = { textes = ["LEGITEXT000006072050", "LEGITEXT000006073189", "LEGITEXT000006074069"] }
+
+# Pas d'étage 2 : la datation de l'opposabilité par arrêté d'extension est
+# propre aux conventions collectives (KALI). Une loi est opposable à son
+# entrée en vigueur, que DATE_DEBUT porte déjà.
+
+[[stages]]
+id = 3
+name = "chroniques"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage3_chronicle:build_chronicles"
+# Le même étage que KALI, sans modification : VERSIONS/LIEN_ART a la même
+# forme dans LEGI. Il recalcule les chroniques de toute la base, KALI
+# compris ; les composantes de deux fonds ne se touchent pas, celles de KALI
+# restent identiques.
+
+[[stages]]
+id = 4
+name = "resolution_renvois"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage4_renvois:resoudre_renvois"
+# Renvois KALI → codes en base (DATA-03 pour le Code du travail, DATA-14 pour
+# tout code). Le même étage que KALI : il recalcule toute la table `renvois`
+# sur la base, et n'écrit que ce qui change. Déclaré ici pour qu'une nouvelle
+# rédaction d'un code (delta LEGI) soit prise en compte sans rejouer KALI.
+
+# ── Seuils ────────────────────────────────────────────────────────────────
+# Mesurés sur les articles LEGI seulement (la base porte aussi KALI).
+# Fixés avant la première mesure ; rapportés, pas appliqués (décision 0003).
+
+[[quality_gates]]
+metric = "chroniques_avec_chevauchement"
+op = "=="
+value = 0
+
+[[quality_gates]]
+metric = "chevauchements_consignes_pct"
+op = ">="
+value = 100.0
+
+[[quality_gates]]
+# Rédactions d'articles LEGI dont le NOTA est lu (vide compris). Sous 100 % :
+# des nœuds ont été écrits avant DATA-13, rejouer avec `--force`.
+metric = "nota_lu_pct"
+op = ">="
+value = 100.0

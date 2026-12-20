@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006313386</ID>
+<ANCIEN_ID>FAAACGIXXXX1954AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/31/33/LEGIARTI000006313386.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1954</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>1950-04-30</DATE_DEBUT>
+<DATE_FIN>1982-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1972-08-30" fin="2006-01-01" id="LEGISCTA000006084262">RECOUVREMENT DE L'IMPOT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="1986-12-31" id="LEGISCTA000006114513">DEGREVEMENTS ET RESTITUTIONS D'IMPOTS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-07-01" fin="1984-07-20" id="LEGISCTA000006133922">JURIDICTION CONTENTIEUSE.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="1950-04-30" etat="TRANSFERE" fin="1982-01-01" id="LEGIARTI000006313386" num="1954" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>En matière d’expropriation pour cause d’utilité pubiiuue, les droits perçus sur les acquisitions amiables faites antérieurement aux arrêtés de cessibilité sont restitués lorsque dans les délais fixés par l’article 1984 ci-après, il est justifié que les immeubles acquis sont compris dans ces arrêtés. La restitution des droits ne peut s’appliquer qu’à la portion des immeubles qui a été reconnue nécessaire à l’exécution des travaux.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000496040" datesignatexte="1950-04-06" id="LEGIARTI000047498856" naturetexte="DECRET" nortexte="" num="Annexe" numtexte="50-478" sens="source" typelien="CREATION">Décret n° 50-478 du 6 avril 1950 - art. Annexe</LIEN>
+<LIEN cidtexte="JORFTEXT000000701292" datesignatexte="1981-09-15" id="JORFARTI000001496489" naturetexte="DECRET" nortexte="" num="2" numtexte="81-859" sens="source" typelien="TRANSFERT">Décret n° 81-859 du 15 septembre 1981 - art. 2, v. init.</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">EDITION 1979-07-01</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Livre des procédures fiscales - Art. L280</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IDCC>
+<META>
+<META_COMMUN>
+<ID>KALICONT000005635976</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635976.xml</URL>
+<NATURE>TI</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_CONTENEUR>
+<TITRE>Accord du 28 décembre 1994 portant création de l'organisme paritaire collecteur agréé des fonds de la formation OPCA "Transport"</TITRE>
+<ETAT>PERIME</ETAT>
+<NUM/>
+
+<DATE_PUBLI>1995-05-20</DATE_PUBLI>
+</META_CONTENEUR>
+</META_SPEC>
+</META>
+<STRUCTURE_TXT>
+<TM niv="1">
+<TITRE_TM>Texte de base</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005667265" titretxt="Création de l'organisme paritaire collecteur agréé des fonds de la formation OPCA &quot;Transport&quot;"/>
+</TM>
+<TM niv="1">
+<TITRE_TM>Textes Attachés</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005667267" titretxt="Champ de compétence de l'OPCA &quot;Transports&quot;"/>
+<LIEN_TXT idtxt="KALITEXT000005667269" titretxt="Nouvelle annexe relative au champ de compétence"/>
+<LIEN_TXT idtxt="KALITEXT000023950439" titretxt="OTRE"/>
+<LIEN_TXT idtxt="KALITEXT000030236854" titretxt="Révision de l'OPCA &quot; Transports &quot;"/>
+</TM>
+<TM niv="1">
+<TITRE_TM>Textes Salaires</TITRE_TM>
+</TM>
+<TM niv="1">
+<TITRE_TM>Textes Extensions</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000005667271" titretxt="ARRETE du 31 octobre 2006"/>
+</TM>
+</STRUCTURE_TXT>
+<TXTS_ISO/>
+<ACTS_PRO>
+<ACT_PRO>Transports routiers et activités auxiliaires du transport</ACT_PRO>
+<ACT_PRO>Manutention portuaire</ACT_PRO>
+<ACT_PRO>Personnel sédentaire des entreprises de navigation</ACT_PRO>
+<ACT_PRO>Agences de voyages et de tourisme : personnels, guides accompagnateurs et accompagnateurs</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH>
+<NUM_BROCH>3273</NUM_BROCH>
+<NUM_BROCH>3099</NUM_BROCH>
+<NUM_BROCH>3216</NUM_BROCH>
+<NUM_BROCH>3085</NUM_BROCH>
+<NUM_BROCH>3061</NUM_BROCH>
+</NUMS_BROCH>
+
+
+</IDCC>

@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000047861304</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/47/86/13/LEGIARTI000047861304.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1</NUM>
+
+<ETAT>ABROGE</ETAT>
+
+<DATE_DEBUT>2023-07-20</DATE_DEBUT>
+<DATE_FIN>2026-05-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006071570" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des douanes" debut="1949-01-01" fin="2999-01-01" id_txt="LEGITEXT000006071570">Code des douanes</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2026-05-01" id="LEGISCTA000006099258">Titre Ier : Principes généraux du régime des douanes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1949-01-01" fin="2026-05-01" id="LEGISCTA000006122070">Chapitre Ier : Généralités.</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1963-07-12" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000006615334" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2023-07-20" id="LEGIARTI000023260860" num="1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2023-07-20" etat="ABROGE" fin="2026-05-01" id="LEGIARTI000047861304" num="1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>1. Le territoire douanier comprend les territoires et les eaux territoriales de la France continentale, de la Corse, des îles françaises voisines du littoral, de la Guadeloupe, de la Guyane, de la Martinique, de La Réunion, de Mayotte et de Saint-Martin.</p>
+<p>2. Des zones franches, soustraites à tout ou partie du régime des douanes, peuvent être constituées dans les territoires susvisés.</p>
+<p>3. Des territoires ou parties de territoires étrangers peuvent être inclus dans le territoire douanier.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000317510" datesignatexte="1968-12-30" id="LEGIARTI000006624357" naturetexte="LOI" nortexte="" num="15" numtexte="68-1181" sens="cible" typelien="CITATION">Loi n° 68-1181 du 30 décembre 1968 - art. 15 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGITEXT000006057758" naturetexte="ARRETE" nortexte="AGRG8701444A" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619107" naturetexte="ARRETE" nortexte="AGRG8701444A" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619126" naturetexte="ARRETE" nortexte="AGRG8701444A" num="10" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 10 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619127" naturetexte="ARRETE" nortexte="AGRG8701444A" num="11" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619128" naturetexte="ARRETE" nortexte="AGRG8701444A" num="12" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 12 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619129" naturetexte="ARRETE" nortexte="AGRG8701444A" num="13" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 13 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619130" naturetexte="ARRETE" nortexte="AGRG8701444A" num="14" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 14 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619131" naturetexte="ARRETE" nortexte="AGRG8701444A" num="15" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 15 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619132" naturetexte="ARRETE" nortexte="AGRG8701444A" num="16" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 16 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619133" naturetexte="ARRETE" nortexte="AGRG8701444A" num="17" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 17 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619134" naturetexte="ARRETE" nortexte="AGRG8701444A" num="18" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 18 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619135" naturetexte="ARRETE" nortexte="AGRG8701444A" num="19" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 19 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619118" naturetexte="ARRETE" nortexte="AGRG8701444A" num="2" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619136" naturetexte="ARRETE" nortexte="AGRG8701444A" num="20" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 20 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619137" naturetexte="ARRETE" nortexte="AGRG8701444A" num="21" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 21 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619138" naturetexte="ARRETE" nortexte="AGRG8701444A" num="22" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 22 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619119" naturetexte="ARRETE" nortexte="AGRG8701444A" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619120" naturetexte="ARRETE" nortexte="AGRG8701444A" num="4" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619121" naturetexte="ARRETE" nortexte="AGRG8701444A" num="5" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619122" naturetexte="ARRETE" nortexte="AGRG8701444A" num="6" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619123" naturetexte="ARRETE" nortexte="AGRG8701444A" num="7" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619124" naturetexte="ARRETE" nortexte="AGRG8701444A" num="8" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619125" naturetexte="ARRETE" nortexte="AGRG8701444A" num="9" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619117" naturetexte="ARRETE" nortexte="AGRG8701444A" num="Annexe V" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. Annexe Ab (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619108" naturetexte="ARRETE" nortexte="AGRG8701444A" num="Annexe I" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. Annexe I (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619115" naturetexte="ARRETE" nortexte="AGRG8701444A" num="Annexe IV" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. Annexe IAb (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619109" naturetexte="ARRETE" nortexte="AGRG8701444A" num="Annexe II" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. Annexe II (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000340492" datesignatexte="1987-06-15" id="LEGIARTI000006619111" naturetexte="ARRETE" nortexte="AGRG8701444A" num="Annexe III" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juin 1987 - art. Annexe III (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGITEXT000006057822" naturetexte="ARRETE" nortexte="AGRG8701577A" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGITEXT000006057823" naturetexte="ARRETE" nortexte="AGRG8701578A" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGITEXT000006057824" naturetexte="ARRETE" nortexte="AGRG8701580A" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGITEXT000006057826" naturetexte="ARRETE" nortexte="AGRG8701579A" num="" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617895" naturetexte="ARRETE" nortexte="AGRG8701579A" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617926" naturetexte="ARRETE" nortexte="AGRG8701580A" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617863" naturetexte="ARRETE" nortexte="AGRG8701577A" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617884" naturetexte="ARRETE" nortexte="AGRG8701578A" num="1" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 1 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617905" naturetexte="ARRETE" nortexte="AGRG8701579A" num="10" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 10 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617872" naturetexte="ARRETE" nortexte="AGRG8701577A" num="10" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 10 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617936" naturetexte="ARRETE" nortexte="AGRG8701580A" num="10" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 10 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617937" naturetexte="ARRETE" nortexte="AGRG8701580A" num="11" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617906" naturetexte="ARRETE" nortexte="AGRG8701579A" num="11" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617873" naturetexte="ARRETE" nortexte="AGRG8701577A" num="11" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 11 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617907" naturetexte="ARRETE" nortexte="AGRG8701579A" num="12" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 12 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617874" naturetexte="ARRETE" nortexte="AGRG8701577A" num="12" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 12 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617938" naturetexte="ARRETE" nortexte="AGRG8701580A" num="12" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 12 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617908" naturetexte="ARRETE" nortexte="AGRG8701579A" num="13" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 13 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617939" naturetexte="ARRETE" nortexte="AGRG8701580A" num="13" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 13 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617909" naturetexte="ARRETE" nortexte="AGRG8701579A" num="14" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 14 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617940" naturetexte="ARRETE" nortexte="AGRG8701580A" num="14" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 14 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617941" naturetexte="ARRETE" nortexte="AGRG8701580A" num="15" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 15 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617910" naturetexte="ARRETE" nortexte="AGRG8701579A" num="15" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 15 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617911" naturetexte="ARRETE" nortexte="AGRG8701579A" num="16" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 16 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617942" naturetexte="ARRETE" nortexte="AGRG8701580A" num="16" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 16 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617912" naturetexte="ARRETE" nortexte="AGRG8701579A" num="17" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 17 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617944" naturetexte="ARRETE" nortexte="AGRG8701580A" num="17" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 17 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617945" naturetexte="ARRETE" nortexte="AGRG8701580A" num="18" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 18 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617913" naturetexte="ARRETE" nortexte="AGRG8701579A" num="18" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 18 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617914" naturetexte="ARRETE" nortexte="AGRG8701579A" num="19" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 19 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617946" naturetexte="ARRETE" nortexte="AGRG8701580A" num="19" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 19 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617897" naturetexte="ARRETE" nortexte="AGRG8701579A" num="2" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617885" naturetexte="ARRETE" nortexte="AGRG8701578A" num="2" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617864" naturetexte="ARRETE" nortexte="AGRG8701577A" num="2" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617927" naturetexte="ARRETE" nortexte="AGRG8701580A" num="2" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 2 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617915" naturetexte="ARRETE" nortexte="AGRG8701579A" num="20" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 20 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617916" naturetexte="ARRETE" nortexte="AGRG8701579A" num="21" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 21 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617918" naturetexte="ARRETE" nortexte="AGRG8701579A" num="22" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 22 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617919" naturetexte="ARRETE" nortexte="AGRG8701579A" num="23" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 23 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617920" naturetexte="ARRETE" nortexte="AGRG8701579A" num="24" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 24 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617928" naturetexte="ARRETE" nortexte="AGRG8701580A" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617898" naturetexte="ARRETE" nortexte="AGRG8701579A" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617865" naturetexte="ARRETE" nortexte="AGRG8701577A" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617886" naturetexte="ARRETE" nortexte="AGRG8701578A" num="3" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617899" naturetexte="ARRETE" nortexte="AGRG8701579A" num="4" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617929" naturetexte="ARRETE" nortexte="AGRG8701580A" num="4" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617887" naturetexte="ARRETE" nortexte="AGRG8701578A" num="4" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617866" naturetexte="ARRETE" nortexte="AGRG8701577A" num="4" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617930" naturetexte="ARRETE" nortexte="AGRG8701580A" num="5" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617888" naturetexte="ARRETE" nortexte="AGRG8701578A" num="5" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617867" naturetexte="ARRETE" nortexte="AGRG8701577A" num="5" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617900" naturetexte="ARRETE" nortexte="AGRG8701579A" num="5" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617931" naturetexte="ARRETE" nortexte="AGRG8701580A" num="6" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617868" naturetexte="ARRETE" nortexte="AGRG8701577A" num="6" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617901" naturetexte="ARRETE" nortexte="AGRG8701579A" num="6" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617889" naturetexte="ARRETE" nortexte="AGRG8701578A" num="6" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 6 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617890" naturetexte="ARRETE" nortexte="AGRG8701578A" num="7" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617902" naturetexte="ARRETE" nortexte="AGRG8701579A" num="7" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617869" naturetexte="ARRETE" nortexte="AGRG8701577A" num="7" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617932" naturetexte="ARRETE" nortexte="AGRG8701580A" num="7" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 7 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617933" naturetexte="ARRETE" nortexte="AGRG8701580A" num="8" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617870" naturetexte="ARRETE" nortexte="AGRG8701577A" num="8" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617903" naturetexte="ARRETE" nortexte="AGRG8701579A" num="8" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 8 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617904" naturetexte="ARRETE" nortexte="AGRG8701579A" num="9" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617871" naturetexte="ARRETE" nortexte="AGRG8701577A" num="9" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617935" naturetexte="ARRETE" nortexte="AGRG8701580A" num="9" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. 9 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682648" datesignatexte="1987-07-15" id="LEGIARTI000006617921" naturetexte="ARRETE" nortexte="AGRG8701579A" num="Annexe" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617891" naturetexte="ARRETE" nortexte="AGRG8701578A" num="Annexe I" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe I (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617876" naturetexte="ARRETE" nortexte="AGRG8701577A" num="Annexe I" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe I (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617923" naturetexte="ARRETE" nortexte="AGRG8701580A" num="Annexe I" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe I (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000495679" datesignatexte="1987-07-15" id="LEGIARTI000006617924" naturetexte="ARRETE" nortexte="AGRG8701580A" num="Annexe II" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe II (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617892" naturetexte="ARRETE" nortexte="AGRG8701578A" num="Annexe II" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe II (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617877" naturetexte="ARRETE" nortexte="AGRG8701577A" num="Annexe II" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe II (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000682646" datesignatexte="1987-07-15" id="LEGIARTI000006617893" naturetexte="ARRETE" nortexte="AGRG8701578A" num="Annexe III" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe III (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617878" naturetexte="ARRETE" nortexte="AGRG8701577A" num="Annexe III" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe III (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617879" naturetexte="ARRETE" nortexte="AGRG8701577A" num="Annexe IV" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe IV (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617880" naturetexte="ARRETE" nortexte="AGRG8701577A" num="Annexe V" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe V (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000321808" datesignatexte="1987-07-15" id="LEGIARTI000006617882" naturetexte="ARRETE" nortexte="AGRG8701577A" num="Annexe VI" numtexte="" sens="cible" typelien="TXT_SOURCE">Arrêté du 15 juillet 1987 - art. Annexe VI (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000396746" datesignatexte="1999-08-03" id="LEGIARTI000006617037" naturetexte="DECRET" nortexte="ECOD9970011D" num="2" numtexte="99-723" sens="cible" typelien="CITATION">Décret n°99-723 du 3 août 1999 - art. 2 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000000597363" datesignatexte="2002-06-14" id="LEGIARTI000031967633" naturetexte="ARRETE" nortexte="ECOD0270006A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 14 juin 2002 - art. 3 (Ab)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000025804430" datesignatexte="2012-05-04" id="LEGITEXT000025831605" naturetexte="ARRETE" nortexte="BCRD1207941A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 4 mai 2012 (V)</LIEN>
+
+
+
+<LIEN cidtexte="JORFTEXT000032482257" datesignatexte="2016-04-13" id="LEGIARTI000032483847" naturetexte="ARRETE" nortexte="FCPD1610130A" num="5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 13 avril 2016 - art. 5 (M)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000032791165" datesignatexte="2016-05-09" id="LEGIARTI000053964667" naturetexte="ARRETE" nortexte="FCPD1612200A" num="3" numtexte="" sens="cible" typelien="CITATION">Arrêté du 9 mai 2016 - art. 3 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000047858021" datesignatexte="2023-07-18" id="LEGIARTI000047858885" naturetexte="LOI" nortexte="ECOD2306819L" num="37" numtexte="2023-610" sens="cible" typelien="MODIFIE">LOI n°2023-610 du 18 juillet 2023 - art. 37 (VT)</LIEN>
+<LIEN cidtexte="JORFTEXT000053791010" datesignatexte="2026-04-08" id="LEGIARTI000053799994" naturetexte="ORDONNANCE" nortexte="CPPD2525033R" num="4" numtexte="2026-265" sens="cible" typelien="ABROGE">Ordonnance n°2026-265 du 8 avril 2026 - art. 4 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000028716806" naturetexte="CODE" nortexte="" num="L335-10" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L335-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000028716811" naturetexte="CODE" nortexte="" num="L521-14" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L521-14 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000006279374" naturetexte="CODE" nortexte="" num="L521-7" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L521-7 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000028715523" naturetexte="CODE" nortexte="" num="L623-36" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L623-36 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069414" datesignatexte="2999-01-01" id="LEGIARTI000039381817" naturetexte="CODE" nortexte="" num="L716-8" numtexte="" sens="cible" typelien="CITATION">Code de la propriété intellectuelle - art. L716-8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGIARTI000039113426" naturetexte="CODE" nortexte="" num="65 A bis" numtexte="" sens="cible" typelien="CITATION">Code des douanes - art. 65 A bis (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGIARTI000006615427" naturetexte="CODE" nortexte="" num="65 C" numtexte="" sens="cible" typelien="CITATION">Code des douanes - art. 65 C (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGIARTI000053805251" naturetexte="CODE" nortexte="" num="L121-2" numtexte="" sens="cible" typelien="CONCORDANCE">Code des douanes - art. L121-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071570" datesignatexte="2999-01-01" id="LEGIARTI000053805271" naturetexte="CODE" nortexte="" num="L123-1" numtexte="" sens="cible" typelien="CONCORDANCE">Code des douanes - art. L123-1 (VD)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 48-1985 1948-12-08</LIEN>
+</LIENS>
+</ARTICLE>

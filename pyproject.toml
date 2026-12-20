@@ -1,0 +1,29 @@
+[project]
+name = "lexstrata"
+version = "0.1.0"
+description = "Base de connaissance juridique évolutive, versionnée et auditable, construite à partir des fonds open data français et européens"
+requires-python = ">=3.11"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = [
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+# Serveur MCP en lecture seule (ACCES-02) : transport stdio en bibliothèque
+# standard, sans le paquet `mcp` (décision 0009). Pour un client MCP hors du
+# dépôt : `pip install -e .`, puis `juris-mcp --db <base>`.
+[project.scripts]
+juris-mcp = "juris.serve.stdio:main"
+
+[build-system]
+requires = ["setuptools>=77"]  # licence en expression SPDX (PEP 639)
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["juris*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

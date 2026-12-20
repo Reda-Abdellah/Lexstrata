@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006651696</ID>
+<ANCIEN_ID>SAAXXXXXXXX1X982L01AXXAB</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/65/16/LEGIARTI000006651696.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L982-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1993-12-21</DATE_DEBUT>
+<DATE_FIN>2004-05-05</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-01-03" fin="2999-01-01" id="LEGISCTA000006101375">Partie législative ancienne</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="2006-01-01" id="LEGISCTA000006123899">Livre IX : De la formation professionnelle continue dans le cadre de l'éducation permanente.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1984-02-25" fin="2004-05-05" id="LEGISCTA000006139917">Titre VIII : Des formations professionnelles en alternance.</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-01-04" fin="2004-05-05" id="LEGISCTA000006154314">Chapitre II : Stages de formation professionnelle organisés avec le concours de l'Etat</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-01-04" etat="MODIFIE" fin="1993-12-21" id="LEGIARTI000006651695" num="L982-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-12-21" etat="MODIFIE" fin="2004-05-05" id="LEGIARTI000006651696" num="L982-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="2004-05-05" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000006651697" num="L982-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>  <br/>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   L'Etat peut prendre l'initiative de programmes de stages de formation professionnelle pour les jeunes de seize à vingt-cinq ans. Ces stages ont pour objet l'insertion sociale et professionnelle ou l'aide à l'orientation professionnelle approfondie et l'initiation à la vie professionnelle des jeunes. Ils doivent prévoir une formation en alternance.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018518316" naturetexte="CODE" nortexte="" num="D981-8" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D981-8 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651701" naturetexte="CODE" nortexte="" num="L982-3" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L982-3 (M)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret 73-1046 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000320197" datesignatexte="1983-01-07" id="LEGIARTI000006338810" naturetexte="LOI" nortexte="" num="82" numtexte="83-8" sens="cible" typelien="CITATION">Loi n°83-8 du 7 janvier 1983 - art. 82 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000889139" datesignatexte="1986-07-16" id="LEGIARTI000006659742" naturetexte="ORDONNANCE" nortexte="" num="4" numtexte="86-836" sens="cible" typelien="CITATION">Ordonnance n°86-836 du 16 juillet 1986 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000509615" datesignatexte="1988-04-15" id="LEGIARTI000006663912" naturetexte="DECRET" nortexte="ASEF8803198D" num="9" numtexte="88-368" sens="cible" typelien="CITATION">Décret n°88-368 du 15 avril 1988 - art. 9 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000864578" datesignatexte="1993-12-20" id="LEGIARTI000006657378" naturetexte="LOI" nortexte="TEFX9300125L" num="50" numtexte="93-1313" sens="cible" typelien="CITATION">Loi n°93-1313 du 20 décembre 1993 - art. 50 (M)</LIEN>
+<LIEN cidtexte="JORFTEXT000000864578" datesignatexte="1993-12-20" id="LEGIARTI000006657380" naturetexte="LOI" nortexte="TEFX9300125L" num="51" numtexte="93-1313" sens="cible" typelien="CITATION">Loi n°93-1313 du 20 décembre 1993 - art. 51 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000546576" datesignatexte="1993-12-20" id="JORFTEXT000000546576" naturetexte="LOI" nortexte="TEFX9300125Z" num="" numtexte="93-1313" sens="source" typelien="MODIFICATION">Loi 93-1313 1993-12-20 art. 51 I JORF 21 décembre 1993</LIEN>
+
+
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006071191" datesignatexte="2999-01-01" id="LEGIARTI000006524599" naturetexte="CODE" nortexte="" num="L214-16" numtexte="" sens="cible" typelien="CITATION">Code de l'éducation - art. L214-16 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018518395" naturetexte="CODE" nortexte="" num="D932-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D932-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018518303" naturetexte="CODE" nortexte="" num="D981-10" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. D981-10 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904243" naturetexte="CODE" nortexte="" num="L6324-1" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L6324-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006904244" naturetexte="CODE" nortexte="" num="L6324-2" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L6324-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651637" naturetexte="CODE" nortexte="" num="L980-9" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail - art. L980-9 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651640" naturetexte="CODE" nortexte="" num="L980-9" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. L980-9 (T)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651698" naturetexte="CODE" nortexte="" num="L982-2" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L982-2 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651703" naturetexte="CODE" nortexte="" num="L982-4" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L982-4 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006651807" naturetexte="CODE" nortexte="" num="L983-3" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L983-3 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDE">Code du travail L6324-1, L6324-2, R6324-1</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000039793511</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/39/79/35/KALIARTI000039793511.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+<TITRE/>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000031964500" date_publi="2016-02-02" date_signature="2015-10-07" nature="Accord" nor="ASET1550959M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Complémentaire santé" debut="2016-01-01" fin="2999-01-01" id_txt="KALITEXT000031964500">Accord du 7 octobre 2015 relatif à la complémentaire santé</TITRE_TXT>
+
+
+<TM>
+<TITRE_TM debut="2020-01-01" fin="2999-01-01" id="KALISCTA000039793513">Détermination du champ territorial et professionnel</TITRE_TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635173" date_publi="2023-05-01" etat="VIGUEUR_ETEN" nature="IDCC" num="1486" titre="Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 16 juillet 2021 (Avenant n° 46 du 16 juillet 2021)" url="conteneur/KALI/CONT/00/00/05/63/51/KALICONT000005635173.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000039793511" num="" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le champ d'application du présent accord est celui défini à l'article 1er de la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseil du 15 décembre 1987 (IDCC 1486).</p>
+<p>Les dispositions du présent accord permettent une régulation économique équitable entre toutes les entreprises de la branche. Elles s'appliquent donc indistinctement à tous les salariés des entreprises relevant de la convention de branche des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseil, quel que soit leur effectif.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000039748302" datesignatexte="2019-09-25" id="KALIARTI000039748306" naturetexte="Avenant" nortexte="ASET1951233M" num="1er" numtexte="2" sens="cible" typelien="CREE">Complémentaire santé - art. 1er (VNE)</LIEN>
+
+</LIENS>
+
+
+
+</ARTICLE>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000023950442</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/23/95/04/KALIARTI000023950442.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM/>
+<TITRE/>
+
+<ETAT>VIGUEUR</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2011-02-16</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000023950439" date_publi="2999-01-01" date_signature="2011-02-16" nature="Adhésion" nor="ASET1150275M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="OTRE" debut="2011-02-16" fin="2999-01-01" id_txt="KALITEXT000023950439">Adhésion par lettre du 16 février 2011 de l'OTRE à l'accord du 28 décembre 1994 et à son avenant n° 1</TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635976" date_publi="1995-05-20" etat="PERIME" nature="TI" num="" titre="Accord du 28 décembre 1994 portant création de l'organisme paritaire collecteur agréé des fonds de la formation OPCA &quot;Transport&quot;" url="conteneur/KALI/CONT/00/00/05/63/59/KALICONT000005635976.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2011-02-16" etat="VIGUEUR" fin="2999-01-01" id="KALIARTI000023950442" num="" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Bordeaux, le 16 février 2011. </p>
+<p>L'organisation des transporteurs routiers européens, 29, rue Robert-Caumont, 33049 Bordeaux Cedex à la direction générale du travail, bureau des relations collectives du travail, section du dépôt des accords, 39-43, quai André-Citroën, 75902 Paris Cedex 15. <br/>Madame, Monsieur, <br/>En application de l'article D. 2231-2 du code du travail, l'union syndicale d'employeurs, l'OTRE (organisation des transporteurs routiers européens) entend déposer auprès de vos services son adhésion à l'accord national portant création de l'organisme paritaire collecteur agréé des fonds de la formation OPCA transports du 28 décembre 1994 et à l'avenant n° 1 à l'accord du 28 décembre 1994 portant création de l'OPCA transports, convention collective nationale du transport routier et des métiers auxiliaires du transport, qu'elle a notifié à l'ensemble des signataires de ce protocole d'accord, conformément aux dispositions de l'article L. 2261-3 du code du travail. <br/>A cet effet, vous voudrez bien trouver en annexe la lettre d'adhésion adressée à l'ensemble des partenaires signataires de ce protocole d'accord, ainsi que le dépôt fait auprès du greffe du conseil des prud'hommes de Paris. <br/>Vous en souhaitant bonne réception, veuillez agréer, Madame, Monsieur, l'expression de mes salutations distinguées. </p>
+<p>Le président.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000005667265" datesignatexte="1994-12-28" id="KALITEXT000005667265" naturetexte="ACCORD" nortexte="ASET9550487M" num="" numtexte="" sens="source" typelien="CITATION">création de l'organisme paritaire collecteur agréé des fonds de la formation OPCA "Transport" (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000005678930" datesignatexte="1994-12-28" id="KALITEXT000005678930" naturetexte="AVENANT" nortexte="ASET9550533M" num="" numtexte="" sens="source" typelien="CITATION">OPCA transports,  Avenant n° 1 (VE)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018485207" naturetexte="CODE" nortexte="" num="D2231-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. D2231-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901781" naturetexte="CODE" nortexte="" num="L2261-3" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2261-3 (V)</LIEN>
+</LIENS>
+
+
+
+<INFORMATIONS_COMPLEMENTAIRES>
+<CONTENU/>
+</INFORMATIONS_COMPLEMENTAIRES>
+</ARTICLE>

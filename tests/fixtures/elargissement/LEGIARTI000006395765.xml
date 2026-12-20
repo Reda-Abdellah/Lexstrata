@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006395765</ID>
+<ANCIEN_ID>MTXXXXXXXXX2X2123R001XAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/39/57/LEGIARTI000006395765.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R2123-1</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>2000-04-09</DATE_DEBUT>
+<DATE_FIN>2026-08-20</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070633" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des collectivités territoriales" debut="1996-02-24" fin="2999-01-01" id_txt="LEGITEXT000006070633">Code général des collectivités territoriales</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006088021">Partie réglementaire</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006116647">DEUXIEME PARTIE : LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006135531">LIVRE Ier : ORGANISATION DE LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006149386">TITRE II : ORGANES DE LA COMMUNE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006164951">CHAPITRE III : Conditions d'exercice des mandats municipaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006181417">Section 1 : Garanties accordées aux titulaires de mandats municipaux</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006192651">Sous-section 1 : Garanties accordées dans l'exercice du mandat</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-04-09" fin="2999-01-01" id="LEGISCTA000006197702">Paragraphe 1 : Autorisation d'absence (R).</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-04-09" etat="MODIFIE" fin="2026-08-20" id="LEGIARTI000006395765" num="R2123-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-08-20" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054714250" num="R2123-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>Afin de bénéficier du temps nécessaire pour se rendre et participer aux séances et réunions visées à l'article L. 2123-1, l'élu membre d'un conseil municipal, qui a la qualité de salarié, informe son employeur par écrit, dès qu'il en a connaissance, de la date et de la durée de la ou des absences envisagées.<br/>
+<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000399814" datesignatexte="2000-04-07" id="JORFTEXT000000399814" naturetexte="DECRET" nortexte="INTX0004021D" num="" numtexte="2000-318" sens="source" typelien="CODIFICATION">Décret 2000-318 2000-04-07</LIEN>
+<LIEN cidtexte="JORFTEXT000000399814" datesignatexte="2000-04-07" id="JORFTEXT000000399814" naturetexte="DECRET" nortexte="INTX0004021D" num="" numtexte="2000-318" sens="source" typelien="CREATION">Décret 2000-318 2000-04-07 jorf 9 avril 2000</LIEN>
+
+
+<LIEN cidtexte="LEGITEXT000006070162" datesignatexte="2999-01-01" id="LEGITEXT000006070162" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code des communes R121-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000043508315" naturetexte="CODE" nortexte="" num="D2573-8" numtexte="" sens="cible" typelien="CITATION">Code général des collectivités territoriales - art. D2573-8 (MMN)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000006389982" naturetexte="CODE" nortexte="" num="L2123-1" numtexte="" sens="source" typelien="CITATION">Code général des collectivités territoriales - art. L2123-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000037940818" naturetexte="CODE" nortexte="" num="R2123-2" numtexte="" sens="cible" typelien="CITATION">Code général des collectivités territoriales - art. R2123-2 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006070633" datesignatexte="2999-01-01" id="LEGIARTI000032822195" naturetexte="CODE" nortexte="" num="R2511-20" numtexte="" sens="cible" typelien="CITATION">Code général des collectivités territoriales - art. R2511-20 (V)</LIEN>
+</LIENS>
+</ARTICLE>

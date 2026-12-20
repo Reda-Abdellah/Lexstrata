@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Les données ne vivent pas dans le dépôt : voir docs/03_sources_donnees.md
+data
+*.sqlite
+*.sqlite-*

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000005851638</ID>
+<ANCIEN_ID>KDFBVXXXXXX00006XAAXEXXA</ANCIEN_ID>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/05/85/16/KALIARTI000005851638.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>3 (1)</NUM>
+<TITRE/>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2000-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE/>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000005679936" date_publi="2999-01-01" date_signature="1999-06-22" nature="ACCORD" nor="ASET9950692M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Durée du travail (application de la loi du 13 juin 1998)" debut="2000-01-01" fin="2999-01-01" id_txt="KALITEXT000005679936"> Accord du 22 juin 1999 relatif à la durée du travail (application de la loi du 13 juin 1998)</TITRE_TXT>
+
+
+<TM>
+<TITRE_TM debut="2000-01-01" fin="2999-01-01" id="KALISCTA000005724208">Chapitre II : Dispositions relatives aux horaires de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-01-01" fin="2999-01-01" id="KALISCTA000021450209">Réalisation de missions</TITRE_TM>
+</TM>
+</TM>
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635173" date_publi="2023-05-01" etat="VIGUEUR_ETEN" nature="IDCC" num="1486" titre="Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 16 juillet 2021 (Avenant n° 46 du 16 juillet 2021)" url="conteneur/KALI/CONT/00/00/05/63/51/KALICONT000005635173.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2000-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000005851638" num="3 (1)" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Ces modalités s'appliquent aux salariés non concernés par les modalités standard ou les réalisations de missions avec autonomie complète. Tous les ingénieurs et cadres sont <em>a priori </em>concernés, à condition que leur rémunération soit au moins égale au plafond de la sécurité sociale. De plus, en fonction de l'activité de l'entreprise, un accord d'entreprise doit préciser les conditions dans lesquelles d'autres catégories de personnel peuvent disposer de ces modalités de gestion.</p>
+<p>Compte tenu de la nature des tâches accomplies (responsabilités particulières d'expertise technique ou de gestion qui ne peuvent s'arrêter à heure fixe, utilisation d'outils de haute technologie mis en commun, coordination de travaux effectués par des collaborateurs travaillant aux mêmes tâches...), le personnel concerné, tout en disposant d'une autonomie moindre par rapport aux collaborateurs définis à l'article 3, ne peut suivre strictement un horaire prédéfini. La comptabilisation du temps de travail de ces collaborateurs dans le respect des dispositions légales se fera également en jours, avec un contrôle du temps de travail opéré annuellement (chapitre III).</p>
+<p>Les appointements de ces salariés englobent les variations horaires éventuellement accomplies dans une limite dont la valeur est au maximum de 10 % pour un horaire hebdomadaire de 35 heures.</p>
+<p>La rémunération mensuelle du salarié n'est pas affectée par ces variations.</p>
+<p>Les dépassements significatifs du temps de travail, commandés par l'employeur, au-delà de cette limite, représentant des tranches exceptionnelles d'activité de 3,5 heures, sont enregistrés en suractivité. Le compte de temps disponible peut être utilisé pour enregistrer ces suractivités qui ont vocation à être compensées par des sous-activités (récupérations, intercontrats...) par demi-journée dans le cadre de la gestion annuelle retenue.</p>
+<p>Ces salariés ne peuvent travailler plus de 219 jours pour l'entreprise, compte non tenu des éventuels jours d'ancienneté conventionnels. Le compte de temps disponible peut être utilisé pour enregistrer les jours accordés aux salariés concernés par ces modalités. Toutefois, ce chiffre de 219 jours pourra être abaissé par accord d'entreprise ou d'établissement, négocié dans le cadre de l'article L. 132-19 du code du travail.</p>
+<p>Le personnel ainsi autorisé à dépasser l'horaire habituel dans la limite de 10 % doit bénéficier d'une rémunération annuelle au moins égale à 115 % du minimum conventionnel de sa catégorie.</p>
+<p>L'adoption de ces modalités de gestion du temps de travail ne peut entraîner une baisse du salaire brut de base en vigueur à la date de ce choix.</p>
+<p>
+<font color="#808080">
+<em>(1) Article étendu sous réserve que les cadres bénéficient d'une réduction effective de leur durée de travail en application du paragraphe I de l'article L. 212-15-3 du code du travail (arrêté du 10 novembre 2000, art. 1er).</em>
+</font>
+</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CREATION">Accord 1999-06-22 en vigueur le 1er jour du mois qui suit l'extension BO conventions collectives 99-28, étendu par arrêté du 21 décembre 1999 JORF 24 décembre 1999 modifié par l'arrêté du 10 novembre 2000 JORF 22 novembre 2000</LIEN>
+<LIEN cidtexte="KALITEXT000044253019" datesignatexte="2021-07-16" id="KALIARTI000047513923" naturetexte="Convention collective nationale" nortexte="ASET2150857M" num="6.3" numtexte="46" sens="cible" typelien="CITATION">Convention collective nationale des bureaux d'é... - art. 6.3 (VE)</LIEN>
+<LIEN cidtexte="KALITEXT000018659204" datesignatexte="2007-11-15" id="KALIARTI000018659221" naturetexte="Accord" nortexte="ASET0850003M" num="" numtexte="" sens="cible" typelien="CITATION">relatif au portage salarial  - art. (VNE)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006646409" naturetexte="CODE" nortexte="" num="L132-19" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L132-19 (Ab)</LIEN>
+</LIENS>
+
+
+
+<INFORMATIONS_COMPLEMENTAIRES>
+<CONTENU/>
+</INFORMATIONS_COMPLEMENTAIRES>
+</ARTICLE>

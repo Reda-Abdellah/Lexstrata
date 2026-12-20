@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000053104923</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/53/10/49/LEGIARTI000053104923.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L211-1</NUM>
+
+<ETAT>MODIFIE_MORT_NE</ETAT>
+
+<DATE_DEBUT>2026-09-01</DATE_DEBUT>
+<DATE_FIN>2026-07-29</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000044595989" date_publi="2021-12-30" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code des impositions sur les biens et services" debut="2022-01-01" fin="2999-01-01" id_txt="LEGITEXT000044595989">Code des impositions sur les biens et services</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2022-01-01" fin="2999-01-01" id="LEGISCTA000044604259">PARTIE LÉGISLATIVE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2026-09-01" fin="2026-07-29" id="LEGISCTA000053104915">Livre II : TAXE SUR LA VALEUR AJOUTÉE</TITRE_TM>
+<TM>
+<TITRE_TM debut="2026-09-01" fin="2026-07-29" id="LEGISCTA000053104919">Titre Ier : RÉGIME GÉNÉRAL</TITRE_TM>
+<TM>
+<TITRE_TM debut="2026-09-01" fin="2026-07-29" id="LEGISCTA000053104921">Chapitre Ier : CHAMP D'APPLICATION</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE_MORT_NE">
+<LIEN_ART debut="2026-09-01" etat="MODIFIE_MORT_NE" fin="2026-07-29" id="LEGIARTI000053104923" num="L211-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 49 de l'ordonnance n° 2025-1247 du 17 décembre 2025, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le  1er septembre 2026.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>
+<br/>Les règles relatives au champ d'application du régime général de la taxe sur la valeur ajoutée sont déterminées par les dispositions du titre I<sup>er</sup> du livre I<sup>er</sup> et par celles du présent chapitre.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000053091516" datesignatexte="2025-12-17" id="LEGIARTI000053100915" naturetexte="ORDONNANCE" nortexte="ECOE2528369R" num="" numtexte="2025-1247" sens="source" typelien="CODIFICATION">Ordonnance n°2025-1247 du 17 décembre 2025 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000053091516" datesignatexte="2025-12-17" id="LEGIARTI000053100915" naturetexte="ORDONNANCE" nortexte="ECOE2528369R" num="" numtexte="2025-1247" sens="cible" typelien="CREE">Ordonnance n°2025-1247 du 17 décembre 2025 - art.</LIEN>
+</LIENS>
+</ARTICLE>

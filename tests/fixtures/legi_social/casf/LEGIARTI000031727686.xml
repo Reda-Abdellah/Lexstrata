@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000031727686</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/31/72/76/LEGIARTI000031727686.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L232-7</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2015-12-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006074069" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de l'action sociale et des familles" debut="2000-12-23" fin="2999-01-01" id_txt="LEGITEXT000006074069">Code de l'action sociale et des familles</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006107980">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006128458">Livre II : Différentes formes d'aide et d'action sociales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-12-23" fin="2999-01-01" id="LEGISCTA000006142838">Titre III : Personnes âgées</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-01" fin="2999-01-01" id="LEGISCTA000006157596">Chapitre II : Allocation personnalisée d'autonomie</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-01" fin="2999-01-01" id="LEGISCTA000006174428">Section 1 : Allocation personnalisée d'autonomie et qualité des services aux personnes âgées.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2002-01-01" fin="2999-01-01" id="LEGISCTA000006187068">Sous-section 1 : Prise en charge et allocation personnalisée d'autonomie à domicile</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2000-12-23" etat="MODIFIE" fin="2002-01-01" id="LEGIARTI000006796974" num="L232-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-01-01" etat="MODIFIE" fin="2003-04-01" id="LEGIARTI000006796975" num="L232-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-04-01" etat="MODIFIE" fin="2005-07-27" id="LEGIARTI000006796976" num="L232-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2005-07-27" etat="MODIFIE" fin="2015-03-22" id="LEGIARTI000006796977" num="L232-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-03-22" etat="MODIFIE" fin="2015-12-30" id="LEGIARTI000027572851" num="L232-7" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2015-12-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000031727686" num="L232-7" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le délai d'un mois à compter de la notification de la décision d'attribution de la prestation, le bénéficiaire doit déclarer au président du conseil départemental le ou les salariés ou le service d'aide à domicile à la rémunération desquels est utilisée l'allocation personnalisée d'autonomie. Tout changement ultérieur de salarié ou de service doit être déclaré dans les mêmes conditions. </p>
+<p>Le bénéficiaire de l'allocation personnalisée d'autonomie peut employer un ou plusieurs membres de sa famille, à l'exception de son conjoint ou de son concubin ou de la personne avec laquelle il a conclu un pacte civil de solidarité. Le lien de parenté éventuel avec son salarié est mentionné dans sa déclaration. </p>
+<p>A la demande du président du conseil départemental, le bénéficiaire de l'allocation personnalisée d'autonomie est tenu de produire tous les justificatifs de dépenses correspondant au montant de l'allocation personnalisée d'autonomie qu'il a perçu et de sa participation financière. </p>
+<p>Le versement de l'allocation personnalisée d'autonomie peut être suspendu à défaut de la déclaration mentionnée au premier alinéa dans le délai d'un mois, si le bénéficiaire n'acquitte pas la participation mentionnée à l'article L. 232-4, si le bénéficiaire ne produit pas dans un délai d'un mois les justificatifs mentionnés à l'alinéa précédent ou, sur rapport de l'équipe médico-sociale mentionnée à l'article L. 232-3, soit en cas de non-respect des dispositions de l'article L. 232-6, soit si le service rendu présente un risque pour la santé, la sécurité ou le bien-être physique ou moral de son bénéficiaire.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000747703" datesignatexte="1997-01-24" id="LEGIARTI000006681982" naturetexte="LOI" nortexte="TASX9601721L" num="4" numtexte="97-60" sens="cible" typelien="CONCORDE">Loi n°97-60 du 24 janvier 1997 - art. 4 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000382729" datesignatexte="1997-05-22" id="LEGIARTI000029901431" naturetexte="ARRETE" nortexte="TASA9721742A" num="ANNEXE" numtexte="" sens="cible" typelien="CITATION">Arrêté du 22 mai 1997 - art. ANNEXE (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000211160" datesignatexte="1999-04-26" id="LEGIARTI000006684292" naturetexte="DECRET" nortexte="MESA9921082D" num="12" numtexte="99-316" sens="cible" typelien="CITATION">Décret n°99-316 du 26 avril 1999 - art. 12 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000211160" datesignatexte="1999-04-26" id="LEGIARTI000006684298" naturetexte="DECRET" nortexte="MESA9921082D" num="15" numtexte="99-316" sens="cible" typelien="CITATION">Décret n°99-316 du 26 avril 1999 - art. 15 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000402347" datesignatexte="2999-01-01" id="JORFTEXT000000402347" naturetexte="RAPPORT" nortexte="MESX0000083P" num="" numtexte="" sens="source" typelien="CODIFICATION">Rapport au Président de la République relatif à l'ordonnance n° 2000-1249 du 21 décembre 2000 </LIEN>
+<LIEN cidtexte="JORFTEXT000000406361" datesignatexte="2001-07-20" id="LEGIARTI000006697125" naturetexte="LOI" nortexte="MESX0100027L" num="19" numtexte="2001-647" sens="cible" typelien="CITATION">Loi n°2001-647 du 20 juillet 2001 - art. 19 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000588743" datesignatexte="2001-11-20" id="LEGIARTI000006683975" naturetexte="DECRET" nortexte="MESA0124007D" num="20" numtexte="2001-1085" sens="cible" typelien="CITATION">Décret n°2001-1085 du 20 novembre 2001 - art. 20 (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000215460" datesignatexte="2002-01-02" id="JORFTEXT000000215460" naturetexte="LOI" nortexte="MESX0000158L" num="" numtexte="2002-2" sens="source" typelien="CODIFICATION">Loi n°2002-2 du 2 janvier 2002</LIEN>
+<LIEN cidtexte="JORFTEXT000031700731" datesignatexte="2015-12-28" id="LEGIARTI000031706414" naturetexte="LOI" nortexte="AFSX1404296L" num="41" numtexte="2015-1776" sens="cible" typelien="MODIFIE">LOI n°2015-1776 du 28 décembre 2015 - art. 41</LIEN>
+
+
+
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006796965" naturetexte="CODE" nortexte="" num="L232-3" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L232-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006796967" naturetexte="CODE" nortexte="" num="L232-4" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L232-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000006796972" naturetexte="CODE" nortexte="" num="L232-6" numtexte="" sens="source" typelien="CITATION">Code de l'action sociale et des familles - art. L232-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000049391359" naturetexte="CODE" nortexte="" num="L542-3" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. L542-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074069" datesignatexte="2999-01-01" id="LEGIARTI000043588388" naturetexte="CODE" nortexte="" num="R232-16" numtexte="" sens="cible" typelien="CITATION">Code de l'action sociale et des familles - art. R232-16 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000053279148" naturetexte="CODE" nortexte="" num="L168-10" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L168-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000033022067" naturetexte="CODE" nortexte="" num="L3142-18" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3142-18 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000031727742" naturetexte="CODE" nortexte="" num="L3142-26" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3142-26 (M)</LIEN>
+</LIENS>
+</ARTICLE>

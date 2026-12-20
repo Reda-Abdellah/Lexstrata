@@ -1,0 +1,37 @@
+{
+ "LEGIARTI000006313386.xml": {
+  "archive": "LEGI_20261120-222218.tar.gz",
+  "chemin": "20261120-222218/legi/global/code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/06/31/33/LEGIARTI000006313386.xml",
+  "sha256": "bb059a29f2712b2139544207293845580510fb6f480a9ef5329aeb549b019244"
+ },
+ "LEGIARTI000049258365.xml": {
+  "archive": "Freemium_legi_global_20261108-140000.tar.gz",
+  "chemin": "legi/global/code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/49/25/83/LEGIARTI000049258365.xml",
+  "sha256": "5ae8c6899b36e1170d3214e731f5f142a85707342ca48df85a3693d76b9c10e3"
+ },
+ "LEGIARTI000049265782.xml": {
+  "archive": "Freemium_legi_global_20261108-140000.tar.gz",
+  "chemin": "legi/global/code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/49/26/57/LEGIARTI000049265782.xml",
+  "sha256": "a193c85f69a881426747a6522657cedd37877749419114527368668468006987"
+ },
+ "liste_suppression_kali_20261124.dat": {
+  "archive": "KALI_20261124-221545.tar.gz",
+  "chemin": "20261124-221545/liste_suppression_kali.dat",
+  "sha256": "029a3124a6c1eb4d2ff80d5d51f135514383bd567c9bf45083e686eeafb25bdc"
+ },
+ "liste_suppression_legi_20261117.dat": {
+  "archive": "LEGI_20261117-212708.tar.gz",
+  "chemin": "20261117-212708/liste_suppression_legi.dat",
+  "sha256": "a0328a06946deaa1c12edf12996998232829879691db41d1130c99f97ac8f232"
+ },
+ "liste_suppression_legi_20261120.dat": {
+  "archive": "LEGI_20261120-222218.tar.gz",
+  "chemin": "20261120-222218/liste_suppression_legi.dat",
+  "sha256": "c9259cc156841f9888c1cc8168438feeb13279bc58266039bc31804d45559141"
+ },
+ "liste_suppression_legi_dossier_20261117.dat": {
+  "archive": "LEGI_20261117-212708.tar.gz",
+  "chemin": "20261117-212708/liste_suppression_legi_dossier.dat",
+  "sha256": "72610e4a7d11f98543b9190a6471c46110d2e8f8bb469e7be4a85fdab5133e2c"
+ }
+}

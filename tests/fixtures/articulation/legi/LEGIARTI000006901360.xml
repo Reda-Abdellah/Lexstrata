@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006901360</ID>
+<ANCIEN_ID>WXXXXXXXXXX1254L0020XX0A</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/90/13/LEGIARTI000006901360.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L1254-2</NUM>
+
+<ETAT>TRANSFERE</ETAT>
+
+<DATE_DEBUT>2008-05-01</DATE_DEBUT>
+<DATE_FIN>2015-04-04</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006112874">Partie législative  </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006132321">Première partie : Les relations individuelles de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006145393">Livre II : Le contrat de travail</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2015-04-04" id="LEGISCTA000006160712">TITRE V : CONTRAT DE TRAVAIL TEMPORAIRE ET AUTRES CONTRATS DE MISE À DISPOSITION</TITRE_TM>
+<TITRE_TM debut="2015-04-04" fin="2999-01-01" id="LEGISCTA000030442282">Titre V : Contrat de travail temporaire, autres contrats de mise à disposition et portage salarial </TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2015-04-04" id="LEGISCTA000006177876">Chapitre IV : Dispositions pénales</TITRE_TM>
+<TITRE_TM debut="2015-04-04" fin="2999-01-01" id="LEGISCTA000030442276">Chapitre  V : Dispositions pénales</TITRE_TM>
+<TM>
+<TITRE_TM debut="2008-05-01" fin="2999-01-01" id="LEGISCTA000006189474">Section 1 : Travail temporaire.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="TRANSFERE">
+<LIEN_ART debut="2008-05-01" etat="TRANSFERE" fin="2015-04-04" id="LEGIARTI000006901360" num="L1254-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-04-04" etat="MODIFIE" fin="2016-08-10" id="LEGIARTI000030442346" num="L1254-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2016-08-10" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000033024491" num="L1254-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<br/>
+<br/>
+<br/>
+<p>
+<br clear="none"/>
+</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Est puni d'une amende de 3 750 euros, le fait pour l'entrepreneur de travail temporaire :<br/>
+<br/>   1° De recruter un salarié temporaire en ayant conclu un contrat ne comportant pas les mentions prévues aux 1° et 3° de l'article L. 1251-16 ou comportant ces mentions de manière volontairement inexacte ou sans lui avoir transmis dans le délai prévu à l'article L. 1251-17 un contrat de mission écrit ;<br/>
+<br/>   2° De méconnaître les dispositions relatives à la rémunération minimale prévues au premier alinéa de l'article L. 1251-18 ;<br/>
+<br/>   3° De méconnaître l'obligation de proposer au salarié temporaire un ou des contrats dans les conditions prévues à l'article L. 1251-34 ;<br/>
+<br/>   4° De mettre un salarié temporaire à la disposition d'une entreprise utilisatrice sans avoir conclu avec celle-ci un contrat écrit de mise à disposition dans le délai prévu à l'article L. 1251-42 ;<br/>
+<br/>   5° D'exercer son activité sans avoir fait les déclarations prévues à l'article L. 1251-45 ;<br/>
+<br/>   6° D'exercer son activité sans avoir obtenu la garantie financière prévue à l'article L. 1251-49.<br/>
+<br/>   La récidive est punie d'un emprisonnement de six mois et d'une amende de 7 500 euros.<br/>
+<br/>   La juridiction peut prononcer en outre l'interdiction d'exercer l'activité d'entrepreneur de travail temporaire pour une durée de deux à dix ans. Les dispositions du deuxième alinéa de l'article L. 1251-47 sont applicables.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000465978" datesignatexte="2007-03-12" id="JORFTEXT000000465978" naturetexte="ORDONNANCE" nortexte="SOCX0700017R" num="" numtexte="2007-329" sens="source" typelien="CODIFICATION">Ordonnance 2007-329 2007-03-12 JORF 13 mars 2007</LIEN>
+
+<LIEN cidtexte="JORFTEXT000030431093" datesignatexte="2015-04-02" id="LEGIARTI000030434773" naturetexte="ORDONNANCE" nortexte="ETST1503259R" num="1" numtexte="2015-380" sens="cible" typelien="TRANSFERE">ORDONNANCE n°2015-380 du 2 avril 2015 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000030431093" datesignatexte="2015-04-02" id="LEGIARTI000031843598" naturetexte="ORDONNANCE" nortexte="ETST1503259R" num="8" numtexte="2015-380" sens="cible" typelien="CITATION">ORDONNANCE n°2015-380 du 2 avril 2015 - art. 8 (V)</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000027724244" naturetexte="CODE" nortexte="" num="L5542-51" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. L5542-51 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901267" naturetexte="CODE" nortexte="" num="L1251-16" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-16 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901268" naturetexte="CODE" nortexte="" num="L1251-17" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-17 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901269" naturetexte="CODE" nortexte="" num="L1251-18" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-18 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901287" naturetexte="CODE" nortexte="" num="L1251-34" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-34 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901298" naturetexte="CODE" nortexte="" num="L1251-42" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-42 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901301" naturetexte="CODE" nortexte="" num="L1251-45" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-45 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901303" naturetexte="CODE" nortexte="" num="L1251-47" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-47 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901305" naturetexte="CODE" nortexte="" num="L1251-49" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L1251-49 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000030442292" naturetexte="CODE" nortexte="" num="L1254-11" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L1254-11 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000030434991" naturetexte="CODE" nortexte="" num="L1255-2" numtexte="" sens="source" typelien="CONCORDE">Code du travail - art. L1255-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006647190" naturetexte="CODE" nortexte="" num="L152-2" numtexte="" sens="cible" typelien="CONCORDE">Code du travail - art. L152-2 (AbD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000036761771" naturetexte="CODE" nortexte="" num="L2253-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L2253-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Code du travail L152-2 alinéas 2 à 9 et 13</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LIENS>
+</ARTICLE>

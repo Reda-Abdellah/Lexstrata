@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006307096</ID>
+<ANCIEN_ID>FAAACGIXXXX0083AAXXXXXAA</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/30/70/LEGIARTI000006307096.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>83</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1979-07-01</DATE_DEBUT>
+<DATE_FIN>1982-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069577" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code général des impôts, CGI." debut="1952-02-14" fin="2999-01-01" id_txt="LEGITEXT000006069577">Code général des impôts</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1959-01-09" fin="1982-12-30" id="LEGISCTA000006084250">ASSIETTE ET LIQUIDATION DE L'IMPOT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1967-12-29" fin="1982-12-30" id="LEGISCTA000006114499">IMPOTS D'ETAT</TITRE_TM>
+<TM>
+<TITRE_TM debut="1971-01-03" fin="2007-09-01" id="LEGISCTA000006133862">IMPOTS DIRECTS</TITRE_TM>
+<TM>
+<TITRE_TM debut="1971-01-03" fin="2007-09-01" id="LEGISCTA000006147110">IMPOT SUR LE REVENU</TITRE_TM>
+<TM>
+<TITRE_TM debut="1971-01-03" fin="2007-09-01" id="LEGISCTA000006162771">REVENUS IMPOSABLES.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1950-04-30" etat="MODIFIE" fin="1952-04-15" id="LEGIARTI000048121510" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1952-04-15" etat="MODIFIE" fin="1954-08-15" id="LEGIARTI000049436960" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1954-08-15" etat="MODIFIE" fin="1979-07-01" id="LEGIARTI000049509405" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-07-01" etat="MODIFIE" fin="1982-01-01" id="LEGIARTI000006307096" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-01-01" etat="MODIFIE" fin="1982-09-01" id="LEGIARTI000006307097" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1982-09-01" etat="MODIFIE" fin="1982-11-05" id="LEGIARTI000006307098" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1983-10-09" etat="MODIFIE" fin="1984-07-11" id="LEGIARTI000006307099" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-07-11" etat="MODIFIE" fin="1985-01-01" id="LEGIARTI000006307100" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1985-07-12" etat="MODIFIE" fin="1986-07-31" id="LEGIARTI000006307101" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1986-07-31" etat="MODIFIE" fin="1987-01-28" id="LEGIARTI000006307102" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-01-28" etat="MODIFIE" fin="1987-12-31" id="LEGIARTI000006307103" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1987-12-31" etat="MODIFIE" fin="1988-12-30" id="LEGIARTI000006307104" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1988-12-30" etat="MODIFIE" fin="1990-06-15" id="LEGIARTI000006307105" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-06-15" etat="MODIFIE" fin="1990-12-30" id="LEGIARTI000006307106" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1990-12-30" etat="MODIFIE" fin="1991-06-24" id="LEGIARTI000006307107" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1991-06-24" etat="MODIFIE" fin="1994-07-16" id="LEGIARTI000006307108" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1992-07-17" etat="MODIFIE" fin="1993-08-18" id="LEGIARTI000006307109" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1993-08-18" etat="MODIFIE" fin="1994-09-02" id="LEGIARTI000006307110" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1994-09-02" etat="MODIFIE" fin="1995-10-27" id="LEGIARTI000006307111" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1995-10-27" etat="MODIFIE" fin="1997-04-11" id="LEGIARTI000006307112" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1997-04-11" etat="MODIFIE" fin="1998-04-22" id="LEGIARTI000006307113" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1998-04-22" etat="MODIFIE" fin="2001-12-29" id="LEGIARTI000006307114" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2001-12-29" etat="MODIFIE" fin="2002-03-31" id="LEGIARTI000006307115" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2002-03-31" etat="MODIFIE" fin="2003-08-22" id="LEGIARTI000006307116" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-08-31" etat="MODIFIE" fin="2003-12-31" id="LEGIARTI000006307117" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2003-12-31" etat="MODIFIE" fin="2004-08-17" id="LEGIARTI000006307118" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2004-08-17" etat="MODIFIE" fin="2006-03-24" id="LEGIARTI000006307119" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-03-24" etat="MODIFIE" fin="2007-01-01" id="LEGIARTI000006307120" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-01-01" etat="MODIFIE" fin="2007-12-22" id="LEGIARTI000006307121" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2007-12-22" etat="MODIFIE" fin="2008-04-03" id="LEGIARTI000017845142" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-04-03" etat="MODIFIE" fin="2008-08-06" id="LEGIARTI000018620194" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2008-08-06" etat="MODIFIE" fin="2009-01-01" id="LEGIARTI000019298424" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-01-01" etat="MODIFIE" fin="2009-04-10" id="LEGIARTI000020051825" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-10" etat="MODIFIE" fin="2009-04-23" id="LEGIARTI000020549422" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2009-04-23" etat="MODIFIE" fin="2010-05-01" id="LEGIARTI000020551008" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2010-05-01" etat="MODIFIE" fin="2011-01-01" id="LEGIARTI000022201005" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-01-01" etat="MODIFIE" fin="2011-06-12" id="LEGIARTI000023378435" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-06-12" etat="MODIFIE" fin="2011-12-30" id="LEGIARTI000024189487" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2011-12-30" etat="MODIFIE" fin="2012-05-07" id="LEGIARTI000025091731" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2012-05-07" etat="MODIFIE" fin="2013-01-01" id="LEGIARTI000025842498" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-01-01" etat="MODIFIE" fin="2013-06-07" id="LEGIARTI000026946361" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2013-06-07" etat="MODIFIE" fin="2014-01-01" id="LEGIARTI000027518314" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-01-01" etat="MODIFIE" fin="2014-05-30" id="LEGIARTI000028416904" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-05-30" etat="MODIFIE" fin="2014-08-02" id="LEGIARTI000029042340" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2014-08-02" etat="MODIFIE" fin="2015-06-06" id="LEGIARTI000029321172" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2015-06-06" etat="MODIFIE" fin="2016-06-13" id="LEGIARTI000030701011" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-06-13" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000032701943" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-01-01" etat="MODIFIE" fin="2017-01-01" id="LEGIARTI000028449311" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-01-01" etat="MODIFIE" fin="2017-05-05" id="LEGIARTI000033805468" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2017-05-05" etat="MODIFIE" fin="2018-01-01" id="LEGIARTI000034597221" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-01-01" etat="MODIFIE" fin="2018-06-23" id="LEGIARTI000036429189" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-06-23" etat="MODIFIE" fin="2018-12-31" id="LEGIARTI000037099957" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-12-31" etat="MODIFIE" fin="2019-06-08" id="LEGIARTI000037985819" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-06-08" etat="MODIFIE" fin="2019-10-01" id="LEGIARTI000038687715" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-10-01" etat="MODIFIE" fin="2020-01-01" id="LEGIARTI000038836866" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-01-01" etat="MODIFIE" fin="2020-07-25" id="LEGIARTI000041471577" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-07-25" etat="MODIFIE" fin="2021-06-12" id="LEGIARTI000042159036" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2021-06-12" etat="MODIFIE" fin="2022-01-01" id="LEGIARTI000043662712" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-01-01" etat="MODIFIE" fin="2022-03-01" id="LEGIARTI000044626684" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-03-01" etat="MODIFIE" fin="2022-05-07" id="LEGIARTI000046559951" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-05-07" etat="MODIFIE" fin="2022-08-18" id="LEGIARTI000045765903" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2022-08-18" etat="MODIFIE" fin="2023-06-03" id="LEGIARTI000046197322" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2023-06-03" etat="MODIFIE" fin="2024-06-02" id="LEGIARTI000047622408" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-06-02" etat="MODIFIE" fin="2025-06-19" id="LEGIARTI000049641925" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2025-06-19" etat="MODIFIE" fin="2026-02-21" id="LEGIARTI000051765287" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2026-02-21" etat="MODIFIE" fin="2026-07-01" id="LEGIARTI000053545390" num="83" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-07-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054373766" num="83" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>     Le montant net du revenu imposable est déterminé en déduisant du montant brut des sommes payées et des avantages en argent ou en nature accordés :     1° Les retenues faites par l'employeur en vue de la constitution de pensions ou de retraites;<br/>
+<br/>    1° bis  Les cotisations afférentes au régime de retraite complémentaire institué par la caisse nationale de prévoyance de la fonction publique. Des décrets (1) peuvent étendre le bénéfice de cette disposition aux régimes de retraites complémentaires constitués au profit des fonctionnaires et agents de l'Etat, des collectivités locales et des établissements publics, soit auprès d'organismes relevant du code de la mutualité, soit auprès d'entreprises d'assurances régies par le livre III du code des assurances ou de la caisse nationale de prévoyance;<br/>
+<br/>    2° La cotisation ouvrière aux assurances sociales;<br/>
+<br/>    3° Les frais inhérents à la fonction ou à l'emploi lorsqu'ils ne sont pas couverts par des allocations spéciales.<br/>
+<br/>    La déduction à effectuer du chef des frais professionnels est calculée forfaitairement en fonction du revenu brut, après défalcation des retenues visées aux 1° et 2° et des cotisations visées au 1° bis; elle est fixée à 10 % du montant de ce revenu. Elle est limitée à 40.000 F pour l'imposition des rémunérations perçues à compter du 1er janvier 1979 ; ce plafond est relevé dans la même proportion que la limite supérieure de la septième tranche du barème de l'impôt sur le revenu.<br/>
+<br/>    Toutefois, en ce qui concerne les catégories de professions qui comportent des frais dont le montant est notoirement supérieur à celui résultant de l'application des pourcentages prévus à l'alinéa précédent, un arrêté ministériel (2) fixe le taux de la déduction dont les contribuables appartenant à ces professions peuvent bénéficier en sus de la déduction forfaitaire visée audit alinéa. Cette déduction supplémentaire est limitée à 50.000 F (3). Elle est calculée sur le montant global des rémunérations et des remboursements et allocations pour frais professionnels perçus par les intéressés, après application à ce montant de la déduction forfaitaire pour frais professionnels de 10 %.<br/>
+<br/>    Le montant de la ou des déductions forfaitaires pour frais professionnels ne peut être inférieur à 1.800 F, sans pouvoir excéder le montant brut des traitements et salaires. Cette disposition s'applique séparément aux rémunérations perçues par le chef de famille, par son conjoint et par les personnes à sa charge (4).<br/>
+<br/>    Les bénéficiaires de traitements et salaires sont également admis à justifier du montant de leurs frais réels, soit dans la déclaration visée à l'article 170, soit sous forme de réclamation adressée au service des impôts dans le délai prévu à l'article 1932.<br/>
+<br/> 1)  Annexe III, art. 38 septdecies.<br/>
+<br/> 2)  Annexe IV, art. 5 et 5 A.<br/>
+<br/> 3)  Le montant de la déduction supplémentaire a été limité à 40.000 F pour l'imposition des revenus de 1979.<br/>
+<br/> 4)  Montant en vigueur à partir du 1er janvier 1978.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000838203" datesignatexte="1978-07-03" id="LEGIARTI000038108210" naturetexte="ARRETE" nortexte="" num="2 ter" numtexte="" sens="cible" typelien="CITATION">Arrêté du 3 juillet 1978 - art. 2 ter (Ab)</LIEN>
+<LIEN cidtexte="JORFTEXT000000716493" datesignatexte="1990-07-02" id="LEGIARTI000032443166" naturetexte="LOI" nortexte="PTTX9000053L" num="30" numtexte="90-568" sens="cible" typelien="CITATION">Loi n° 90-568 du 2 juillet 1990 - art. 30 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000000388784" datesignatexte="2000-12-26" id="LEGIARTI000021699451" naturetexte="ARRETE" nortexte="MESS0023511A" num="2" numtexte="" sens="cible" typelien="CITATION">Arrêté du 26 décembre 2000 - art. 2 (VD)</LIEN>
+<LIEN cidtexte="JORFTEXT000000388784" datesignatexte="2000-12-26" id="LEGIARTI000021699458" naturetexte="ARRETE" nortexte="MESS0023511A" num="4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 26 décembre 2000 - art. 4 (VD)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000018437811" datesignatexte="2008-03-26" id="LEGIARTI000044620638" naturetexte="DECRET" nortexte="ECET0805254D" num="1" numtexte="2008-284" sens="cible" typelien="CITATION">Décret n°2008-284 du 26 mars 2008 - art. 1 (V)</LIEN>
+
+
+<LIEN cidtexte="JORFTEXT000019591417" datesignatexte="2008-10-07" id="LEGIARTI000019591778" naturetexte="DECRET" nortexte="MTSS0813727D" num="1" numtexte="2008-1024" sens="cible" typelien="CITATION">Décret n°2008-1024
+ du 7 octobre 2008 - art. 1 (M)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000022285005" datesignatexte="2010-05-10" id="LEGIARTI000022286732" naturetexte="ARRETE" nortexte="MTSE1012449A" num="Annexe" numtexte="" sens="cible" typelien="CITATION">Arrêté du 10 mai 2010 - art. Annexe (Ab)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000023311316" datesignatexte="2010-12-17" id="LEGITEXT000034794085" naturetexte="ARRETE" nortexte="EFII1031009A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 17 décembre 2010 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024043094" datesignatexte="2011-05-12" id="LEGITEXT000038103528" naturetexte="ARRETE" nortexte="EFII1030981A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 mai 2011 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024043113" datesignatexte="2011-05-12" id="LEGITEXT000045738858" naturetexte="ARRETE" nortexte="EFII1111446A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 mai 2011 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024043113" datesignatexte="2011-05-12" id="LEGIARTI000045738896" naturetexte="ARRETE" nortexte="EFII1111446A" num="5" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 mai 2011 - art. 5 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000024043094" datesignatexte="2011-05-12" id="LEGIARTI000038103580" naturetexte="ARRETE" nortexte="EFII1030981A" num="6" numtexte="" sens="cible" typelien="CITATION">Arrêté du 12 mai 2011 - art. 6 (V)</LIEN>
+
+
+
+
+
+<LIEN cidtexte="JORFTEXT000027286994" datesignatexte="2013-03-30" id="LEGITEXT000027287474" naturetexte="ARRETE" nortexte="EFIE1304378A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 30 mars 2013 (V)</LIEN>
+
+
+
+<LIEN cidtexte="JORFTEXT000030295547" datesignatexte="2015-02-26" id="LEGITEXT000030296929" naturetexte="ARRETE" nortexte="FCPE1503903A" num="" numtexte="" sens="cible" typelien="CITATION">ARRÊTÉ du 26 février 2015 (V)</LIEN>
+
+
+
+
+<LIEN cidtexte="JORFTEXT000033670816" datesignatexte="2016-12-09" id="LEGIARTI000049335512" naturetexte="ARRETE" nortexte="ECFE1631507A" num="4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 9 décembre 2016 - art. 4 (V)</LIEN>
+
+
+
+<LIEN cidtexte="JORFTEXT000039701752" datesignatexte="2019-12-30" id="LEGIARTI000041405059" naturetexte="DECRET" nortexte="LOGL1920187D" num="2" numtexte="2019-1574" sens="cible" typelien="CITATION">Décret n°2019-1574 du 30 décembre 2019 - art. 2</LIEN>
+<LIEN cidtexte="JORFTEXT000041661664" datesignatexte="2020-02-26" id="LEGITEXT000041666345" naturetexte="ARRETE" nortexte="CPAE2003592A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 26 février 2020 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000041963883" datesignatexte="2020-06-05" id="LEGIARTI000041965444" naturetexte="DECRET" nortexte="TRET2002375D" num="1" numtexte="2020-678" sens="cible" typelien="CITATION">Décret n°2020-678 du 5 juin 2020 - art. 1</LIEN>
+
+<LIEN cidtexte="JORFTEXT000043155901" datesignatexte="2021-02-15" id="LEGITEXT000043156755" naturetexte="ARRETE" nortexte="ECOE2104646A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 15 février 2021 (V)</LIEN>
+
+<LIEN cidtexte="JORFTEXT000044615964" datesignatexte="2021-12-23" id="LEGIARTI000045012859" naturetexte="ARRETE" nortexte="SSAS2123528A" num="1" numtexte="" sens="cible" typelien="CITATION">Arrêté du 23 décembre 2021 - art. 1</LIEN>
+<LIEN cidtexte="JORFTEXT000045160753" datesignatexte="2022-02-01" id="LEGITEXT000045163197" naturetexte="ARRETE" nortexte="ECOE2202731A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 1er février 2022 (V)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 170</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGI 1932</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGIAN3 38 septdecies</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGIAN4 5</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">CGIAN4 5 A</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="HISTO">EDITION 1979-07-01</LIEN>
+
+
+
+
+<LIEN cidtexte="JORFTEXT000047416556" datesignatexte="2023-03-27" id="LEGITEXT000047417238" naturetexte="ARRETE" nortexte="ECOE2307260A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 27 mars 2023 (V)</LIEN>
+
+
+
+
+
+
+
+
+<LIEN cidtexte="JORFTEXT000052198430" datesignatexte="2025-09-04" id="LEGITEXT000052206387" naturetexte="ARRETE" nortexte="TSSS2523915A" num="" numtexte="" sens="cible" typelien="CITATION">Arrêté du 4 septembre 2025 (V)</LIEN>
+
+
+
+
+
+
+
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006303045" naturetexte="CODE" nortexte="" num="163 octodecies A" numtexte="" sens="cible" typelien="CITATION">CODE GENERAL DES IMPOTS, CGI. - art. 163 octodecies A (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000021632267" naturetexte="CODE" nortexte="" num="R351-5" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. R351-5 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000021632284" naturetexte="CODE" nortexte="" num="R351-7" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. R351-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000038878963" naturetexte="CODE" nortexte="" num="R822-19" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. R822-19 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000041419142" naturetexte="CODE" nortexte="" num="R822-3" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. R822-3 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074096" datesignatexte="2999-01-01" id="LEGIARTI000045920163" naturetexte="CODE" nortexte="" num="R822-4" numtexte="" sens="cible" typelien="CITATION">Code de la construction et de l'habitation. - art. R822-4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006074067" datesignatexte="2999-01-01" id="LEGIARTI000038724620" naturetexte="CODE" nortexte="" num="L222-4" numtexte="" sens="cible" typelien="CITATION">Code de la mutualité - art. L222-4 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000020986758" naturetexte="CODE" nortexte="" num="D542-10" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. D542-10 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000048683707" naturetexte="CODE" nortexte="" num="L131-6" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L131-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000036390283" naturetexte="CODE" nortexte="" num="L136-2" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L136-2 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000051382496" naturetexte="CODE" nortexte="" num="L871-1" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L871-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000038724815" naturetexte="CODE" nortexte="" num="L932-41" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. L932-41 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000041419421" naturetexte="CODE" nortexte="" num="R532-3" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R532-3 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000031694502" naturetexte="CODE" nortexte="" num="R532-8" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R532-8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000020986739" naturetexte="CODE" nortexte="" num="R831-6" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. R831-6 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006073984" datesignatexte="2999-01-01" id="LEGIARTI000038724479" naturetexte="CODE" nortexte="" num="L143-2" numtexte="" sens="cible" typelien="CITATION">Code des assurances - art. L143-2 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000023086525" datesignatexte="2999-01-01" id="LEGIARTI000041969701" naturetexte="CODE" nortexte="" num="R3132-1" numtexte="" sens="cible" typelien="CITATION">Code des transports - art. R3132-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000038837111" naturetexte="CODE" nortexte="" num="L3152-4" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3152-4 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000022234881" naturetexte="CODE" nortexte="" num="L3153-3" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3153-3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000019870599" naturetexte="CODE" nortexte="" num="L3334-3" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3334-3 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000031012174" naturetexte="CODE" nortexte="" num="L3334-8" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3334-8 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000043197156" naturetexte="CODE" nortexte="" num="L3341-7" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. L3341-7 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000020548871" naturetexte="CODE" nortexte="" num="1600-0 H" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 1600-0 H (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000053542827" naturetexte="CODE" nortexte="" num="163 quatervicies" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 163 quatervicies (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000047288572" naturetexte="CODE" nortexte="" num="163 quinvicies" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 163 quinvicies (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000030949107" naturetexte="CODE" nortexte="" num="199 quater C" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 199 quater C (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000022201305" naturetexte="CODE" nortexte="" num="199 terdecies-0 A" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 199 terdecies-0 A (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000036428982" naturetexte="CODE" nortexte="" num="199 terdecies-0 B" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 199 terdecies-0 B (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000051217806" naturetexte="CODE" nortexte="" num="199 terdecies-0 C" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 199 terdecies-0 C (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000036354271" naturetexte="CODE" nortexte="" num="204 F" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 204 F (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000022328024" naturetexte="CODE" nortexte="" num="77 A" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 77 A (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000006307126" naturetexte="CODE" nortexte="" num="83 bis" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 83 bis (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069577" datesignatexte="2999-01-01" id="LEGIARTI000053559885" naturetexte="CODE" nortexte="" num="93" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, CGI. - art. 93 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000030695519" naturetexte="CODE" nortexte="" num="38 septdecies A" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 3, CGIAN3. - art. 38 septdecies A (P)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000030695511" naturetexte="CODE" nortexte="" num="38 septdecies D" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 3, CGIAN3. - art. 38 septdecies D (P)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000030695530" naturetexte="CODE" nortexte="" num="38 sexdecies-0 A" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe 3, CGIAN3. - art. 38 sexdecies-0 A (P)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069574" datesignatexte="2999-01-01" id="LEGIARTI000053218832" naturetexte="CODE" nortexte="" num="39" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe III, CGIANIII. - art. 39 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069576" datesignatexte="2999-01-01" id="LEGIARTI000047417683" naturetexte="CODE" nortexte="" num="6 B" numtexte="" sens="cible" typelien="CITATION">Code général des impôts, annexe IV, CGIANIV. - art. 6 B (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000030062759" naturetexte="CODE" nortexte="" num="L221-31" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L221-31 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000048506410" naturetexte="CODE" nortexte="" num="L224-40" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L224-40 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000032360385" naturetexte="CODE" nortexte="" num="L371-8" numtexte="" sens="cible" typelien="CITATION">Code rural - art. L371-8 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006071367" datesignatexte="2999-01-01" id="LEGIARTI000044073283" naturetexte="CODE" nortexte="" num="L321-11" numtexte="" sens="cible" typelien="CITATION">Code rural et de la pêche maritime - art. L321-11 (VD)</LIEN>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</LIENS>
+</ARTICLE>

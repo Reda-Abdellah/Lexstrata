@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000039748306</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/39/74/83/KALIARTI000039748306.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1er</NUM>
+<TITRE>Détermination du champ territorial et professionnel</TITRE>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2020-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000039748302" date_publi="2020-01-02" date_signature="2019-09-25" nature="Avenant" nor="ASET1951233M" num="2" num_parution_jo="">
+<TITRE_TXT c_titre_court="Complémentaire santé" debut="2020-01-01" fin="2999-01-01" id_txt="KALITEXT000039748302">Avenant n° 2 du 25 septembre 2019 à l'accord du 7 octobre 2015 relatif à la complémentaire santé</TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635173" date_publi="2023-05-01" etat="VIGUEUR_ETEN" nature="IDCC" num="1486" titre="Convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils du 16 juillet 2021 (Avenant n° 46 du 16 juillet 2021)" url="conteneur/KALI/CONT/00/00/05/63/51/KALICONT000005635173.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2020-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000039748306" num="1er" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Avant l'article 1er, de l'accord de branche du 7 octobre 2015 relatif à la complémentaire santé, est inséré un article liminaire intitulé « Détermination du champ territorial et professionnel » ainsi rédigé :</p>
+<p align="left">« Le champ d'application du présent accord est celui défini à l'article 1er de la convention collective des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseil du 15 décembre 1987 (IDCC 1486).</p>
+<p align="left">Les dispositions du présent accord permettent une régulation économique équitable entre toutes les entreprises de la branche. Elles s'appliquent donc indistinctement à tous les salariés des entreprises relevant de la convention de branche des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseil, quel que soit leur effectif. »</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="KALITEXT000031964500" datesignatexte="2015-10-07" id="KALISCTA000039793513" naturetexte="Accord" nortexte="ASET1550959M" num="" numtexte="" sens="source" typelien="CREE">Complémentaire santé -  Détermination du champ territorial et professio... (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000031964500" datesignatexte="2015-10-07" id="KALIARTI000039793511" naturetexte="Accord" nortexte="ASET1550959M" num="" numtexte="" sens="source" typelien="CREE">Complémentaire santé - art.   (VNE)</LIEN>
+
+</LIENS>
+
+
+
+</ARTICLE>

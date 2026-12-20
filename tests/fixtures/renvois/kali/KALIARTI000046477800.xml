@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000046477800</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/46/47/78/KALIARTI000046477800.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>5.4</NUM>
+<TITRE>L'adhésion</TITRE>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2022-06-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000046477771" date_publi="2022-10-24" date_signature="2022-06-30" nature="Accord" nor="ASET2250907M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Reconversion ou promotion par alternance (Pro-A)" debut="2022-06-30" fin="2999-01-01" id_txt="KALITEXT000046477771">Accord du 30 juin 2022 relatif à la reconversion ou promotion par alternance (Pro-A)</TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635630" date_publi="1955-04-01" etat="VIGUEUR_ETEN" nature="IDCC" num="86" titre="Convention collective nationale de travail des cadres, techniciens et employés de la publicité française du 22 avril 1955. Étendue par arrêté du 29 juillet 1955 JORF 19 août 1955" url="conteneur/KALI/CONT/00/00/05/63/56/KALICONT000005635630.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2022-06-30" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000046477800" num="5.4" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Peuvent adhérer au présent accord, suivant les conditions législatives et réglementaires en vigueur et en particulier les articles L. 2261-3, L. 2261-4, L. 2261-5 et L. 2261-6 du code du travail, toute organisation syndicale de salariés représentative au sens de l'article L. 2231-1 du code du travail, ainsi que toute organisation professionnelle d'employeurs ou association ou groupement d'employeurs ou des employeurs pris individuellement, dans le champ d'application du présent accord.</p>
+<p align="left">L'adhésion est signifiée aux signataires du présent accord et, en outre, fait l'objet du dépôt prévu à l'article D. 2231-2 du code du travail, à la diligence de son ou de ses auteurs.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018485207" naturetexte="CODE" nortexte="" num="D2231-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. D2231-2</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901669" naturetexte="CODE" nortexte="" num="L2231-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2231-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901781" naturetexte="CODE" nortexte="" num="L2261-3" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2261-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901782" naturetexte="CODE" nortexte="" num="L2261-4" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2261-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901783" naturetexte="CODE" nortexte="" num="L2261-5" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2261-5</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901784" naturetexte="CODE" nortexte="" num="L2261-6" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2261-6</LIEN>
+</LIENS>
+
+
+
+<INFORMATIONS_COMPLEMENTAIRES>
+<CONTENU/>
+</INFORMATIONS_COMPLEMENTAIRES>
+</ARTICLE>

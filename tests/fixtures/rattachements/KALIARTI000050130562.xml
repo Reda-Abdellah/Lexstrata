@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000050130562</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/50/13/05/KALIARTI000050130562.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>1er</NUM>
+<TITRE>Abrogation de l'accord collectif territorial</TITRE>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2024-10-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000050130559" date_publi="2999-01-01" date_signature="2023-11-27" nature="Avenant" nor="AGRS2497073M" num="65" num_parution_jo="">
+<TITRE_TXT c_titre_court="Côte-d'Or, Nièvre, Yonne (ex-IDCC 8262) Avenant n° 65 du 27 novembre 2023" debut="2024-10-01" fin="2999-01-01" id_txt="KALITEXT000050130559">Côte-d'Or, Nièvre, Yonne (ex-IDCC 8262) Avenant n° 65 du 27 novembre 2023 relatif à l'abrogation de l'accord collectif territorial du 21 novembre 1997</TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000043169441" date_publi="2021-04-01" etat="VIGUEUR_ETEN" nature="IDCC" num="7025" titre="Convention collective nationale des entreprises de travaux et services agricoles, ruraux et forestiers (ETARF) du 8 octobre 2020" url="conteneur/KALI/CONT/00/00/43/16/94/KALICONT000043169441.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2024-10-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000050130562" num="1er" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>L'accord collectif territorial du 21 novembre 1997 concernant les exploitations et entreprises agricoles de Côte-d'Or, Nièvre et Yonne et l'ensemble de ses avenants sont abrogés.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+</LIENS>
+
+
+
+<INFORMATIONS_COMPLEMENTAIRES>
+<CONTENU/>
+</INFORMATIONS_COMPLEMENTAIRES>
+</ARTICLE>

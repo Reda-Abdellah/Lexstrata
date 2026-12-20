@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<IDCC>
+<META>
+<META_COMMUN>
+<ID>KALICONT000043036630</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>conteneur/KALI/CONT/00/00/43/03/66/KALICONT000043036630.xml</URL>
+<NATURE>IDCC</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_CONTENEUR>
+<TITRE>Convention collective nationale de la production agricole et CUMA du 15 septembre 2020 </TITRE>
+<ETAT>VIGUEUR_ETEN</ETAT>
+<NUM>7024</NUM>
+
+<DATE_PUBLI>2021-04-01</DATE_PUBLI>
+</META_CONTENEUR>
+</META_SPEC>
+</META>
+<STRUCTURE_TXT>
+<TM niv="1">
+<TITRE_TM>Texte de base</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000042949839" titretxt="Convention collective nationale de la production agricole et CUMA du 15 septembre 2020"/>
+</TM>
+<TM niv="1">
+<TITRE_TM>Textes Attachés</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000044159568" titretxt="Modifications de la convention collective"/>
+<LIEN_TXT idtxt="KALITEXT000045695479" titretxt="(ex-IDCC 7009) Révision de la convention collective du 2 avril 1974 "/>
+<LIEN_TXT idtxt="KALITEXT000046241064" titretxt="Avenant n° 1 du 20 janvier 2022"/>
+<LIEN_TXT idtxt="KALITEXT000048044494" titretxt="(ex-IDCC 7009) Avenant n° 2 du 26 janvier 2023"/>
+<LIEN_TXT idtxt="KALITEXT000053041398" titretxt="(ex-IDCC 7009) Avenant n° 5 du 30 janvier 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054034338" titretxt="(ex-IDCC 7009) Modification de l'annexe 1 de l'accord collectif national sectoriel du 7 juin 2021 des entreprises d'accouvage et de sélection"/>
+<LIEN_TXT idtxt="KALITEXT000054034346" titretxt="(ex-IDCC 7009) Modification de l'annexe 2 de l'accord collectif national sectoriel du 7 juin 2021 des entreprises d'accouvage et de sélection"/>
+<LIEN_TXT idtxt="KALITEXT000054034354" titretxt="(ex-IDCC 7009) Avenant n° 6 du 5 décembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000052119373" titretxt="Ain (ex-IDCC 9011) Avenant n° 1 du 26 septembre 2024 "/>
+<LIEN_TXT idtxt="KALITEXT000054034440" titretxt="Ain Accord du 12 mars 2025"/>
+<LIEN_TXT idtxt="KALITEXT000047703414" titretxt="Aisne, Nord, Oise et Somme Accord du 16 décembre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000049337888" titretxt="Aisne, Nord, Oise et Somme Avenant n° 1 du 7 septembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049259097" titretxt="Aisne, Nord, Oise et Somme Avenant n° 2 du 18 décembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051835069" titretxt="Aisne, Nord, Oise et Somme Avenant n° 3 du 19 décembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000053914304" titretxt="Aisne, Nord, Oise et Somme Avenant n° 4 du 17 décembre 2025"/>
+<LIEN_TXT idtxt="KALITEXT000054034362" titretxt="Aisne et Oise (ex-IDCC 8221) Accord du 20 juin 2024"/>
+<LIEN_TXT idtxt="KALITEXT000051835080" titretxt="Alpes-Maritimes (ex-IDCC 9061) Avenant n° 59 du 23 janvier 2025"/>
+<LIEN_TXT idtxt="KALITEXT000050130637" titretxt="Aube (ex-IDCC 9101) Avenant n° 85 du 1er décembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000050130551" titretxt="Aude (ex-IDCC 9112) Avenant n° 57 du 16 mai 2024"/>
+<LIEN_TXT idtxt="KALITEXT000051835193" titretxt="Aude (ex-IDCC 9112) Avenant n° 58 du 12 décembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000049693525" titretxt="Bouches-du-Rhône (ex-IDCC 9131) Avenant n° 55 du 13 novembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049337609" titretxt="Bretagne Prime d'ancienneté au 1er juillet 2024"/>
+<LIEN_TXT idtxt="KALITEXT000049337637" titretxt="Bretagne Conventions individuelles de forfait en jours pour les salariés techniciens ou agents de maîtrise"/>
+<LIEN_TXT idtxt="KALITEXT000049337663" titretxt="Bretagne Travail les jours fériés, le dimanche, la nuit, astreintes, indemnités kilométriques"/>
+<LIEN_TXT idtxt="KALITEXT000049337701" titretxt="Bretagne Cotisations AEF CESA et AEF COSSA"/>
+<LIEN_TXT idtxt="KALITEXT000049337730" titretxt="Bretagne Cotisation AEF – Bourse d'emploi"/>
+<LIEN_TXT idtxt="KALITEXT000050624146" titretxt="Bretagne Avenant n° 1 du 5 juillet 2024"/>
+<LIEN_TXT idtxt="KALITEXT000050624161" titretxt="Bretagne Avenant n° 1 du 5 juillet 2024"/>
+<LIEN_TXT idtxt="KALITEXT000051295807" titretxt="Bretagne (ex-IDCC 8531) Avenant n° 4 du 10 octobre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000052119315" titretxt="Bretagne Avenant n° 1 du 5 février 2025"/>
+<LIEN_TXT idtxt="KALITEXT000051834905" titretxt="Bretagne, Pays de la Loire et Loire-Atlantique Avenant n° 7 du 29 novembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054034488" titretxt="Bretagne, Pays de la Loire et Loire-Atlantique Avenant n° 8 du 25 juin 2025"/>
+<LIEN_TXT idtxt="KALITEXT000051835215" titretxt="Calvados (ex-IDCC 9141 et 9142) Avenant n° 7 du 28 novembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054952337" titretxt="Calvados Abrogation de l'accord territorial du 1er juin 2004"/>
+<LIEN_TXT idtxt="KALITEXT000054952348" titretxt="Calvados Abrogation de l'accord territorial du 17 janvier 1991"/>
+<LIEN_TXT idtxt="KALITEXT000050130569" titretxt="Cantal (ex-IDCC 9151) Avenant n° 2 du 19 janvier 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054034544" titretxt="Cantal (ex-IDCC 9151) Congés et absences"/>
+<LIEN_TXT idtxt="KALITEXT000051295783" titretxt="Champagne délimitée (ex-IDCC 8216) Avenant n° 218 du 2 juillet 2024"/>
+<LIEN_TXT idtxt="KALITEXT000051295851" titretxt="Champagne délimitée (ex-IDCC 8216) Avenant n° 219 du 15 septembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054455108" titretxt="Champagne délimitée (ex-IDCC 8216) Avenant n° 220 du 13 octobre 2025"/>
+<LIEN_TXT idtxt="KALITEXT000046099658" titretxt="Charente et Charente-Maritime (ex-IDCC 9161 et 9171) Travail à la tâche pour la viticulture"/>
+<LIEN_TXT idtxt="KALITEXT000048558342" titretxt="Charente et Charente-Maritime (ex-IDCC 9161 et 9171) Accord du 25 avril 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051834930" titretxt="Charente-Maritime Avenant n° 8 du 2 décembre 2024 à l'accord du 4 juin 2009 relatif à la prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000054454878" titretxt="Charente-Maritime Avenant n° 9 du 4 décembre 2025 à l'accord du 4 juin 2009 relatif à la prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000048044695" titretxt="Corrèze, Creuse et Haute-Vienne (ex-IDCC 9191, 9231 et 9871) Accord du 8 mars 2023"/>
+<LIEN_TXT idtxt="KALITEXT000054454864" titretxt="Côte-d'Or, Doubs, Jura, Nièvre, Haute-Saône, Yonne et territoire de Belfort (ex-IDCC 8262, 8433 et 8434) Avenant n° 1 du 4 novembre 2025 à l'accord du 27 novembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000050130559" titretxt="Côte-d'Or, Nièvre, Yonne (ex-IDCC 8262) Avenant n° 65 du 27 novembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049693613" titretxt="Côte-d'Or, Nièvre et Yonne (ex-IDCC 8262) Régime de prévoyance des salariés non-cadres"/>
+<LIEN_TXT idtxt="KALITEXT000051295868" titretxt="Côte-d'Or, Nièvre et Yonne (ex-IDCC 8262) Prévoyance des salariés non-cadres"/>
+<LIEN_TXT idtxt="KALITEXT000049337931" titretxt="Côtes-d'Armor (ex-IDCC 9221) Avenant n° 109 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049337949" titretxt="Côtes-d'Armor (ex-IDCC 9222) Avenant n° 81 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000052119332" titretxt="Deux-Sèvres, Vienne, Charente et Charente-Maritime Avenant n° 1 du 28 mars 2025 à l'accord du 5 avril 2022"/>
+<LIEN_TXT idtxt="KALITEXT000052119344" titretxt="Deux-Sèvres, Vienne, Charente et Charente-Maritime Avenant n° 1 du 28 mars 2025 à l'accord du 5 avril 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051835232" titretxt="Eure (ex-IDCC 9272) Avenant n° 5 du 14 novembre 2024 à l'accord du 9 juillet 2009 relatif à la prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000051835246" titretxt="Eure (ex-IDCC 9272) Avenant n° 6 du 14 novembre 2024 à l'accord du 9 juillet 2009 relatif aux frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000054952359" titretxt="Eure Abrogation de l'accord territorial du 28 juin 1985"/>
+<LIEN_TXT idtxt="KALITEXT000054952370" titretxt="Eure (ex-IDCC 9273) Abrogation de l'accord territorial du 30 novembre 1984"/>
+<LIEN_TXT idtxt="KALITEXT000049337960" titretxt="Finistère (ex-IDCC 9291) Avenant n° 63 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049337976" titretxt="Finistère (ex-IDCC 9292) Avenant n° 45 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000050130531" titretxt="Franche-Comté (ex-IDCC 8433) Avenant n° 45 du 27 novembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000050130541" titretxt="Franche-Comté (ex-IDCC 8434) Avenant n° 35 du 27 novembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051295772" titretxt="Franche-Comté (ex-IDCC 8434) Avenant n° 8 du 1er octobre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000051295882" titretxt="Franche-Comté et Ain, Doubs, Jura (ex- IDCC 8433, ex-IDCC 8434, ex-IDCC 8435) Avenant n° 15 du 1er octobre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000052119548" titretxt="Gard (ex-IDCC 9301 et 9302) Accord du 28 février 2025"/>
+<LIEN_TXT idtxt="KALITEXT000049337987" titretxt="Gers (ex-IDCC 9321) Avenant n° 125 du 20 juillet 2023"/>
+<LIEN_TXT idtxt="KALITEXT000050130588" titretxt="Gers (ex-IDCC 9321) Avenant n° 9 du 22 février 2024"/>
+<LIEN_TXT idtxt="KALITEXT000051834969" titretxt="Gers Avenant n° 10 du 12 novembre 2024 à l'accord du 17 septembre 2009 relatif aux frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000051834958" titretxt="Gers (ex-IDCC 9321) Avenant n° 4 du 20 décembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000052119432" titretxt="Gers (ex-IDCC 9321) Prime d'ancienneté"/>
+<LIEN_TXT idtxt="KALITEXT000054455135" titretxt="Gers (ex-IDCC 9321) Congé pour endométriose"/>
+<LIEN_TXT idtxt="KALITEXT000054952275" titretxt="Gers Avenant n° 11 du 13 février 2026"/>
+<LIEN_TXT idtxt="KALITEXT000055046398" titretxt="Gers Modification de l'avenant n° 125 du 20 juillet 2023"/>
+<LIEN_TXT idtxt="KALITEXT000044943446" titretxt="Gironde (ex-IDCC 9331) Avenant n° 12 du 30 juin 2021"/>
+<LIEN_TXT idtxt="KALITEXT000054034502" titretxt="Haute-Loire et Lozère (ex-IDCC 8832) Avenant n° 89 du 25 septembre 2025"/>
+<LIEN_TXT idtxt="KALITEXT000047377080" titretxt="Haute-Marne (ex-IDCC 9521) Avenant n° 39 du 7 juin 2022"/>
+<LIEN_TXT idtxt="KALITEXT000054952318" titretxt="Haute-Normandie Abrogation de l'accord territorial du 2 octobre 1967"/>
+<LIEN_TXT idtxt="KALITEXT000052119451" titretxt="Haute-Normandie et Orne (ex-IDCC 9761) Avenant n° 7 du 16 décembre 2024 "/>
+<LIEN_TXT idtxt="KALITEXT000052119468" titretxt="Haute-Normandie et Orne Avenant n° 8 du 16 décembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000048558378" titretxt="Hautes-Pyrénées (ex- IDCC 9651) Avenant n° 103 du 9 juin 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051834990" titretxt="Hautes-Pyrénées Avenant n° 8 du 15 novembre 2024 à l'accord du 6 février 2007 relatif à la prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000054455014" titretxt="Hautes-Pyrénées (ex-IDCC 9651) Avenant n° 104 du 18 décembre 2025 relatif à la levée des réserves de l'avenant n° 103 et à l'introduction d'un article sur l'endométriose"/>
+<LIEN_TXT idtxt="KALITEXT000048044828" titretxt="Hérault (ex-IDCC 9341) Accord du 27 mars 2023"/>
+<LIEN_TXT idtxt="KALITEXT000054454889" titretxt="Île-de-France (ex-IDCC 8112, 8117 et 8116) Accord du 29 octobre 2025"/>
+<LIEN_TXT idtxt="KALITEXT000049338050" titretxt="Ille-et-Vilaine (ex-IDCC 9351) Avenant n° 55 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049338061" titretxt="Ille-et-Vilaine (ex-IDCC 9352) Avenant n° 52 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049337920" titretxt="Ille-et-Vilaine et Morbihan (ex-IDCC 8534) Avenant n° 37 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000047376929" titretxt="Isère (ex-IDCC 9383) Avenant n° 9 du 5 octobre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000054952381" titretxt="Isère (ex-IDCC 9383) Avenant n° 1 du 5 février 2026"/>
+<LIEN_TXT idtxt="KALITEXT000047703217" titretxt="Landes (ex-IDCC 9401) Accord du 23 novembre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000053041496" titretxt="Loire (ex-IDCC 9421) Avenant n° 1 du 29 octobre 2024 à l'accord du 5 avril 2011 relatif à la prévoyance des salariés agricoles non cadres"/>
+<LIEN_TXT idtxt="KALITEXT000048044901" titretxt="Loire-Atlantique (ex-IDCC 9441) Avenant n° 24 du 22 février 2023"/>
+<LIEN_TXT idtxt="KALITEXT000048044920" titretxt="Loire-Atlantique (ex-IDCC 9442) Avenant n° 83 du 22 février 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051834980" titretxt="Lot Avenant n° 12 du 20 décembre 2024 à l'accord du 7 octobre 2009 relatif aux frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000047376971" titretxt="Lot-et-Garonne (ex-IDCC 9471 et 9472) Avenant n° 1 du 28 juin 2022"/>
+<LIEN_TXT idtxt="KALITEXT000050624017" titretxt="Lot-et-Garonne (ex-IDCC 9471 et 9472) Accord du 20 juin 2024"/>
+<LIEN_TXT idtxt="KALITEXT000052119393" titretxt="Lot-et-Garonne (ex-IDCC 9471 et 9472) Avenant n° 2 du 20 octobre 2024 à l'accord du 23 octobre 2019"/>
+<LIEN_TXT idtxt="KALITEXT000052119403" titretxt="Lot-et-Garonne (ex-IDCC 9471 et 9472) Avenant n° 3 du 20 octobre 2024 "/>
+<LIEN_TXT idtxt="KALITEXT000049693502" titretxt="Maine-et-Loire Avenant n° 7 du 10 octobre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000046241124" titretxt="Maine-et-Loire Avenant n° 92 du 22 février 2022"/>
+<LIEN_TXT idtxt="KALITEXT000045695639" titretxt="Maine-et-Loire Accord collectif du 23 novembre 1970"/>
+<LIEN_TXT idtxt="KALITEXT000045695628" titretxt="Maine-et-Loire Indemnité de vêtement de travail et titres-restaurant"/>
+<LIEN_TXT idtxt="KALITEXT000046726143" titretxt="Maine-et-Loire (ex-IDCC 9492) Avenant n° 1 du 6 juillet 2022"/>
+<LIEN_TXT idtxt="KALITEXT000049338072" titretxt="Maine-et-Loire (ex-IDCC 9492) Avenant n° 2 du 14 avril 2023"/>
+<LIEN_TXT idtxt="KALITEXT000052119412" titretxt="Maine-et-Loire Avenant n° 8 du 4 octobre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054952392" titretxt="Manche Abrogation de l'accord territorial du 28 septembre 1970"/>
+<LIEN_TXT idtxt="KALITEXT000054952403" titretxt="Manche Abrogation de l'accord territorial du 30 juin 1982"/>
+<LIEN_TXT idtxt="KALITEXT000054952414" titretxt="Mayenne (ex-IDCC 9531) Conditions de travail des salariés et apprentis"/>
+<LIEN_TXT idtxt="KALITEXT000053041516" titretxt="Mayenne (ex-IDCC 9532) Avenant n° 75 du 16 mai 2025"/>
+<LIEN_TXT idtxt="KALITEXT000049693486" titretxt="Mayenne Avenant n° 6 du 3 octobre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000050624051" titretxt="Meurthe-et-Moselle, Meuse, Moselle et Vosges (ex-IDCC 8414) Avenant n° 3 du 8 avril 2024"/>
+<LIEN_TXT idtxt="KALITEXT000050624094" titretxt="Meurthe-et-Moselle, Meuse, Moselle et Vosges (ex-IDCC 8416) Avenant n° 3 du 21 mars 2024"/>
+<LIEN_TXT idtxt="KALITEXT000049338079" titretxt="Morbihan (ex-IDCC 9561) Avenant n° 78 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049338095" titretxt="Morbihan (ex-IDCC 9562) Avenant n° 22 du 30 août 2023"/>
+<LIEN_TXT idtxt="KALITEXT000053041474" titretxt="National Avenant n° 8 du 28 octobre 2024 à l'accord du 10 juin 2008"/>
+<LIEN_TXT idtxt="KALITEXT000054952181" titretxt="Normandie Accord de substitution du 3 mars 2026"/>
+<LIEN_TXT idtxt="KALITEXT000054952149" titretxt="Normandie Régime de retraite supplémentaire des salariés non cadres"/>
+<LIEN_TXT idtxt="KALITEXT000053041456" titretxt="Nouvelle-Aquitaine Cotisation patronale destinée à financer un fonds mutualiste dans le cadre de l'inaptitude professionnelle du salarié dans les branches production agricole CUMA et ETA"/>
+<LIEN_TXT idtxt="KALITEXT000052119440" titretxt="Orne (ex-IDCC 9612) Avenant n° 6 bis du 16 octobre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054952430" titretxt="Orne (ex-IDCC 9612) Abrogation de l'accord territorial du 20 juillet 1977"/>
+<LIEN_TXT idtxt="KALITEXT000054952441" titretxt="Orne Abrogation de l'accord territorial du 24 septembre 1969"/>
+<LIEN_TXT idtxt="KALITEXT000046726113" titretxt="Ouest de la France (ex-IDCC 8526) Accord collectif du 8 avril 2003"/>
+<LIEN_TXT idtxt="KALITEXT000049337902" titretxt="Ouest de la France (ex-IDCC 8526) Avenant n° 7 du 6 juillet 2023"/>
+<LIEN_TXT idtxt="KALITEXT000051295794" titretxt="Ouest de la France (ex-IDCC 8526) Avenant n° 8 du 9 juillet 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054952329" titretxt="Ouest de la France Avenant n° 2 du 27 janvier 2026"/>
+<LIEN_TXT idtxt="KALITEXT000048044567" titretxt="Pas-de-Calais (ex-IDCC 9621 et 9622) Accord du 18 octobre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000052119303" titretxt="Pas-de-Calais Avenant n° 1 du 19 décembre 2024 à l'accord du 18 octobre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000051834896" titretxt="Pays de la Loire et ouest de la France Avenant n° 8 du 19 juin 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054034427" titretxt="Pays de la Loire et ouest de la France Avenant n° 9 du 27 janvier 2025 à l'accord du 15 juillet 2009 relatif aux frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000054034471" titretxt="Pays de la Loire et ouest de la France Cotisation patronale destinée à financer un fonds de mutualisation de l'inaptitude"/>
+<LIEN_TXT idtxt="KALITEXT000054952105" titretxt="Pyrénées-Atlantiques Accord de substitution du 22 janvier 2026"/>
+<LIEN_TXT idtxt="KALITEXT000047377172" titretxt="Rhône (ex-IDCC 9691) Avenant n° 31 du 7 juillet 2022"/>
+<LIEN_TXT idtxt="KALITEXT000051834841" titretxt="Rhône-Alpes Avenant n° 2 du 7 octobre 2024 "/>
+<LIEN_TXT idtxt="KALITEXT000044505525" titretxt="Saône-et-Loire (ex-IDCC 9712) Accord collectif du 1er janvier 1977"/>
+<LIEN_TXT idtxt="KALITEXT000047377213" titretxt="Saône-et-Loire (ex-IDCC 9712) Prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000047703329" titretxt="Saône-et-Loire (ex-IDCC 9712) Avenant n° 147 du 7 décembre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000049693650" titretxt="Saône-et-Loire (ex-IDCC 9712) Régime de prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000051295817" titretxt="Sarthe (ex-IDCC 9721) Avenant n° 82 du 14 mars 2024"/>
+<LIEN_TXT idtxt="KALITEXT000052119422" titretxt="Sarthe Avenant n° 8 du 14 novembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054952263" titretxt="Sarthe Avenant n° 9 du 13 novembre 2025"/>
+<LIEN_TXT idtxt="KALITEXT000049337759" titretxt="Savoie et Haute-Savoie (ex-IDCC 8826) Avenant n° 9 du 25 mai 2023"/>
+<LIEN_TXT idtxt="KALITEXT000052119541" titretxt="Savoie et Haute-Savoie (ex-IDCC 8826) Avenant n° 10 du 13 décembre 2024"/>
+<LIEN_TXT idtxt="KALITEXT000054952452" titretxt="Seine-Maritime (ex-IDCC 9761) Abrogation de l'accord territorial du 28 février 1983"/>
+<LIEN_TXT idtxt="KALITEXT000051835000" titretxt="Tarn-et-Garonne Avenant n° 5 du 20 décembre 2024 à l'accord du 16 septembre 2009 relatif aux frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000051835011" titretxt="Tarn-et-Garonne Avenant n° 6 du 20 décembre 2024 à l'accord du 16 septembre 2009 relatif à la prévoyance"/>
+<LIEN_TXT idtxt="KALITEXT000054455042" titretxt="Tarn-et-Garonne (ex-IDCC 9821) Avenant n° 96 du 18 novembre 2025"/>
+<LIEN_TXT idtxt="KALITEXT000054454972" titretxt="Tarn et Haute-Garonne (ex-IDCC 8733 et 9811) Accord du 4 juillet 2025 relatif aux frais de santé"/>
+<LIEN_TXT idtxt="KALITEXT000054455118" titretxt="Tarn et Haute-Garonne (ex-IDCC 8733 et 9811) Accord du 4 juillet 2025"/>
+<LIEN_TXT idtxt="KALITEXT000054952243" titretxt="Tarn et Haute-Garonne Régime frais de santé pour les salariés non cadres"/>
+<LIEN_TXT idtxt="KALITEXT000047376986" titretxt="Var (ex-IDCC 9831) Avenant n° 124 du 3 juin 2022"/>
+<LIEN_TXT idtxt="KALITEXT000053041534" titretxt="Var (ex-IDCC 9831) Avenant n° 125 du 6 mars 2025"/>
+<LIEN_TXT idtxt="KALITEXT000046726157" titretxt="Vendée (ex-IDCC 9851) Accord collectif du 21 décembre 1982"/>
+<LIEN_TXT idtxt="KALITEXT000046726178" titretxt="Vendée (ex-IDCC 9852) Accord collectif du 28 janvier 1969"/>
+<LIEN_TXT idtxt="KALITEXT000046726197" titretxt="Vendée (ex-IDCC 9853) Accord collectif du 28 février 1968"/>
+<LIEN_TXT idtxt="KALITEXT000051835035" titretxt="Vendée (ex-IDCC 9851, 9852 et 9853) Avenant n° 5 du 12 novembre 2024"/>
+</TM>
+<TM niv="1">
+<TITRE_TM>Textes Salaires</TITRE_TM>
+<LIEN_TXT idtxt="KALITEXT000043511175" titretxt="Avenant n° 1 du 15 janvier 2021"/>
+<LIEN_TXT idtxt="KALITEXT000044479547" titretxt="Avenant n° 3 Salaires 2022"/>
+<LIEN_TXT idtxt="KALITEXT000045457597" titretxt="Avenant n° 4 Salaires au 1er janvier 2022"/>
+<LIEN_TXT idtxt="KALITEXT000046226200" titretxt="Avenant n° 5 Salaires au 1er septembre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000047404262" titretxt="Salaires au 1er mai 2023"/>
+<LIEN_TXT idtxt="KALITEXT000048052273" titretxt="Avenant n° 7 Salaires au 1er septembre 2023"/>
+<LIEN_TXT idtxt="KALITEXT000049439059" titretxt="Avenant n° 8 du 18 janvier 2024 (Salaires)"/>
+<LIEN_TXT idtxt="KALITEXT000051787305" titretxt="Salaires au 1er juillet 2025"/>
+<LIEN_TXT idtxt="KALITEXT000054162294" titretxt="Salaires au 1er mai 2026"/>
+<LIEN_TXT idtxt="KALITEXT000055046390" titretxt="Salaires au 1er octobre 2026"/>
+<LIEN_TXT idtxt="KALITEXT000047969545" titretxt="(ex-IDCC 7009) Avenant n° 3 du 26 janvier 2023"/>
+<LIEN_TXT idtxt="KALITEXT000046421735" titretxt="Cantal (ex-IDCC 9151) Salaires au 1er février 2022"/>
+<LIEN_TXT idtxt="KALITEXT000046657198" titretxt="Creuse (ex-IDCC 9231) Salaires au 1er septembre 2022"/>
+<LIEN_TXT idtxt="KALITEXT000045871096" titretxt="Haute-Loire et Lozère (ex-IDCC 8832) Salaires au 1er mars 2022"/>
+<LIEN_TXT idtxt="KALITEXT000049100706" titretxt="Hérault (ex-IDCC 9341) Prime de panier 2024"/>
+<LIEN_TXT idtxt="KALITEXT000050962535" titretxt="Hérault (ex-IDCC 9341) Prime de panier au 1er janvier 2025"/>
+<LIEN_TXT idtxt="KALITEXT000054455142" titretxt="Hérault (ex-IDCC 9341) Prime de panier au 1er janvier 2026"/>
+<LIEN_TXT idtxt="KALITEXT000049605977" titretxt="Ouest de la France (ex-IDCC 8526) Avenant n° 1 du 26 janvier 2024"/>
+</TM>
+<TM niv="1">
+<TITRE_TM>Textes Extensions</TITRE_TM>
+</TM>
+</STRUCTURE_TXT>
+<TXTS_ISO/>
+<ACTS_PRO>
+<ACT_PRO>Production agricole et CUMA</ACT_PRO>
+</ACTS_PRO>
+<NUMS_BROCH/>
+
+
+</IDCC>

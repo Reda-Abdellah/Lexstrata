@@ -1,0 +1,126 @@
+# Déclaration du corpus pilote : ce que `juris.py build --fond kali` exécute,
+# et les seuils qu'il rapporte en fin de build.
+#
+# Lue par juris/cookbook/declaration.py (tomllib, décision 0003). Le schéma est
+# fermé : une clé que le code ne lit pas est refusée au chargement. Le
+# descriptif de la source (éditeur, licence, URL, archives ingérées) est dans
+# README.md, à côté. Toute mesure publiée dans docs/ renvoie à cette
+# déclaration ; le build en rapporte la version et le SHA-256.
+
+[cookbook]
+name = "kali_idcc_v1"
+version = "1.3.0"   # 1.0.0 : YAML décoratif, lu par aucun code ; 1.2.0 : étage 4 (DATA-03) ; 1.3.0 : étage 6 (DATA-10)
+fond = "kali"
+
+# L'acquisition (`juris.py sync` : miroir DILA, registre SHA-256, une archive
+# est immuable) précède `build` et n'est pas un étage de cette déclaration.
+
+[[stages]]
+id = 1
+name = "parsing"
+llm = false
+kind = "parser"     # appliqué à chaque fichier de chaque archive, dans l'ordre
+call = "juris.cookbook.stages.stage1_kali:KaliParser"
+# Produit : conteneur, texte, section, article, arêtes.
+
+[[stages]]
+id = 2
+name = "datation_opposabilite"
+llm = false
+kind = "store"      # appliqué une fois à la base, après le rejeu
+call = "juris.cookbook.stages.stage2_extension:propagate_extension"
+# Grammaire mesurée avant toute tentative LLM, sur les 14 072 libellés du
+# fonds complet : 99,9 % (date d'arrêté), 99,0 % (date JORF) ; 100,0 / 99,2
+# sur la première campagne. La grammaire suffit, donc pas de LLM. Mesure dans
+# docs/02 §2.2 et stage2_extension.coverage() ; build ne la recalcule pas, les
+# libellés n'étant pas stockés en base.
+
+[[stages]]
+id = 3
+name = "chroniques"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage3_chronicle:build_chronicles"
+# Composantes connexes de VERSIONS/LIEN_ART, pas (IDCC, numéro). Consigne
+# ensuite, sur les deux rédactions de chaque paire consécutive qui ne se
+# raccorde pas, `chevauchement:<début>/<fin>:<voisine>` ou
+# `trou:<début>/<fin>:<voisine>` (DATA-06). N'écrit que ce qui change.
+
+[[stages]]
+id = 4
+name = "resolution_renvois"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage4_renvois:resoudre_renvois"
+# DATA-03. Renvois des articles vers les codes LEGI en base (le Code du
+# travail) : liens de la source, libellés des liens sans cible, références
+# écrites dans le texte (grammaire, code nommé seulement). Résolus par
+# identifiant, à défaut par numéro à la date de la rédaction qui renvoie ;
+# concordance vers le nouveau code pour l'ancien. Table `renvois`. Mesure
+# avant toute tentative LLM au §2.5 de docs/02 : la grammaire suffit, pas de
+# LLM. N'écrit que ce qui change ; déclaré aussi dans legi_social_v1 (ex
+# legi_code_travail_v1), pour qu'un rejeu de LEGI recalcule la résolution.
+# Depuis DATA-14, vers tout code en base (§2.7 bis de docs/02).
+
+[[stages]]
+id = 5
+name = "qualification_langue"
+llm = true
+status = "a_faire"
+# Contraintes de conception, que le code devra faire tenir le jour où l'étage
+# existera : span obligatoire sur le texte normalisé ; uniquement sur ce que
+# les étages 1 à 4 ne couvrent pas ; sortie typée, taux de rejet mesuré.
+
+[[stages]]
+id = 6
+name = "rattachements"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage6_rattachements:deriver"
+# DATA-10, décision 0010. Rattachements dérivés, lus dans les conteneurs :
+# `texte_attache` (le texte d'un article figure dans le conteneur d'une autre
+# convention : 12 726 articles, 134 IDCC, le 6 décembre 2026) et `brochure`
+# (accord TI situé par brochure, jamais un critère d'application). Le
+# rattachement principal, lui, vient de l'étage 1 (`CONTEXTE/CONTENEUR`).
+# Ne dépend que de l'étage 1 ; numéroté après l'étage 5 pour ne pas
+# renuméroter. Recalcule tout, n'écrit que l'écart.
+
+# ── Seuils ────────────────────────────────────────────────────────────────
+# Rapportés en fin de build : tenu ou non, avec la valeur mesurée. Un seuil
+# non tenu est un indicateur, pas un échec de build (décision 0003). Un seuil
+# se fixe avant de mesurer et ne s'abaisse pas en silence.
+# État au 2 décembre 2026, fonds complet : aucun des trois n'est tenu. Au
+# 6 décembre (DATA-06), `chevauchements_consignes_pct` est tenu.
+
+[[quality_gates]]
+metric = "extension_datee_pct"
+op = ">="
+value = 85.0
+# Non tenu, gardé tel quel : 81,93 % (123 874 / 151 201 articles étendus).
+# L'écart vient de la publication, pas de la grammaire (99,9 %) : 3 510 textes
+# étendus, un sur cinq, n'ont aucun libellé d'extension. KALI seul ne peut pas
+# le combler ; une autre source datant ces arrêtés (JORF, LEGI) le pourrait.
+
+[[quality_gates]]
+metric = "chroniques_avec_chevauchement"
+op = "=="
+value = 0
+# Non tenu : 1 980 chroniques sur les 19 565 à plusieurs rédactions (10,1 %),
+# 2 220 paires. Tous viennent de la source : 591 doublons d'intervalle
+# identique, 185 au même début, 1 444 recouvrements partiels (largeur médiane
+# 1 104 jours). Les ramener à zéro demanderait de corriger la source en
+# silence ; le seuil dit l'état de la source, pas un défaut de l'étage 3.
+
+[[quality_gates]]
+metric = "chevauchements_consignes_pct"
+op = ">="
+value = 100.0
+# « Anomalies consignées », rendu mesurable : chaque chevauchement porte une
+# anomalie `chevauchement…` sur l'une de ses rédactions. 0 % le 2 décembre.
+# Tenu le 6 décembre, fonds complet (DATA-06) : 100 % (2 220 / 2 220 paires).
+# L'étage 3 consigne chaque paire sur ses deux rédactions (4 440 anomalies),
+# dans la lecture même de la mesure ; avec les 1 378 trous (`trou:…`, sans
+# seuil), 6 905 rédactions portent une anomalie d'intervalle. Rejouer l'étage
+# n'écrit aucune ligne. Limite de la lecture par paires consécutives : 270
+# paires non consécutives se recouvrent aussi (211 chroniques, toutes parmi
+# les 1 980) ; chacune touche une rédaction qui porte déjà une anomalie.

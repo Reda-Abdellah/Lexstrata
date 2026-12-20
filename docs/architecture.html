@@ -1,0 +1,634 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architecture Lexstrata</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Mise en page : une colonne de lecture ; chaque figure dans son propre défilement horizontal. */
+:root {
+  --bg: #f4f5f7;
+  --surface: #ffffff;
+  --fg: #1a1f27;
+  --muted: #59626f;
+  --line: #c4cad2;
+  --accent: #1d5fa8;
+  --accent-soft: #e4edf8;
+  --on-accent: #ffffff;
+  --plan: #946410;
+  --plan-soft: #faf2e0;
+  --warn: #b0451d;
+  --warn-soft: #fbe8df;
+  --bar: #d3d9e0;
+  --code-bg: #eceff3;
+  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #12161c; --surface: #1a2029; --fg: #e3e7ec; --muted: #9aa4b1; --line: #3a4350;
+    --accent: #7cb0ef; --accent-soft: #1b2a3e; --on-accent: #0e1622;
+    --plan: #e2b55b; --plan-soft: #2d2616; --warn: #ef8b5f; --warn-soft: #3a2219;
+    --bar: #2f3844; --code-bg: #1f262f; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #12161c; --surface: #1a2029; --fg: #e3e7ec; --muted: #9aa4b1; --line: #3a4350;
+  --accent: #7cb0ef; --accent-soft: #1b2a3e; --on-accent: #0e1622;
+  --plan: #e2b55b; --plan-soft: #2d2616; --warn: #ef8b5f; --warn-soft: #3a2219;
+  --bar: #2f3844; --code-bg: #1f262f; color-scheme: dark;
+}
+
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 15.5px/1.6 var(--sans); }
+.wrap {
+  max-width: 1120px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 72px;
+  display: grid; gap: 56px;
+}
+header { display: grid; gap: 14px; }
+.eyebrow { font: 600 12px/1 var(--sans); letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+h1 { font: 700 clamp(28px, 4vw, 38px)/1.15 var(--sans); margin: 0; letter-spacing: -.01em; text-wrap: balance; }
+h2 { font: 700 23px/1.25 var(--sans); margin: 0; text-wrap: balance; }
+h3 { font: 600 16px/1.3 var(--sans); margin: 0; }
+p { margin: 0; max-width: 68ch; }
+.lead { color: var(--muted); font-size: 16.5px; }
+code, .mono { font-family: var(--mono); font-size: .9em; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 4px; font-size: 13.5px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.sw { width: 28px; height: 14px; border-radius: 3px; flex: none; }
+.sw-exist { background: var(--surface); border: 1.5px solid var(--line); }
+.sw-core { background: var(--accent-soft); border: 1.5px solid var(--accent); }
+.sw-plan { background: var(--plan-soft); border: 1.5px dashed var(--plan); }
+.sw-warn { background: var(--warn-soft); border: 1.5px dashed var(--warn); }
+
+section { display: grid; gap: 20px; }
+figure { margin: 0; display: grid; gap: 10px; }
+.fig-scroll {
+  overflow-x: auto; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 10px; padding: 14px;
+}
+.fig-scroll svg { display: block; width: 100%; min-width: 780px; height: auto; }
+figcaption { font-size: 14px; color: var(--muted); max-width: 80ch; }
+
+ul.facts { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 28px; }
+ul.facts li { display: grid; gap: 2px; font-size: 14.5px; min-width: 0; }
+ul.facts b { font-weight: 600; }
+.note { font-size: 14px; color: var(--muted); border-left: 3px solid var(--line); padding-left: 12px; }
+
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14px; }
+th, td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 12.5px; letter-spacing: .04em; text-transform: uppercase; }
+.pill { display: inline-block; font: 600 11.5px/1 var(--sans); padding: 4px 8px; border-radius: 99px; white-space: nowrap; }
+.pill-exist { background: var(--accent-soft); color: var(--accent); }
+.pill-plan { background: var(--plan-soft); color: var(--plan); border: 1px dashed var(--plan); }
+
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; align-items: start; }
+.two > div { display: grid; gap: 10px; min-width: 0; }
+ol.protocol { margin: 0; padding-left: 22px; display: grid; gap: 6px; font-size: 14.5px; }
+pre {
+  margin: 0; overflow-x: auto; background: var(--code-bg); border-radius: 8px;
+  padding: 14px 16px; font: 400 12.5px/1.55 var(--mono); color: var(--fg);
+}
+.k { color: var(--accent); }
+.w { color: var(--warn); }
+.small { font-size: 13px; color: var(--muted); }
+.reco { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; display: grid; gap: 10px; }
+.reco ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 14.5px; }
+
+/* Classes des figures SVG (stylées depuis la page pour suivre le thème) */
+.s-title { font: 600 13px var(--sans); fill: var(--fg); }
+.s-t { font: 400 11.5px var(--sans); fill: var(--muted); }
+.s-m { font: 400 11px var(--mono); fill: var(--fg); }
+.s-mm { font: 400 10.5px var(--mono); fill: var(--muted); }
+.s-lab { font: 500 11px var(--sans); fill: var(--fg); }
+.s-eyebrow { font: 600 10.5px var(--sans); letter-spacing: .08em; fill: var(--muted); }
+.s-plan { fill: var(--plan); }
+.s-acc { fill: var(--accent); }
+.s-warn { fill: var(--warn); }
+.box { fill: var(--surface); stroke: var(--line); stroke-width: 1.2; }
+.box-core { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
+.box-plan { fill: var(--plan-soft); stroke: var(--plan); stroke-width: 1.4; stroke-dasharray: 6 4; }
+.box-warn { fill: var(--warn-soft); stroke: var(--warn); stroke-width: 1.3; stroke-dasharray: 4 3; }
+.row-acc { fill: var(--accent-soft); }
+.encl { fill: none; stroke: var(--accent); stroke-width: 1.3; stroke-dasharray: 6 4; }
+.sep { stroke: var(--line); stroke-width: 1; }
+.e { stroke: var(--fg); stroke-width: 1.3; fill: none; }
+.e-plan { stroke: var(--plan); stroke-dasharray: 5 4; }
+.e-acc { stroke: var(--accent); stroke-width: 1.6; }
+.e-warn { stroke: var(--warn); stroke-dasharray: 4 3; }
+.mk { fill: var(--fg); }
+.mk-plan { fill: var(--plan); }
+.mk-acc { fill: var(--accent); }
+.mk-warn { fill: var(--warn); }
+.bar-h { fill: var(--bar); }
+.bar-sel { fill: var(--accent); }
+.bar-cur { fill: var(--surface); stroke: var(--fg); stroke-width: 1.2; }
+.gap { fill: var(--warn-soft); stroke: var(--warn); stroke-width: 1.2; }
+.axis { stroke: var(--muted); stroke-width: 1; }
+.q { stroke: var(--accent); stroke-width: 1.6; stroke-dasharray: 4 3; }
+.bar-l { font: 500 10.5px var(--mono); fill: var(--fg); }
+.bar-l-inv { font: 500 10.5px var(--mono); fill: var(--on-accent); }
+.dot-acc { fill: var(--accent); stroke: var(--surface); stroke-width: 1.5; }
+.dot-warn { fill: var(--surface); stroke: var(--warn); stroke-width: 2; }
+
+@media (max-width: 520px) {
+  body { font-size: 15px; }
+  .wrap { gap: 44px; padding-block: 28px 56px; }
+  .fig-scroll { padding: 10px; }
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Lexstrata · état du dépôt au 2 décembre 2026 · commit af50e3d ; partie 3 mise à jour le 6 décembre 2026 (ACCES-01)</div>
+    <h1>Du fichier DILA à la réponse datée</h1>
+    <p class="lead">Trois vues de la même chaîne : comment les archives entrent dans la base, comment la base est rangée, et comment on l'interroge. Les chiffres sont ceux du fonds KALI complet (instantané du 8 novembre 2026 et 15 deltas).</p>
+    <div class="legend" aria-label="Légende">
+      <span><i class="sw sw-exist"></i>existe dans le dépôt</span>
+      <span><i class="sw sw-core"></i>ce qui décide : la base et ses filtres exacts</span>
+      <span><i class="sw sw-plan"></i>proposé, pas encore écrit</span>
+      <span><i class="sw sw-warn"></i>inconnu, signalé plutôt que tu</span>
+    </div>
+  </header>
+
+  <!-- ============================== 1. INGESTION ============================== -->
+  <section aria-labelledby="s1">
+    <h2 id="s1">1. Ingestion des documents</h2>
+    <p>Les archives publiées par la DILA sont copiées une fois dans un miroir local, puis rejouées dans l'ordre de publication. Chaque fichier XML devient des nœuds et des arêtes qui portent leur provenance. Les étages suivants retravaillent ensuite la base entière.</p>
+    <figure>
+      <div class="fig-scroll">
+        <svg viewBox="0 0 1080 400" role="img" aria-label="Chaîne d'ingestion : serveur DILA, miroir local, parseur KALI, base SQLite ; puis les étages 2 et 3 réécrivent la base, les étages 4 et 5 sont à faire.">
+          <defs>
+            <marker id="f1-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker>
+            <marker id="f1-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-plan" d="M0,0 L10,5 L0,10 z"/></marker>
+          </defs>
+
+          <!-- Rangée du haut : de la source à la base -->
+          <rect class="box" x="20" y="40" width="180" height="110" rx="8"/>
+          <text class="s-title" x="36" y="66">Serveur DILA</text>
+          <text class="s-m" x="36" y="88">echanges.dila.gouv.fr</text>
+          <text class="s-m" x="36" y="106">/OPENDATA/KALI/</text>
+          <text class="s-t" x="36" y="128">instantané + deltas du jour</text>
+
+          <line class="e" x1="200" y1="95" x2="278" y2="95" marker-end="url(#f1-a)"/>
+          <text class="s-lab" x="239" y="87" text-anchor="middle">sync</text>
+
+          <rect class="box" x="280" y="40" width="190" height="110" rx="8"/>
+          <text class="s-title" x="296" y="66">Étage 0 · miroir</text>
+          <text class="s-m" x="296" y="88">raw/kali/*.tar.gz</text>
+          <text class="s-m" x="296" y="106">ledger.json</text>
+          <text class="s-t" x="296" y="128">SHA-256, taille, date</text>
+
+          <line class="e" x1="470" y1="95" x2="548" y2="95" marker-end="url(#f1-a)"/>
+          <text class="s-lab" x="509" y="87" text-anchor="middle">build</text>
+
+          <rect class="box" x="550" y="40" width="230" height="110" rx="8"/>
+          <text class="s-title" x="566" y="64">Étage 1 · parseur KALI</text>
+          <text class="s-t" x="566" y="84">XML → nœuds et arêtes typés</text>
+          <text class="s-t" x="566" y="101">provenance sur chaque nœud</text>
+          <text class="s-t" x="566" y="118">grammaire : date d'extension</text>
+          <text class="s-t" x="566" y="135">lue dans le libellé du texte</text>
+
+          <line class="e" x1="780" y1="95" x2="858" y2="95" marker-end="url(#f1-a)"/>
+          <text class="s-lab" x="819" y="87" text-anchor="middle">upsert</text>
+
+          <!-- La base -->
+          <rect class="box-core" x="860" y="40" width="200" height="300" rx="8"/>
+          <text class="s-title" x="876" y="66">juris.sqlite</text>
+          <text class="s-t" x="876" y="84">1,6 Go, hors de /home</text>
+          <line class="sep" x1="872" y1="98" x2="1048" y2="98"/>
+          <text class="s-m" x="876" y="120">nodes</text><text class="s-m" x="1046" y="120" text-anchor="end">463 323</text>
+          <text class="s-m" x="876" y="142">edges</text><text class="s-m" x="1046" y="142" text-anchor="end">1 093 384</text>
+          <text class="s-m" x="876" y="164">changelog</text><text class="s-m" x="1046" y="164" text-anchor="end">463 908</text>
+          <text class="s-m" x="876" y="186">archives</text><text class="s-m" x="1046" y="186" text-anchor="end">16</text>
+          <line class="sep" x1="872" y1="202" x2="1048" y2="202"/>
+          <text class="s-t" x="876" y="224">archives : une archive</text>
+          <text class="s-t" x="876" y="240">n'est rejouée qu'une fois</text>
+          <text class="s-t" x="876" y="266">changelog : un événement</text>
+          <text class="s-t" x="876" y="282">par changement réel</text>
+          <text class="s-t" x="876" y="298">d'empreinte du texte</text>
+
+          <!-- Rangée du bas : post-traitements sur la base -->
+          <text class="s-eyebrow" x="20" y="200">APRÈS LA DERNIÈRE ARCHIVE, SUR LA BASE ENTIÈRE</text>
+
+          <rect class="box" x="20" y="215" width="180" height="100" rx="8"/>
+          <text class="s-title" x="34" y="240">Étage 2 · extension</text>
+          <text class="s-t" x="34" y="262">date du texte copiée sur</text>
+          <text class="s-t" x="34" y="279">ses articles encore étendus</text>
+          <text class="s-t" x="34" y="296">81,9 % datés</text>
+
+          <line class="e" x1="200" y1="265" x2="228" y2="265" marker-end="url(#f1-a)"/>
+          <text class="s-mm" x="214" y="257" text-anchor="middle">puis</text>
+
+          <rect class="box" x="230" y="215" width="180" height="100" rx="8"/>
+          <text class="s-title" x="244" y="240">Étage 3 · chroniques</text>
+          <text class="s-t" x="244" y="262">union-find sur les liens</text>
+          <text class="s-m" x="244" y="279">remplace_version</text>
+          <text class="s-t" x="244" y="296">277 739 chroniques</text>
+
+          <line class="e e-plan" x1="410" y1="265" x2="438" y2="265" marker-end="url(#f1-p)"/>
+          <text class="s-mm" x="424" y="257" text-anchor="middle">puis</text>
+
+          <rect class="box-plan" x="440" y="215" width="180" height="100" rx="8"/>
+          <text class="s-title s-plan" x="454" y="240">Étage 4 · renvois</text>
+          <text class="s-t" x="454" y="262">96 144 non résolus</text>
+          <text class="s-t" x="454" y="279">suppose d'ingérer LEGI</text>
+          <text class="s-t s-plan" x="454" y="296">à faire</text>
+
+          <line class="e e-plan" x1="620" y1="265" x2="648" y2="265" marker-end="url(#f1-p)"/>
+          <text class="s-mm" x="634" y="257" text-anchor="middle">puis</text>
+
+          <rect class="box-plan" x="650" y="215" width="180" height="100" rx="8"/>
+          <text class="s-title s-plan" x="664" y="240">Étage 5 · LLM cadré</text>
+          <text class="s-t" x="664" y="262">sur un texte déjà daté</text>
+          <text class="s-t" x="664" y="279">TextSpan obligatoire</text>
+          <text class="s-t s-plan" x="664" y="296">à faire</text>
+
+          <!-- Bus : chaque étage lit et réécrit la base -->
+          <line class="e" x1="110" y1="315" x2="110" y2="365"/>
+          <line class="e" x1="320" y1="315" x2="320" y2="365"/>
+          <line class="e e-plan" x1="530" y1="315" x2="530" y2="365"/>
+          <line class="e e-plan" x1="740" y1="315" x2="740" y2="365"/>
+          <line class="e" x1="110" y1="365" x2="960" y2="365"/>
+          <line class="e" x1="960" y1="365" x2="960" y2="342" marker-end="url(#f1-a)"/>
+          <text class="s-lab" x="535" y="386" text-anchor="middle">chaque étage lit la base et la réécrit</text>
+        </svg>
+      </div>
+      <figcaption>Le parseur écrit chaque nœud avec sa provenance au fil des archives. Les étages 2 et 3 ne lisent plus les XML : ils travaillent sur la base une fois toutes les archives rejouées.</figcaption>
+    </figure>
+    <ul class="facts">
+      <li><b>Idempotent</b>La table <code>archives</code> retient chaque archive rejouée. Relancer <code>build</code> sans nouveauté ne fait rien.</li>
+      <li><b>Ordonné</b>Une archive plus ancienne que la plus récente en base est refusée : elle écraserait du récent par du vieux.</li>
+      <li><b>Traçable</b>Chaque nœud porte l'archive, son chemin dans l'archive et le SHA-256 du fichier XML.</li>
+      <li><b>Journalisé</b>Le <code>changelog</code> ne garde que les vrais changements : 463 323 créations, 48 textes modifiés, 537 métadonnées modifiées.</li>
+    </ul>
+  </section>
+
+  <!-- ============================== 2. STRUCTURE ============================== -->
+  <section aria-labelledby="s2">
+    <h2 id="s2">2. Structure de la base</h2>
+    <p>La base est un graphe rangé dans SQLite. Son unité n'est pas l'article mais la rédaction datée d'un article ; les rédactions successives sont reliées en chroniques. La date et le champ d'application sont des colonnes, pour que la requête les filtre exactement au lieu de les deviner dans le texte.</p>
+    <figure>
+      <div class="fig-scroll">
+        <svg viewBox="0 0 1080 470" role="img" aria-label="Graphe de la base : conteneur contient texte, qui contient section, qui contient article ; deux rédactions reliées par remplace_version forment une chronique ; les articles citent d'autres textes ou portent des renvois non résolus. À droite, les colonnes d'une ligne de la table nodes, avec un exemple réel.">
+          <defs>
+            <marker id="f2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker>
+            <marker id="f2-c" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-acc" d="M0,0 L10,5 L0,10 z"/></marker>
+            <marker id="f2-w" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-warn" d="M0,0 L10,5 L0,10 z"/></marker>
+          </defs>
+
+          <!-- Hiérarchie -->
+          <rect class="box" x="40" y="20" width="200" height="66" rx="8"/>
+          <text class="s-title" x="54" y="42">conteneur · 1 394</text>
+          <text class="s-t" x="54" y="60">convention collective</text>
+          <text class="s-t" x="54" y="76">IDCC pour 420 d'entre eux</text>
+
+          <line class="e" x1="140" y1="86" x2="140" y2="128" marker-end="url(#f2-a)"/>
+          <text class="s-mm" x="150" y="111">contient · 778 743</text>
+
+          <rect class="box" x="40" y="130" width="200" height="66" rx="8"/>
+          <text class="s-title" x="54" y="152">texte · 45 226</text>
+          <text class="s-t" x="54" y="170">accord, avenant, annexe</text>
+          <text class="s-t" x="54" y="186">porte la date d'extension</text>
+
+          <line class="e" x1="140" y1="196" x2="140" y2="238" marker-end="url(#f2-a)"/>
+          <text class="s-mm" x="150" y="221">contient</text>
+
+          <rect class="box" x="40" y="240" width="200" height="66" rx="8"/>
+          <text class="s-title" x="54" y="262">section · 108 506</text>
+          <text class="s-t" x="54" y="280">titre, chapitre</text>
+          <text class="s-t" x="54" y="296">structure seulement</text>
+
+          <line class="e" x1="140" y1="306" x2="140" y2="348" marker-end="url(#f2-a)"/>
+          <text class="s-mm" x="150" y="331">contient</text>
+
+          <!-- Chronique -->
+          <rect class="encl" x="28" y="338" width="534" height="112" rx="10"/>
+          <rect class="box" x="40" y="350" width="200" height="66" rx="8"/>
+          <text class="s-title" x="54" y="372">article · 308 197</text>
+          <text class="s-mm" x="54" y="390">…KALIARTI000005845334</text>
+          <text class="s-t" x="54" y="406">[1983-06-04, 1999-11-26[</text>
+
+          <line class="e e-acc" x1="240" y1="383" x2="348" y2="383" marker-end="url(#f2-c)"/>
+          <text class="s-mm s-acc" x="294" y="375" text-anchor="middle">remplace_version</text>
+          <text class="s-mm" x="294" y="399" text-anchor="middle">30 481</text>
+
+          <rect class="box" x="350" y="350" width="200" height="66" rx="8"/>
+          <text class="s-title" x="364" y="372">article suivant</text>
+          <text class="s-mm" x="364" y="390">…KALIARTI000005845335</text>
+          <text class="s-t" x="364" y="406">[1999-11-26, 2006-11-30[</text>
+
+          <text class="s-lab s-acc" x="40" y="441">chronique : même chronicle_id · 277 739 chroniques</text>
+
+          <!-- Références sortantes -->
+          <rect class="box" x="350" y="130" width="200" height="66" rx="8"/>
+          <text class="s-title" x="364" y="152">autre texte</text>
+          <text class="s-t" x="364" y="170">dans KALI ou ailleurs</text>
+          <text class="s-t" x="364" y="186">LEGI, JORF…</text>
+
+          <line class="e" x1="370" y1="350" x2="370" y2="198" marker-end="url(#f2-a)"/>
+          <text class="s-mm" x="362" y="222" text-anchor="end">cite 129 783</text>
+          <text class="s-mm" x="362" y="238" text-anchor="end">modifie 35 522</text>
+          <text class="s-mm" x="362" y="254" text-anchor="end">abroge 22 711</text>
+
+          <rect class="box-warn" x="420" y="240" width="130" height="66" rx="8"/>
+          <text class="s-title s-warn" x="432" y="262">cible inconnue</text>
+          <text class="s-t" x="432" y="280">référence gardée</text>
+          <text class="s-t" x="432" y="296">en texte</text>
+
+          <line class="e e-warn" x1="485" y1="350" x2="485" y2="308" marker-end="url(#f2-w)"/>
+          <text class="s-mm s-warn" x="493" y="334">renvoi · 96 144</text>
+
+          <!-- Vers le détail d'une ligne -->
+          <line class="e" x1="550" y1="383" x2="608" y2="383" marker-end="url(#f2-a)"/>
+          <text class="s-mm" x="579" y="375" text-anchor="middle">détail</text>
+
+          <!-- Anatomie d'une ligne de nodes -->
+          <rect class="box" x="610" y="20" width="450" height="430" rx="8"/>
+          <text class="s-title" x="626" y="46">Une ligne de la table nodes</text>
+          <text class="s-t" x="626" y="64">exemple réel : IDCC 1261, article 1, rédaction 1999-2006</text>
+          <line class="sep" x1="622" y1="76" x2="1048" y2="76"/>
+
+          <rect class="row-acc" x="611" y="134" width="448" height="116"/>
+
+          <text class="s-title" x="626" y="100">Identité</text>
+          <text class="s-m" x="760" y="100">kali_arti:KALIARTI000005845335</text>
+          <text class="s-t" x="760" y="118">num 1 · chronique …5845334</text>
+          <line class="sep" x1="622" y1="134" x2="1048" y2="134"/>
+
+          <text class="s-title" x="626" y="158">Quand</text>
+          <text class="s-mm" x="626" y="176">Validity</text>
+          <text class="s-m" x="760" y="158">[1999-11-26, 2006-11-30[</text>
+          <text class="s-t" x="760" y="176">fin exclue ; inconnue = vide, jamais 2999</text>
+          <text class="s-lab s-acc" x="1046" y="158" text-anchor="end">filtre</text>
+          <line class="sep" x1="622" y1="192" x2="1048" y2="192"/>
+
+          <text class="s-title" x="626" y="216">À qui</text>
+          <text class="s-mm" x="626" y="234">Scope</text>
+          <text class="s-m" x="760" y="216">idcc 1261 · ext_start vide</text>
+          <text class="s-t" x="760" y="234">extension non renseignée (version ancienne)</text>
+          <text class="s-lab s-acc" x="1046" y="216" text-anchor="end">filtre</text>
+          <line class="sep" x1="622" y1="250" x2="1048" y2="250"/>
+
+          <text class="s-title" x="626" y="274">État</text>
+          <text class="s-m" x="760" y="274">state REMPLACE</text>
+          <text class="s-t" x="760" y="292">état d'aujourd'hui, pas celui de 2003</text>
+          <line class="sep" x1="622" y1="308" x2="1048" y2="308"/>
+
+          <text class="s-title" x="626" y="332">Texte</text>
+          <text class="s-m" x="760" y="332">text, text_hash</text>
+          <text class="s-t" x="760" y="350">l'empreinte repère les vrais changements</text>
+          <line class="sep" x1="622" y1="366" x2="1048" y2="366"/>
+
+          <text class="s-title" x="626" y="390">Audit</text>
+          <text class="s-mm" x="626" y="408">Provenance</text>
+          <text class="s-m" x="760" y="390">KALI_20261117-212708.tar.gz</text>
+          <text class="s-m" x="760" y="408">sha256 65c0ea45dd23…13ac9323</text>
+          <text class="s-t" x="760" y="426">+ chemin dans l'archive, anomalies</text>
+        </svg>
+      </div>
+      <figcaption>À gauche, comment les nœuds s'emboîtent et se relient, avec le nombre de chaque type dans la base. À droite, ce que porte une seule rédaction. Les deux bandes bleues, date et champ d'application, sont les colonnes sur lesquelles la requête filtre.</figcaption>
+    </figure>
+
+    <figure>
+      <div class="fig-scroll">
+        <svg viewBox="0 0 1080 228" role="img" aria-label="Frise de deux chroniques de l'IDCC 1261, article 1. Au 1er janvier 2003, la requête rend la rédaction 5845335 dans la première chronique, et rien dans la seconde, qui a un trou de 22 mois dans la source.">
+          <!-- Date demandée -->
+          <text class="s-m s-acc" x="597.3" y="16" text-anchor="middle">pit --at 2003-01-01</text>
+          <line class="q" x1="597.3" y1="24" x2="597.3" y2="188"/>
+
+          <!-- Chronique 334 -->
+          <text class="s-m" x="20" y="58">chronique …5845334</text>
+          <text class="s-t" x="20" y="74">4 rédactions</text>
+          <rect class="bar-h" x="236.2" y="48" width="304" height="24" rx="3"/>
+          <text class="bar-l" x="388.2" y="64" text-anchor="middle">…334</text>
+          <rect class="bar-sel" x="540.2" y="48" width="129.3" height="24" rx="3"/>
+          <text class="bar-l-inv" x="604.9" y="64" text-anchor="middle">…335</text>
+          <rect class="bar-h" x="669.5" y="48" width="159" height="24" rx="3"/>
+          <text class="bar-l" x="749" y="64" text-anchor="middle">…336</text>
+          <rect class="gap" x="828.5" y="48" width="8.6" height="24"/>
+          <text class="s-mm s-warn" x="832.8" y="40" text-anchor="middle">trou 5 mois</text>
+          <rect class="bar-cur" x="837.1" y="48" width="202.9" height="24" rx="3"/>
+          <text class="bar-l" x="938.5" y="64" text-anchor="middle">…31584001</text>
+          <circle class="dot-acc" cx="597.3" cy="60" r="4.5"/>
+          <text class="s-lab s-acc" x="606" y="90">rend …335</text>
+
+          <!-- Chronique 351 -->
+          <text class="s-m" x="20" y="128">chronique …5845351</text>
+          <text class="s-t" x="20" y="144">4 rédactions</text>
+          <rect class="bar-h" x="236.2" y="118" width="345.6" height="24" rx="3"/>
+          <text class="bar-l" x="409" y="134" text-anchor="middle">…351</text>
+          <rect class="gap" x="581.8" y="118" width="34" height="24"/>
+          <text class="s-mm s-warn" x="576" y="112" text-anchor="end">trou 22 mois</text>
+          <rect class="bar-h" x="615.8" y="118" width="16.3" height="24" rx="2"/>
+          <text class="s-mm" x="624" y="112" text-anchor="middle">…352</text>
+          <rect class="bar-h" x="632.1" y="118" width="387.9" height="24" rx="3"/>
+          <text class="bar-l" x="826" y="134" text-anchor="middle">…353</text>
+          <rect class="bar-cur" x="1020" y="118" width="20" height="24" rx="2"/>
+          <text class="s-mm" x="1040" y="112" text-anchor="end">…52844890</text>
+          <circle class="dot-warn" cx="597.3" cy="130" r="4.5"/>
+          <text class="s-lab s-warn" x="606" y="160">aucune rédaction en vigueur</text>
+
+          <text class="s-t" x="20" y="178">+ 60 autres chroniques sous la même clé (1261, « 1 »)</text>
+
+          <!-- Axe -->
+          <line class="axis" x1="210" y1="196" x2="1040" y2="196"/>
+          <line class="axis" x1="265.3" y1="196" x2="265.3" y2="201"/><text class="s-mm" x="265.3" y="215" text-anchor="middle">1985</text>
+          <line class="axis" x1="357.6" y1="196" x2="357.6" y2="201"/><text class="s-mm" x="357.6" y="215" text-anchor="middle">1990</text>
+          <line class="axis" x1="449.8" y1="196" x2="449.8" y2="201"/><text class="s-mm" x="449.8" y="215" text-anchor="middle">1995</text>
+          <line class="axis" x1="542" y1="196" x2="542" y2="201"/><text class="s-mm" x="542" y="215" text-anchor="middle">2000</text>
+          <line class="axis" x1="634.2" y1="196" x2="634.2" y2="201"/><text class="s-mm" x="634.2" y="215" text-anchor="middle">2005</text>
+          <line class="axis" x1="726.4" y1="196" x2="726.4" y2="201"/><text class="s-mm" x="726.4" y="215" text-anchor="middle">2010</text>
+          <line class="axis" x1="818.7" y1="196" x2="818.7" y2="201"/><text class="s-mm" x="818.7" y="215" text-anchor="middle">2015</text>
+          <line class="axis" x1="910.9" y1="196" x2="910.9" y2="201"/><text class="s-mm" x="910.9" y="215" text-anchor="middle">2020</text>
+          <line class="axis" x1="1003.1" y1="196" x2="1003.1" y2="201"/><text class="s-mm" x="1003.1" y="215" text-anchor="middle">2025</text>
+        </svg>
+      </div>
+      <figcaption>Une chronique est une suite de rédactions datées ; la requête prend celle dont l'intervalle contient la date. Les dates sont celles de la base. Quand la source laisse un trou, la réponse est « aucune rédaction », pas la plus proche. Les barres blanches sont les rédactions en vigueur aujourd'hui.</figcaption>
+    </figure>
+    <p class="note">Index plein texte : FTS5 des articles (ACCES-01, 250,6 Mo), interrogé après les filtres exacts, jamais à leur place. Aucun embedding. Les types d'arêtes <code>etend</code>, <code>vise</code>, <code>casse</code> et <code>confirme</code> existent dans le schéma, mais aucune n'est produite : la date d'extension vient du libellé du texte, pas d'un lien.</p>
+  </section>
+
+  <!-- ============================== 3. EXPLOITATION ============================== -->
+  <section aria-labelledby="s3">
+    <h2 id="s3">3. Exploitation de la base</h2>
+    <p>Un seul cœur interroge la base : la classe <code>PointInTime</code>. Le terminal l'appelle déjà. Un skill, un serveur MCP ou une API HTTP seraient des adaptateurs minces autour du même cœur. Le modèle de langue choisit l'outil et rédige la réponse ; il ne choisit jamais quel texte s'applique.</p>
+    <figure>
+      <div class="fig-scroll">
+        <svg viewBox="0 0 1080 500" role="img" aria-label="Accès à la base : le terminal existe et appelle PointInTime. Proposés : un client LLM guidé par un skill appelle un serveur MCP, qui appelle la même API ; une API HTTP aussi. PointInTime interroge juris.sqlite par filtres exacts.">
+          <defs>
+            <marker id="f3-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker>
+            <marker id="f3-p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk-plan" d="M0,0 L10,5 L0,10 z"/></marker>
+          </defs>
+
+          <!-- Utilisateur -->
+          <rect class="box" x="20" y="190" width="170" height="110" rx="8"/>
+          <text class="s-title" x="36" y="214">Question</text>
+          <text class="s-t" x="36" y="236">IDCC 1261</text>
+          <text class="s-t" x="36" y="253">faits du 14 mars 2019</text>
+          <text class="s-t" x="36" y="270">employeur non adhérent</text>
+
+          <!-- Voie existante : terminal -->
+          <polyline class="e" points="105,190 105,80 248,80" marker-end="url(#f3-a)"/>
+          <text class="s-lab" x="176" y="72" text-anchor="middle">commande</text>
+
+          <rect class="box" x="250" y="30" width="210" height="100" rx="8"/>
+          <text class="s-title" x="266" y="56">Terminal · juris.py</text>
+          <text class="s-m" x="266" y="78">pit · recherche · lire</text>
+          <text class="s-m" x="266" y="96">timeline · stats · measure</text>
+          <text class="s-t" x="266" y="116">texte ou --json, lecture seule</text>
+
+          <polyline class="e" points="460,80 800,80 800,140 838,140" marker-end="url(#f3-a)"/>
+          <text class="s-lab" x="630" y="72" text-anchor="middle">appel Python</text>
+
+          <!-- Voie proposée : LLM + skill + MCP -->
+          <rect class="box" x="250" y="200" width="210" height="90" rx="8"/>
+          <text class="s-title" x="266" y="226">Client LLM</text>
+          <text class="s-t" x="266" y="246">Claude Code, Claude Desktop</text>
+          <text class="s-t" x="266" y="263">ou tout client MCP</text>
+
+          <line class="e" x1="190" y1="232" x2="248" y2="232" marker-end="url(#f3-a)"/>
+          <text class="s-lab" x="219" y="224" text-anchor="middle">question</text>
+          <line class="e" x1="248" y1="262" x2="192" y2="262" marker-end="url(#f3-a)"/>
+          <text class="s-lab" x="219" y="280" text-anchor="middle">réponse</text>
+
+          <rect class="box" x="250" y="330" width="210" height="110" rx="8"/>
+          <text class="s-title" x="266" y="354">Skill juris · existe</text>
+          <text class="s-t" x="266" y="374">demander date, IDCC, adhésion</text>
+          <text class="s-t" x="266" y="391">citer chaque rédaction</text>
+          <text class="s-t" x="266" y="408">dire ce qui est indéterminé</text>
+          <text class="s-t" x="266" y="425">ne jamais déduire l'extension</text>
+
+          <line class="e" x1="355" y1="330" x2="355" y2="292" marker-end="url(#f3-a)"/>
+          <text class="s-lab" x="363" y="316">guide le modèle</text>
+
+          <line class="e e-plan" x1="460" y1="232" x2="548" y2="232" marker-end="url(#f3-p)"/>
+          <text class="s-lab s-plan" x="504" y="224" text-anchor="middle">appel d'outil</text>
+          <line class="e e-plan" x1="548" y1="262" x2="462" y2="262" marker-end="url(#f3-p)"/>
+          <text class="s-lab s-plan" x="504" y="280" text-anchor="middle">JSON</text>
+
+          <rect class="box-plan" x="550" y="170" width="220" height="230" rx="8"/>
+          <text class="s-title s-plan" x="566" y="196">Serveur MCP juris</text>
+          <text class="s-t s-plan" x="566" y="214">proposé · lecture seule</text>
+          <line class="sep" x1="562" y1="226" x2="758" y2="226"/>
+          <text class="s-m" x="566" y="248">norme_a_date</text>
+          <text class="s-m" x="566" y="270">non_determinables</text>
+          <text class="s-m" x="566" y="292">historique_article</text>
+          <text class="s-m" x="566" y="314">lire_article</text>
+          <text class="s-m" x="566" y="336">etat_de_la_base</text>
+          <line class="sep" x1="562" y1="352" x2="758" y2="352"/>
+          <text class="s-t" x="566" y="374">JSON typé, décompte</text>
+          <text class="s-t" x="566" y="391">toujours présent</text>
+
+          <line class="e e-plan" x1="770" y1="215" x2="838" y2="215" marker-end="url(#f3-p)"/>
+          <text class="s-lab s-plan" x="804" y="207" text-anchor="middle">même API</text>
+
+          <!-- Autre forme : API HTTP -->
+          <rect class="box-plan" x="550" y="420" width="220" height="64" rx="8"/>
+          <text class="s-title s-plan" x="566" y="444">API HTTP · autre forme</text>
+          <text class="s-t" x="566" y="464">pour d'autres applications</text>
+          <polyline class="e e-plan" points="770,452 812,452 812,262 838,262" marker-end="url(#f3-p)"/>
+
+          <!-- Cœur -->
+          <text class="s-lab s-acc" x="950" y="100" text-anchor="middle">décide quels textes s'appliquent</text>
+          <rect class="box-core" x="840" y="110" width="220" height="170" rx="8"/>
+          <text class="s-title" x="856" y="136">PointInTime</text>
+          <text class="s-mm" x="856" y="154">juris/query/pit.py</text>
+          <line class="sep" x1="852" y1="166" x2="1048" y2="166"/>
+          <text class="s-m" x="856" y="186">in_force</text>
+          <text class="s-m" x="856" y="204">census</text>
+          <text class="s-m" x="856" y="222">undetermined</text>
+          <text class="s-m" x="856" y="240">chronicles_under</text>
+          <text class="s-m" x="856" y="258">gaps · chronicle</text>
+
+          <line class="e" x1="950" y1="280" x2="950" y2="328" marker-end="url(#f3-a)"/>
+          <text class="s-lab" x="958" y="308">SQL</text>
+
+          <rect class="box-core" x="840" y="330" width="220" height="80" rx="8"/>
+          <text class="s-title" x="856" y="356">juris.sqlite</text>
+          <text class="s-t" x="856" y="376">filtres exacts : date, IDCC,</text>
+          <text class="s-t" x="856" y="393">état, extension</text>
+        </svg>
+      </div>
+      <figcaption>Le terminal, <code>PointInTime</code> et le skill existent ; le skill passe par <code>juris.py … --json</code>. Toute forme d'accès ajoutée appelle le même cœur : la sélection des textes reste au même endroit, quel que soit le client.</figcaption>
+    </figure>
+
+    <h3>Quatre façons d'exploiter la base</h3>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Forme</th><th>État</th><th>Pour qui</th><th>Ce qu'elle rend</th><th>Ce qu'il faut écrire</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Terminal <code>juris.py</code></td><td><span class="pill pill-exist">existe</span></td><td>un développeur</td><td>texte lisible</td><td>rien</td></tr>
+          <tr><td>Skill seul, qui appelle <code>juris.py</code></td><td><span class="pill pill-exist">existe</span></td><td>Claude Code, en local</td><td>JSON typé (<code>--json</code>), décompte obligatoire</td><td>fait : <code>.claude/skills/juris/SKILL.md</code></td></tr>
+          <tr><td>Serveur MCP + skill</td><td><span class="pill pill-plan">proposé</span></td><td>tout client MCP</td><td>JSON typé, décompte obligatoire</td><td>un adaptateur et la dépendance <code>mcp</code></td></tr>
+          <tr><td>API HTTP</td><td><span class="pill pill-plan">proposé</span></td><td>d'autres applications</td><td>JSON</td><td>un serveur et son hébergement</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="two">
+      <div>
+        <h3>Ce que le skill impose au modèle</h3>
+        <ol class="protocol">
+          <li>Demander la date des faits, l'IDCC, et si l'employeur adhère à une organisation signataire.</li>
+          <li>Interroger la base avec ces trois filtres ; exiger l'opposabilité à toute la branche si l'employeur n'adhère pas.</li>
+          <li>Citer chaque rédaction avec son intervalle et sa provenance.</li>
+          <li>Restituer le décompte des cas non déterminables, toujours.</li>
+          <li>Ne jamais déduire une extension ni compléter une date absente.</li>
+          <li>Restituer des normes, sans conseil juridique.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Ce que <code>norme_a_date</code> rendrait</h3>
+        <pre><span class="k">// forme proposée le 2 décembre ; la forme réelle est ReponseNorme (juris/query/sorties.py)</span>
+{
+  "date": "2003-01-01",
+  "filtres": {"idcc": "1261", "num": "1", "opposable_branche": false},
+  "articles": [
+    {
+      "node_id": "kali_arti:KALIARTI000005845335",
+      "chronique": "kali_arti:KALIARTI000005845334",
+      "etat_actuel": "REMPLACE",
+      "validite": ["1999-11-26", "2006-11-30"],
+      "extension": "non renseignée",
+      "provenance": {
+        "archive": "KALI_20261117-212708.tar.gz",
+        "sha256": "65c0ea45dd230b85…13ac9323"
+      }
+    }
+  ],
+  "decompte": {
+    "en_vigueur": 30,
+    "non_etendu": 1,
+    <span class="w">"extension_non_datee": 5,</span>
+    <span class="w">"extension_non_renseignee": 24,</span>
+    "validite_indeterminee": 0
+  }
+}</pre>
+        <p class="small">Un seul des 30 articles est montré. Le décompte fait partie de la réponse : le modèle ne peut pas le taire, ce qu'une sortie texte ne garantit pas.</p>
+      </div>
+    </div>
+
+    <div class="reco">
+      <h3>Ordre proposé</h3>
+      <p>Écrire d'abord le skill seul, sur <code>juris.py</code>, pour éprouver le protocole sans code. Passer au serveur MCP dès que le protocole tient : le JSON typé avec décompte obligatoire est ce qui empêche le modèle de taire l'inconnu. Les deux préalables au serveur sont levés (ACCES-01) :</p>
+      <ul>
+        <li><code>PointInTime</code> ouvre la base en lecture seule (URI <code>mode=ro</code>) ; il l'ouvrait en écriture, schéma et WAL compris.</li>
+        <li><code>Lecture.lire_article</code> rend un article par identifiant, avec texte, provenance, anomalies et chronique.</li>
+      </ul>
+    </div>
+  </section>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+# Déclaration des accords d'entreprise tirés d'ACCO : ce que
+# `juris.py build --fond acco` exécute, et les seuils qu'il rapporte.
+#
+# Lue par juris/cookbook/declaration.py (tomllib, décision 0003). Schéma fermé :
+# une clé que le code ne lit pas est refusée. Le descriptif de la source est
+# dans README.md. Option B du relevé DATA-09 (§7 de docs/03), validée par Reda
+# le 2026-12-07 : les métadonnées seules, jamais le texte (DATA-12, décision
+# 0031, proposée).
+
+[cookbook]
+name = "acco_meta_v1"
+version = "1.0.0"
+fond = "acco"
+
+# Pas d'acquisition par `sync` : les archives ACCO se lisent entières
+# (`raw/acco/ledger.json`) ou par leur préfixe XML (`raw/acco/prefixes.json`,
+# `python -m juris.corpus.acco_releve prefixe …`) ; l'instantané de 63,3 Go
+# n'est jamais téléchargé (§7.1 de docs/03).
+
+[[stages]]
+id = 1
+name = "parsing"
+llm = false
+kind = "parser"
+call = "juris.cookbook.stages.stage1_acco:AccoParser"
+# Un XML de métadonnées (TEXTE_ACCO) → un nœud `acco_text:…`, sans texte, état
+# INCONNU (la source n'en publie pas), validité [DATE_EFFET, DATE_FIN[, niveau
+# `entreprise`, rattachement `entreprise` (SIRET, IDCC déclaré à la
+# signature), métadonnées dans `accords_entreprise`, anomalies consignées.
+# Jamais un fichier bureautique : ni le texte, ni ses propriétés, qui nomment
+# leurs auteurs.
+
+[[stages]]
+id = 5
+name = "rattachement_avenants"
+llm = false
+kind = "store"
+call = "juris.cookbook.stages.stage5_avenants_acco:rattacher_avenants"
+# L'accord de base de chaque avenant, par les dates de son titre (règle du
+# relevé DATA-09, `acco_releve.rattacher`), sur toute la base ; table
+# `acco_avenants`, méthode ou motif sur chaque ligne. N'écrit que l'écart.
+
+# ── Seuils ────────────────────────────────────────────────────────────────
+# Fixés avant la première ingestion ; rapportés, pas appliqués (décision 0003).
+# Ce ne sont pas des performances (le relevé DATA-09 les a déjà mesurées) :
+# ce sont les deux garanties de l'option B, vérifiées à chaque build.
+
+[[quality_gates]]
+# Nœuds ACCO sans texte. Sous 100 % : un texte d'accord est entré en base,
+# ce que l'option B exclut.
+metric = "acco_sans_texte_pct"
+op = ">="
+value = 100.0
+
+[[quality_gates]]
+# Nœuds ACCO qui ont leur ligne de métadonnées, et leur provenance (SHA-256).
+metric = "acco_metadonnees_pct"
+op = ">="
+value = 100.0

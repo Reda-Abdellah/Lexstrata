@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000006809680</ID>
+<ANCIEN_ID>TXXXXXXXXXX0351R0040XX0B</ANCIEN_ID>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/06/80/96/LEGIARTI000006809680.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R351-4</NUM>
+
+<ETAT>MODIFIE</ETAT>
+
+<DATE_DEBUT>1979-10-04</DATE_DEBUT>
+<DATE_FIN>1984-11-23</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006072050" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code du travail" debut="1973-01-03" fin="2999-01-01" id_txt="LEGITEXT000006072050">Code du travail</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1973-11-15" fin="2999-01-01" id="LEGISCTA000006107985">Partie réglementaire ancienne - Décrets en Conseil d'Etat</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-04-04" id="LEGISCTA000006128500">PLACEMENT ET EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM debut="1973-11-23" fin="1985-04-04" id="LEGISCTA000006143041">TRAVAILLEURS PRIVES D'EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="1985-04-04" id="LEGISCTA000006158269">GARANTIES DE RESSOURCES DES TRAVAILLEURS PRIVES D'EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="1984-11-23" id="LEGISCTA000006175380">PRIVATION TOTALE D'EMPLOI</TITRE_TM>
+<TM>
+<TITRE_TM debut="1979-10-04" fin="1984-11-23" id="LEGISCTA000006187921">CONDITIONS D'OUVERTURE DU DROIT AUX PRESTATIONS.</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1973-11-23" etat="MODIFIE" fin="1979-10-04" id="LEGIARTI000006809679" num="R351-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1979-10-04" etat="MODIFIE" fin="1984-11-23" id="LEGIARTI000006809680" num="R351-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="1984-11-23" etat="MODIFIE" fin="1992-08-14" id="LEGIARTI000006809681" num="R351-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE">
+<LIEN_ART debut="1992-08-14" etat="ABROGE" fin="2008-05-01" id="LEGIARTI000018514355" num="R351-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<br/>   Sont exclus du bénéfice du revenu de remplacement prévu par l'article L. 351-1 :<br/>
+<br/>   1° Les travailleurs qui refusent, sans motif légitime, un emploi ressortissant à leur spécialité ou compatible avec leur formation antérieure et rétribué à un taux de salaire normalement pratiqué dans le profession et la région ;<br/>
+<br/>   2° Les travailleurs qui refusent, sans motif légitime, de suivre une action de formation prévue aux 1° et 3° à 6° de l'article L. 900-2 ;<br/>
+<br/>   3° Les travailleurs qui refusent, sans motif légitime, de répondre aux convocations des agents chargés du contrôle ;<br/>
+<br/>   4° Les travailleurs qui refusent, sans motif légitime, de se soumettre à une visite médicale auprès des services médicaux de la main-d'oeuvre destinées à vérifier leur aptitude au travail ;<br/>
+<br/>   5° Les travailleurs qui, sciemment, ont fait des déclarations inexactes, présenté des attestations mensongères ou touché indûment le revenu de remplacement prévu à l'article L. 351-1.<br/>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000698516" datesignatexte="1973-11-15" id="JORFTEXT000000698516" naturetexte="DECRET" nortexte="" num="" numtexte="73-1048" sens="source" typelien="CODIFICATION">Décret 73-1048 1973-11-15</LIEN>
+<LIEN cidtexte="JORFTEXT000000359814" datesignatexte="1992-08-13" id="LEGITEXT000006079676" naturetexte="DECRET" nortexte="TEFE9205116D" num="" numtexte="92-787" sens="cible" typelien="TXT_ASSOCIE">Décret n°92-787 du 13 août 1992</LIEN>
+
+
+<LIEN cidtexte="LEGITEXT000006073189" datesignatexte="2999-01-01" id="LEGIARTI000006735238" naturetexte="CODE" nortexte="" num="D133-5-3" numtexte="" sens="cible" typelien="CITATION">Code de la sécurité sociale. - art. D133-5-3 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006648843" naturetexte="CODE" nortexte="" num="L351-1" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L351-1 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006809684" naturetexte="CODE" nortexte="" num="R351-5" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R351-5 (M)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018513963" naturetexte="CODE" nortexte="" num="R365-1" numtexte="" sens="cible" typelien="TXT_ASSOCIE">Code du travail - art. R365-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000018513963" naturetexte="CODE" nortexte="" num="R365-1" numtexte="" sens="cible" typelien="CITATION">Code du travail - art. R365-1 (VT)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="CITATION">Code du travail L351-1, L900-2 AL. 1, 3, 4, 5, 6</LIEN>
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGITEXT000006072050" naturetexte="CODE" nortexte="" num="" numtexte="" sens="source" typelien="TXT_ASSOCIE">Code du travail R351-5 (CONTROLE)</LIEN>
+<LIEN cidtexte="" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CONCORDANCE">Décret 67-806 1967-09-25 ART. 4</LIEN>
+</LIENS>
+</ARTICLE>

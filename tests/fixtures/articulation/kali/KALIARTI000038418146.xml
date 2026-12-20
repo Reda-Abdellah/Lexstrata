@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000038418146</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/38/41/81/KALIARTI000038418146.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>7</NUM>
+<TITRE>Verrouillage de l'accord dans le cadre de l'article L. 2253-2 du code du travail</TITRE>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2018-12-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000038418123" date_publi="2999-01-01" date_signature="2018-10-26" nature="Accord" nor="ASET1950163M" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Gestion des parcours des porteurs de mandat" debut="2018-12-19" fin="2999-01-01" id_txt="KALITEXT000038418123">Accord du 26 octobre 2018 relatif à la gestion des parcours des porteurs de mandat </TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635557" date_publi="2000-11-01" etat="VIGUEUR_ETEN" nature="IDCC" num="2148" titre="Convention collective nationale des télécommunications du 26 avril 2000" url="conteneur/KALI/CONT/00/00/05/63/55/KALICONT000005635557.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2018-12-19" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000038418146" num="7" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">
+<br/>Les parties signataires conviennent que le présent accord est conclu dans le cadre de l'article L. 2253-2 du code du travail et que les accords d'entreprises ne pourront comporter des stipulations différentes qu'à la condition qu'elles assurent des garanties au moins équivalentes.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+
+<LIEN cidtexte="LEGITEXT000006072050" datesignatexte="2999-01-01" id="LEGIARTI000006901775" naturetexte="CODE" nortexte="" num="L2253-2" numtexte="" sens="source" typelien="CITATION">Code du travail - art. L2253-2</LIEN>
+</LIENS>
+
+
+
+</ARTICLE>

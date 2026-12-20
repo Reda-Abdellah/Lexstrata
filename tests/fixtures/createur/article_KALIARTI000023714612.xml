@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>KALIARTI000023714612</ID>
+<ANCIEN_ID/>
+<ORIGINE>KALI</ORIGINE>
+<URL>article/KALI/ARTI/00/00/23/71/46/KALIARTI000023714612.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>2</NUM>
+<TITRE>Mise à jour du tableau récapitulatif des durées d'indemnisation « Maintien de salaire » en cas d'incapacité temporaire de travail</TITRE>
+
+<ETAT>VIGUEUR_ETEN</ETAT>
+
+
+<CALIPSOS/>
+<HISTORIQUE/>
+<DATE_DEBUT>2010-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+<DATE_DEB_EXT>2999-01-01</DATE_DEB_EXT>
+<DATE_FIN_EXT>2999-01-01</DATE_FIN_EXT>
+<TYPE>AUTONOME</TYPE>
+
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE cid="KALITEXT000023714606" date_publi="2011-03-16" date_signature="2010-12-14" nature="Avenant" nor="ASET1150075M" num="4" num_parution_jo="">
+<TITRE_TXT c_titre_court="Prévoyance" debut="2010-01-01" fin="2999-01-01" id_txt="KALITEXT000023714606">Avenant n° 4 du 14 décembre 2010 à l'accord du 9 mars 2004 relatif à la prévoyance</TITRE_TXT>
+
+
+</TEXTE>
+<CONTENEUR cid="KALICONT000005635252" date_publi="1993-06-02" etat="VIGUEUR_ETEN" nature="IDCC" num="1631" titre="Convention collective nationale de l'hôtellerie de plein air du 2 juin 1993" url="conteneur/KALI/CONT/00/00/05/63/52/KALICONT000005635252.xml"/>
+</CONTEXTE>
+<VERSIONS>
+<VERSION etat="VIGUEUR_ETEN">
+<LIEN_ART debut="2010-01-01" etat="VIGUEUR_ETEN" fin="2999-01-01" id="KALIARTI000023714612" num="2" origine="KALI"/>
+</VERSION>
+</VERSIONS>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Suite aux dispositions de l'article 3 de la loi n° 2008-596 du 25 juin 2008 et de l'article 4 de l'avenant n° 2 du 21 juillet 2009 portant modifications de l'accord collectif national du 9 mars 2004 susvisé, le tableau récapitulatif des durées d'indemnisation en cas d'incapacité temporaire de travail figurant à l'article 4.2.3 « Maintien de salaire » prévues à l'accord collectif national du 9 mars 2004 est modifié en conséquence et remplacé par le tableau suivant : </p>
+<div align="center">
+
+<table border="1">
+<tbody>
+<tr>
+<th>Ancienneté dans la branche </th>
+<th>Durée totale d'indemnisation </th>
+</tr>
+<tr>
+<td align="center">Moins de 6 ans (1) </td>
+<td align="center">60 jours </td>
+</tr>
+<tr>
+<td align="center">6 à 10 ans révolus </td>
+<td align="center">80 jours </td>
+</tr>
+<tr>
+<td align="center">11 à 15 ans révolus </td>
+<td align="center">100 jours </td>
+</tr>
+<tr>
+<td align="center">16 à 20 ans révolus </td>
+<td align="center">120 jours </td>
+</tr>
+<tr>
+<td align="center">21 à 25 ans révolus </td>
+<td align="center">140 jours </td>
+</tr>
+<tr>
+<td align="center">26 à 30 ans révolus </td>
+<td align="center">160 jours </td>
+</tr>
+<tr>
+<td align="center">31 ans et plus </td>
+<td align="center">180 jours </td>
+</tr>
+<tr>
+<td align="center" colspan="2">(1) La garantie « Maintien de salaire » est ouverte aux salariés après 1 an d'ancienneté dans la branche, sauf s'il s'agit de suites ou conséquences d'un accident du travail ou d'une maladie professionnelle (pas d'ancienneté requise).</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000019066178" datesignatexte="2008-06-25" id="JORFARTI000019066189" naturetexte="LOI" nortexte="MTSX0805954L" num="3" numtexte="2008-596" sens="source" typelien="CITATION">LOI n°2008-596 du 25 juin 2008 - art. 3</LIEN>
+<LIEN cidtexte="KALITEXT000021284606" datesignatexte="2009-07-21" id="KALITEXT000021284606" naturetexte="Avenant" nortexte="ASET0950905M" num="" numtexte="2" sens="source" typelien="CITATION">Prévoyance</LIEN>
+
+<LIEN cidtexte="KALITEXT000005655113" datesignatexte="2004-03-09" id="KALIARTI000023731411" naturetexte="ACCORD" nortexte="ASET0450407M" num="4.1.2" numtexte="" sens="source" typelien="MODIFIE">Mise en place d'un régime de prévoyance - art. 4 (VNE)</LIEN>
+<LIEN cidtexte="KALITEXT000005655113" datesignatexte="2004-03-09" id="KALIARTI000030012116" naturetexte="ACCORD" nortexte="ASET0450407M" num="4.2.3" numtexte="" sens="cible" typelien="MODIFICATION">Mise en place d'un régime de prévoyance - art. 4.2.3 (VE)</LIEN>
+</LIENS>
+
+
+
+</ARTICLE>
