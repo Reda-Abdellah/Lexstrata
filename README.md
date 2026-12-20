@@ -327,6 +327,24 @@ seulement si elle évite du code non trivial ; commentaires en français,
 comme la matière traitée ; une mesure déterministe avant toute proposition
 d'un modèle de langue.
 
+## Citer
+
+Si Lexstrata sert un travail de recherche, citez-le. Le fichier
+[`CITATION.cff`](CITATION.cff) donne la référence, et GitHub la propose par
+le bouton « Cite this repository ». Un article qui décrit la méthode et les
+bancs est en préparation ; un identifiant DOI suivra.
+
+```bibtex
+@software{lexstrata,
+  author  = {Kamraoui, Reda},
+  title   = {Lexstrata : le droit en couches},
+  version = {0.1.0},
+  year    = {2026},
+  url     = {https://github.com/Reda-Abdellah/Lexstrata},
+  license = {AGPL-3.0-or-later}
+}
+```
+
 ## Licences
 
 **Code.** Copyright © 2026 Reda Kamraoui. Publié sous **GNU Affero General
@@ -356,4 +374,4 @@ ships a command-line tool and a read-only MCP server. On 200 dated
 questions about collective agreements, the database answers 194 correctly
 with one false claim, against 99 correct and 29 false for a naive RAG. It
 gives no legal advice. Code under AGPL-3.0-or-later; documentation in
-French.
+French. To cite it, see [`CITATION.cff`](CITATION.cff).

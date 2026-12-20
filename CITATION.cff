@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Si vous utilisez Lexstrata dans un travail de recherche, merci de le citer comme suit. If you use Lexstrata in research, please cite it as below."
+type: software
+title: "Lexstrata : le droit en couches"
+abstract: >-
+  Lexstrata builds a local, read-only database of French law from the open
+  data of the French legal information office (DILA): collective agreements
+  (KALI), codes (LEGI: labour, social security, tax) and company agreements
+  (ACCO, metadata only). It answers which wording of a text was in force on a
+  given date and whom it bound. Every answer is dated, scoped and traced to
+  its source file and SHA-256; what cannot be established is counted and
+  explained, never guessed. The pipeline is deterministic; it ships a
+  command-line tool, a read-only MCP server and benchmarks against language
+  models alone and naive retrieval-augmented generation.
+authors:
+  - family-names: Kamraoui
+    given-names: Reda
+version: 0.1.0
+date-released: "2026-12-20"
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/Reda-Abdellah/Lexstrata"
+keywords:
+  - legal informatics
+  - French law
+  - point-in-time retrieval
+  - collective agreements
+  - legal provenance
+  - open data
+  - Model Context Protocol
