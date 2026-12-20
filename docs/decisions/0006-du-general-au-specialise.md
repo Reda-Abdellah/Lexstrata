@@ -14,8 +14,8 @@ Orientation donnée par Reda le 2026-12-06 : aller au-delà, inclure le Code
 du travail et généraliser. La force du projet est de pouvoir descendre **du
 plus général au plus spécialisé**, avec le versionnement de chaque niveau.
 
-C'est la suite de la décision [0001](0001-orientation-profondeur-avant-largeur.md),
-pas son abandon : la profondeur, en droit social, c'est la pyramide entière.
+C'est la suite de la décision 0001 (non publiée : généraliser en profondeur
+avant la largeur), pas son abandon : la profondeur, en droit social, c'est la pyramide entière.
 
 | Niveau | Fonds DILA | État au 2026-12-06 |
 |---|---|---|

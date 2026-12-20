@@ -11,8 +11,8 @@ Format : titre, date, statut (`acceptée`, `remplacée par NNNN`), puis
 
 | N° | Décision | Date |
 |---|---|---|
-| [0001](0001-orientation-profondeur-avant-largeur.md) | KALI est le corpus pilote ; généraliser en profondeur avant la largeur | 2026-12-02 |
-| [0002](0002-backlog-dans-docs-tasks.md) | Backlog versionné dans `docs/tasks`, décisions dans `docs/decisions` | 2026-12-02 |
+| 0001 | KALI est le corpus pilote ; généraliser en profondeur avant la largeur (orientation du projet, non publiée) | 2026-12-02 |
+| 0002 | Backlog et décisions versionnés dans le dépôt de travail (organisation du travail, non publiée) | 2026-12-02 |
 | [0003](0003-declaration-cookbook-toml-seuils-indicateurs.md) | Déclaration de cookbook en TOML, lue par `build` ; seuils rapportés, pas appliqués | 2026-12-02 |
 | [0004](0004-extension-heritee-du-texte.md) | Extension héritée du texte : provenance `ext_source` et issue distincte de `pit` | 2026-12-02 |
 | [0005](0005-accords-hors-convention-situes-par-brochure.md) | Accords hors convention : situés par brochure, listés à part, sans IDCC attribué | 2026-12-02 |

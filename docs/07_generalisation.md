@@ -1079,7 +1079,7 @@ Sans `--cache`, chaque mesure relit le miroir. Tests :
 
 #### Contexte
 
-La décision [0001](decisions/0001-orientation-profondeur-avant-largeur.md)
+La décision 0001 (non publiée : généraliser en profondeur avant la largeur)
 prévoit des secteurs comme assemblages, chacun justifié par un trou mesuré.
 L'étude `07` a mesuré LEGI entier, la concurrence et les dimensions
 d'applicabilité. La largeur brute est servie ailleurs ; LEGI entier coûterait
